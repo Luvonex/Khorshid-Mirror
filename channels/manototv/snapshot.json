@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-11-29T10:22:53.282Z",
+  "fetched_at": "2026-11-29T18:08:38.861Z",
   "channel": {
     "username": "manototv",
     "title": "تلویزیون منوتو",
@@ -10,6 +10,285 @@
     "subscriber_count": "370K"
   },
   "posts": [
+    {
+      "id": "ManotoTV/110305",
+      "author_name": "تلویزیون منوتو",
+      "author_photo_url": "https://cdn4.telesco.pe/file/UChIiiAeOYq_z4Yfb5-ssQPlkri7uGsWoYW0S3ZiAUxr751qnZ9Q6AD31p2Vmy5tr7bSoK7AE2cZHCd396bWOR0raQxYB-0CW8XuuddyMdQFRSaEsn1FWrJy65G1gpLFpa__oi2V_PA1f9bNxpDno9_Cvs13tspafPs82Ll2tZqFWLYNpPyHerShWb5J1bgyT0cRH5IYISGGoDOnQkDbRI4UODYQzGfWaYJO-vDWxJNonsoJVF5IfmcTqdJUjrb28-plhkxOKig1gy0li4M8Hdjpwa0dFbmbTzij0d1xyCXyEFtqy-OdkpYdH-a0rrtce2AppfRM7BRDVk3jUSZRjA.jpg",
+      "author_photo_path": "channels/manototv/media/b1b525e08383a42b4da253ff.jpg",
+      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">دیدار دو ساعته گادی آیزنکوت و بنیامین نتانیاهو در تل‌آویو بدون توافق بر سر تشکیل دولت وحدت ملی پایان یافت. احزاب یاشار و لیکود پس از دیدار در بیانیه‌ای مشترک گفتند که دو طرف برای کم کردن اختلاف‌هایشان تلاش کردند. در این بیانیه زمانی برای ادامه مذاکرات اعلام نشد.</div>",
+      "plain_text": "دیدار دو ساعته گادی آیزنکوت و بنیامین نتانیاهو در تل‌آویو بدون توافق بر سر تشکیل دولت وحدت ملی پایان یافت. احزاب یاشار و لیکود پس از دیدار در بیانیه‌ای مشترک گفتند که دو طرف برای کم کردن اختلاف‌هایشان تلاش کردند. در این بیانیه زمانی برای ادامه مذاکرات اعلام نشد.",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110305?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/d7OffV72GpGkNrzeWHWdE9Lk1_ugGHsXQlgUr2Eps6SDK09Umycr_PdOnaiaE5zlDAVAfUwYE_gjJnxPAGlFqmAJiM1-p3rbz1w1mOUBHAUOJQvWycZHQolGHpRgDEuQBTQ6gZ3XSWM8yo6Xwj3yWPEfKF7vgKBOYu3R732mQ6MMI1ht8ivj_94S01L_LHNeZeI_BZ4Mz7Al_C7ugb8rptQafj5Q1xjGZCqhJY-VOp8vzoH6apnRfQwhPEMDEQqZ7oeMTR0WFvJ3alDrAHHtW0lAYAw1mPfmj7rrMHNsjCGkDVUcfySYskHqu4qiX6hyGzwrLeROwsEJLlZCNE59ig.jpg",
+          "thumbnail_path": "channels/manototv/media/5584b5e9a29082b41e1a8e6a.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110307?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/EraKHsPZ4NY3ENTTlokbQXtNy8e0tutgpmW7D672Ss8IcoN2iD_joZjlA7vOUM-JY_ec36H0BjsytfhCZJr-MjxC9ith4H835vJr_JBR_gyzqSpjhN2yXgHnW6NIs62UeK-gZpR_cc8p91l0lj_0QmFOlIbWT3y0leGoOQy0AOrc7aZZrAm-BgEuTyse2PS8s29h-y3DHkLGw8p-hLtK8_wtiUsM5TGP24YewToxCtuX9Ct7brCVN2M2hj3AjJqZ4Enja9J-LpGNQlOlep58bTSLOD53TNbVM-Pso7RCm7BkTVT5yx8iUS5Y2TP2Es3ctEBH76mWLGWQUoRNa-ZdHw.jpg",
+          "thumbnail_path": "channels/manototv/media/8ec4f32651f4a607ba7767a6.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110308?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/N6GLZG5TKqpYjiVAB4fqL13ww7jfbBx0WUEa6j70gVYa6ORa1XGw59An8VEZ-puiIgOgxiiHmotUuVOuN6LaiHAGomeX_9IiZiVmuh2lje8v3KuLjeSxKo9sFMpmFSYCD8GHqDSX631X7c229e3eG5xui9ZwTBjkVVnubA4FKplszE2fijAeY7djGGDac_XzY_And9gU2dQVCEISSzD0MyZm4reCaGUnSsLgx-pORK_E7kCjIB2o2XvUIXwOXT5RBvQpVZmJdgb-SaJG6tvuOQNQCqVZezlQR6YQRwTvUzI0CqcYk2ozbMwUuvw-d-O0ulom1Zl_on_yNUl-mBST3Q.jpg",
+          "thumbnail_path": "channels/manototv/media/5ceb2791e166b7a75382ff2d.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110309?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/g_Q5YuT1icUr2qKMrveAPcoqpSKf05P4R0RErZX5nxtrcpekrJIrbO2nQVOQsHHKPGHBzn-oMW4qCn3vJuQzN4f4jQFrRakmuiu9nyIIixyo2g2gCDuAYebUfghGOqEeQPGhpQU0mMuFDaO4KM1R8Qd04bGzrywoZ1BI6sF20-4T2eofvvDYkUP8U5MTW2Lt4-HGcY68IiEE4IWMfVapvuN3eazwDwZ1Zh2fjcMAm2qVBuYV982LA6nQ0xCwt8V6X1G6hBp8riSTOhYuqJimZhKc42beIsKyWFrOoB_DMbqBGXqCjOBxF-deaF_cctpsR0_eT7zZrdOpeWxlJFUzfw.jpg",
+          "thumbnail_path": "channels/manototv/media/d267fb7bfe4bb7ddbb05ad14.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110310?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/mnbsKofuZcYrTJPVQIl4TfowORc_K6S2wwGbXpDebcGtxUdbI3Y8jNfUUGIyc-LG9HNKeZxf5VBHOJEr3yrHq4boDhHa9O8u9vVfpKapfIszjmsJTfgV9kDiMMv6tL8YnVqFjOtGsqFBQW1dXN76_L8YRk9TdlMcLY-Nv_7gl6Xzg5TO4OegsHGqUCKakjreZLIcYvmYXSXGbq7n7ASJ1dCcczrP2d8q6KVzQDdyE7R8fvhEY2qnGNurc7I9TAecapNFHx_gwMrsFQJxeL26-gRvYxbhnboqgHbcJIuUQBjPlCRg4vfcIAivzBp2VJ8g00PEhcXkOiiou-GMtnE_zA.jpg",
+          "thumbnail_path": "channels/manototv/media/7841ad59416674b4fc738e17.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/ManotoTV/110306?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/FgVlNizi3VIFpSY9lEwbYcGN46CqvtmF3ikBYEcP0hTJJ-5ZSeHoI_7Z3n0JkFw9MnFrmXAd-xEFLC3iUAnfbHRQjrAXLMT3u9nXHtyh_rfpR5gA1BtVRz4yQhO73cL31EiCaUk9HxAXStaavNmd0Mp0PeHgGCEeBreUJtLNkQ77mFWu35SGQXYhIdkEZhnpPpcZDW9m11ePjGw3KL2SGB3HebJjCUOu5TWdg3NwNdN3XsKn1io_OeV3hy_mYJvhWqERBCJUW8oG0cuGt3mnlzoGN6T0-hDfkvbrZQsQuV-RPj-bzdJlhe24ARA5zINGvMXms4i4vuEnZtShfjUjAQ",
+          "thumbnail_path": "channels/manototv/media/c198b2dc7bbacf6397b9af62.jpg",
+          "duration_label": "0:58",
+          "aspect_ratio": null
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "✍",
+          "count": "5"
+        },
+        {
+          "emoji": "👀",
+          "count": "2"
+        }
+      ],
+      "views_label": "1.17K",
+      "posted_at": "2026-11-29T17:52:34+00:00",
+      "edited": false,
+      "permalink": "https://t.me/ManotoTV/110305"
+    },
+    {
+      "id": "ManotoTV/110298",
+      "author_name": "تلویزیون منوتو",
+      "author_photo_url": "https://cdn4.telesco.pe/file/UChIiiAeOYq_z4Yfb5-ssQPlkri7uGsWoYW0S3ZiAUxr751qnZ9Q6AD31p2Vmy5tr7bSoK7AE2cZHCd396bWOR0raQxYB-0CW8XuuddyMdQFRSaEsn1FWrJy65G1gpLFpa__oi2V_PA1f9bNxpDno9_Cvs13tspafPs82Ll2tZqFWLYNpPyHerShWb5J1bgyT0cRH5IYISGGoDOnQkDbRI4UODYQzGfWaYJO-vDWxJNonsoJVF5IfmcTqdJUjrb28-plhkxOKig1gy0li4M8Hdjpwa0dFbmbTzij0d1xyCXyEFtqy-OdkpYdH-a0rrtce2AppfRM7BRDVk3jUSZRjA.jpg",
+      "author_photo_path": "channels/manototv/media/b1b525e08383a42b4da253ff.jpg",
+      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">اسپانیا روز یکشنبه ۸ آذر ۱۴۰۵ شاهد برگزاری انتخابات زودهنگام پارلمانی است؛ انتخاباتی که می‌تواند به هشت سال نخست‌وزیری پدرو سانچز پایان دهد یا زمینه ادامه حکومت سوسیالیست‌ها را فراهم کند.<br><br>بحران مسکن، افزایش هزینه‌های زندگی، مهاجرت و نارضایتی از عملکرد دولت، مهم‌ترین موضوعات این انتخابات هستند. افزایش بیش از ۸۰ درصدی قیمت مسکن طی یک دهه گذشته، خرید خانه را برای بسیاری از شهروندان، به‌ویژه جوانان، دشوار کرده است.<br><br>سانچز پس از شکست طرح اصلاح قوانین مسکن در پارلمان، تصمیم گرفت انتخابات را هشت ماه زودتر برگزار کند. احزاب چپ‌گرا وعده کنترل اجاره‌بها و افزایش حمایت از مستاجران را داده‌اند، در حالی که محافظه‌کاران بر افزایش ساخت‌وساز، کاهش مقررات و مشوق‌های مالیاتی تاکید دارند.<br><br>آلبرتو نونیس فئیخو، رهبر حزب محافظه‌کار مردم، رقیب اصلی سانچز است. با این حال، ترکیب کرسی‌های پارلمان مشخص خواهد کرد که آیا او برای تشکیل دولت به حمایت حزب راست افراطی بوکس به رهبری سانتیاگو آباسکال نیاز خواهد داشت یا خیر.<br><br>در موضوع مهاجرت نیز اختلاف‌ها چشمگیر است. سوسیالیست‌ها از قانونی کردن وضعیت اقامت گروهی از مهاجران حمایت می‌کنند، حزب مردم خواهان کنترل سخت‌گیرانه‌تر مهاجرت است و بوکس بر اخراج گسترده مهاجران تاکید دارد.<br><br>برای تشکیل دولت با اکثریت مطلق، کسب ۱۷۶ کرسی از مجموع ۳۵۰ کرسی پارلمان ضروری است. نظرسنجی‌های پیش از انتخابات نتایج متفاوتی نشان داده‌اند و ترکیب ائتلاف‌های احتمالی همچنان از مهم‌ترین پرسش‌های سیاسی اسپانیاست.<br><br>آیا بحران مسکن و فشارهای اقتصادی به تغییر قدرت در اسپانیا منجر خواهد شد یا سوسیالیست‌ها بار دیگر موفق به تشکیل دولت می‌شوند؟</div>",
+      "plain_text": "اسپانیا روز یکشنبه ۸ آذر ۱۴۰۵ شاهد برگزاری انتخابات زودهنگام پارلمانی است؛ انتخاباتی که می‌تواند به هشت سال نخست‌وزیری پدرو سانچز پایان دهد یا زمینه ادامه حکومت سوسیالیست‌ها را فراهم کند. بحران مسکن، افزایش هزینه‌های زندگی، مهاجرت و نارضایتی از عملکرد دولت، مهم‌ترین موضوعات این انتخابات هستند. افزایش بیش از ۸۰ درصدی قیمت مسکن طی یک دهه گذشته، خرید خانه را برای بسیاری از شهروندان، به‌ویژه جوانان، دشوار کرده است. سانچز پس از شکست طرح اصلاح قوانین مسکن در پارلمان، تصمیم گرفت انتخابات را هشت ماه زودتر برگزار کند. احزاب چپ‌گرا وعده کنترل اجاره‌بها و افزایش حمایت از مستاجران را داده‌اند، در حالی که محافظه‌کاران بر افزایش ساخت‌وساز، کاهش مقررات و مشوق‌های مالیاتی تاکید دارند. آلبرتو نونیس فئیخو، رهبر حزب محافظه‌کار مردم، رقیب اصلی سانچز است. با این حال، ترکیب کرسی‌های پارلمان مشخص خواهد کرد که آیا او برای تشکیل دولت به حمایت حزب راست افراطی بوکس به رهبری سانتیاگو آباسکال نیاز خواهد داشت یا خیر. در موضوع مهاجرت نیز اختلاف‌ها چشمگیر است. سوسیالیست‌ها از قانونی کردن وضعیت اقامت گروهی از مهاجران حمایت می‌کنند، حزب مردم خواهان کنترل سخت‌گیرانه‌تر مهاجرت است و بوکس بر اخراج گسترده مهاجران تاکید دارد. برای تشکیل دولت با اکثریت مطلق، کسب ۱۷۶ کرسی از مجموع ۳۵۰ کرسی پارلمان ضروری است. نظرسنجی‌های پیش از انتخابات نتایج متفاوتی نشان داده‌اند و ترکیب ائتلاف‌های احتمالی همچنان از مهم‌ترین پرسش‌های سیاسی اسپانیاست. آیا بحران مسکن و فشارهای اقتصادی به تغییر قدرت در اسپانیا منجر خواهد شد یا سوسیالیست‌ها بار دیگر موفق به تشکیل دولت می‌شوند؟",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110298?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/t-H0McnmEuioTP3XsNVFch2M7K-AANbsRntTzAFOKiBb1mr9sZeeUq6FMhf4tPQyBtenWJQRVSQ6GrQoRt7C9H9CdUOOSnc2wJOgMOaKJ1Uw5NNYui8_W_PHwTbZxiWwm-w3oHzXWW_26HVsdWPqRyICSg9TIcvkXcwS4ZPHyEIonvZpCbribnGhjtrwXv83pFAV7-si9OsPAO_1knw7LP29PHt3Rd0Pel4vYstUn5WcUBtNeNn-3mVB5jlhCZTkIh6pWdmxVa5UZt0ZBt3bM0X8qoFbADxUzvFA4r-T6qgfCOj8QVt2ra1OXA30T_3-sK18HZW1rZkJKJ__89ezIw.jpg",
+          "thumbnail_path": "channels/manototv/media/8a5524312b36d47219ac99be.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110299?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/Akq1NiTrd5SSftMubocNX5BqenX_i71NqsAPIxsSb7JgK95sYqU3AxJu2rhcbbCDDZjRBzAqS0g80R9qrZjjr1I3BYt1JaKwjDw_6a2Qye9rc2CeJmY94d17XnTf9xnUDUSJJsVn1m5z-NAdJdNJoiwmHUBSRPntbbmOtCzIdTfZO2upz-vy0L47So7AEp7Eko-tvNoJ-xaf5ye5Oylh1mUTzYLJh4VZhJ1Qde3VjkWn2y9ye15YRIcOG9I4-iNh88jOn3ZOaNBG5ABIkTZgifKpbXvyiDGsOfgBwdBfpaLBHBgHT5klZTPObbFWfBooC4xb3owwA3QM06pkClBj5g.jpg",
+          "thumbnail_path": "channels/manototv/media/0c80ed7671643711ec6e0f5f.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110300?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/XA9_ukcgZyKLQCbehsr_N1a1WfkFQb0joHHSxpvDKecBbmvBiQLMg3rWKxp2WPeh6r-VOEYuTYduIVfCR5Yi-hu907ncz4Cq3DRHCI6r9booBeHKvdcqrOYGFi5Br_ig4Hz3meM4rdDoAlKm9mNFGg29OXc7oVHytmQY-8XBB6j51EwE5t0yFQZOLLPppa7fJaTPMqS-L9spnvSndqTvWyV_jKZYWPgyPEbJVB4s2mWGS_CeTkeSnQ5erUjeNeefuHo3NYsgwmREGHxNdJKp6bT4JXTmmZrVesksPjjx-aNQPdMJqofHGRikYiWYJViLglCHo4dawlRFJGBpDb_zYg.jpg",
+          "thumbnail_path": "channels/manototv/media/5ce5201332d57baa2debe5f1.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110301?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/ss1id4Nf-IfKO1W0Ay8z9ALC8ojDjTTDVh9fPGDzN8YvMDZO7mbXTROZYzxORKRe2e6cI4lvvDqb_mn93U9bIU72l9OJu0aYwu6i9NAnvp8eKC1qCYBr4Bv_fsgUJWv09VlAFW2E9HLMCDzOIOfzprRF5xOR2cHn8gstIUwBsXVrmKqne_k9ZyXAogFn95aKqfRMD8AGSGP8NhhkcJanDwU0st7FaQ_YS5L3VyNjl1NPMuYjyebSIdi8U9o5dMQZjIk2-5KK1tphO_kCm_g8anNgl1cPIS7z-5Wz-WBN2bZZXlpLl7tE---v_B2LuT_E8EE_oihHWz4SVTm0nJx-LA.jpg",
+          "thumbnail_path": "channels/manototv/media/555721e71afd2b70bd3fd819.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110302?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/tfBbxGy2nB-e7BKYSL2ZqjsLfiAAu-MnVRYUv7ibYRuk9qn0VmUOwlWRv9TaLssvS9JKY5FV70Z0kbPVjrV-kacDsxJsjiDI7c1y-QcvkZ-TB_n9-3_3fmKg39WKR_v8h-u3APH276ZB7RloMRA1lDixb_jcSxav5TNA-q1qDs_y924Qq_v2WvgqHIb-eKpIb8lLFHJjz15KZlZmlz1-BykEu7sCi86w_mJiirdTRd8c77eC2ZdYS1mnDLzkxvlyuxKJdObg2PQ5PIqRhub820xqVic-OuMi-683z8LZu59u93AQtLk8l7DiwdVUTM-93DGUS420-VxqZ2lFXebEZA.jpg",
+          "thumbnail_path": "channels/manototv/media/08b450a4551e40d0184637ad.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110303?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/PSwg4w6Dg5pV5NsFaSSUePhwfehkDFbNrTke6r9Bo_e992TeiKu4Y4rzJdoWSTdOHAVK-wipg_7mvqzpf-NDulkGoBsGqrS0FtdaPirGCKmnkQZXqaUzl85HBRUPWv3-auUvLRJTpk1rhl2E-Se-BCvWlSJSmprgtLcbHXXPEsjmIkgx-Kc4W744WF8ljWbBr8sb0RYCwwGE0eg2D-A11TuI-sXkZDJxF63sEjsVhqXLpiJ3enbTiw-jG_9C7NqgBLKqqNFqeC6CBw4ulyUoDQKRoZioV5zWpiOdQChisM1LGuJYCCrF4AzFGzwRkdPOgt3LjGnpsqgsWcYPpLRCaA.jpg",
+          "thumbnail_path": "channels/manototv/media/bc7186adb0f612a00d357417.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110304?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/H5v2W-qkhKGd4J36qvkgCjG-W8L4n2YttFhKbaN5EjKfP4D9DLUmFnDxEsW5THFhvG9sWRLytE1TmNJXqBxm_GOmVGLbDB5ejOLKrEd-N2gmQcNV6ksi_ZqWTjPG1J9yLQjGslusbnJmmJ0Yy1HXith3UZ1vzcB-A5-8YaeEW9awmOPOJaMbDPr3P1nUmdAtwqJJ5rELcuxGCbajH4wIx1xQ5J1wo0H46M93_uUgyAsDOnoTtTxFKIKBz_gs1vsOdBz6aGbDHlWTwlUpbOYuA4DgkZsNkaC99wrwEUfmyAbou1ZTSh2tojjutto-re-Ee-3zckHrgGjuUtfQnUrC8A.jpg",
+          "thumbnail_path": "channels/manototv/media/0494c04618c44d1976a28764.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "4"
+        },
+        {
+          "emoji": "🤷‍♂",
+          "count": "2"
+        }
+      ],
+      "views_label": "1.21K",
+      "posted_at": "2026-11-29T17:52:21+00:00",
+      "edited": false,
+      "permalink": "https://t.me/ManotoTV/110298"
+    },
+    {
+      "id": "ManotoTV/110288",
+      "author_name": "تلویزیون منوتو",
+      "author_photo_url": "https://cdn4.telesco.pe/file/UChIiiAeOYq_z4Yfb5-ssQPlkri7uGsWoYW0S3ZiAUxr751qnZ9Q6AD31p2Vmy5tr7bSoK7AE2cZHCd396bWOR0raQxYB-0CW8XuuddyMdQFRSaEsn1FWrJy65G1gpLFpa__oi2V_PA1f9bNxpDno9_Cvs13tspafPs82Ll2tZqFWLYNpPyHerShWb5J1bgyT0cRH5IYISGGoDOnQkDbRI4UODYQzGfWaYJO-vDWxJNonsoJVF5IfmcTqdJUjrb28-plhkxOKig1gy0li4M8Hdjpwa0dFbmbTzij0d1xyCXyEFtqy-OdkpYdH-a0rrtce2AppfRM7BRDVk3jUSZRjA.jpg",
+      "author_photo_path": "channels/manototv/media/b1b525e08383a42b4da253ff.jpg",
+      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">بیش از هشت ماه پس از کشته‌شدن اسماعیل خطیب در حمله اسرائیل، مجلس به تغییر قانون وزارت اطلاعات رای داد. <br><br>محمدباقر قالیباف می‌گوید اصلاح قانون با دستور خامنه‌ای آغاز شد. طبق مصوبه، معاونت حفاظت به سازمان ارتقا می‌یابد. رییس این سازمان با هماهنگی وزیر پیشنهاد می‌شود، اما تایید نهایی او و تصویب اساسنامه سازمان با رهبر جمهوری اسلامی است.<br><br>کشته‌شدن خطیب توضیح می‌دهد چرا انتخاب وزیر تازه فوریت پیدا کرد. <br><br>مصوبه هنوز به تایید شورای نگهبان نیاز دارد. اگر اجرایی شود، اساسنامه سازمان روشن می‌کند حفاظت به چه اطلاعاتی دسترسی خواهد داشت و به چه کسی گزارش خواهد داد.</div>",
+      "plain_text": "بیش از هشت ماه پس از کشته‌شدن اسماعیل خطیب در حمله اسرائیل، مجلس به تغییر قانون وزارت اطلاعات رای داد. محمدباقر قالیباف می‌گوید اصلاح قانون با دستور خامنه‌ای آغاز شد. طبق مصوبه، معاونت حفاظت به سازمان ارتقا می‌یابد. رییس این سازمان با هماهنگی وزیر پیشنهاد می‌شود، اما تایید نهایی او و تصویب اساسنامه سازمان با رهبر جمهوری اسلامی است. کشته‌شدن خطیب توضیح می‌دهد چرا انتخاب وزیر تازه فوریت پیدا کرد. مصوبه هنوز به تایید شورای نگهبان نیاز دارد. اگر اجرایی شود، اساسنامه سازمان روشن می‌کند حفاظت به چه اطلاعاتی دسترسی خواهد داشت و به چه کسی گزارش خواهد داد.",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110288?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/L48utlqPGB2g0OsuUezXLOi-esHiVX8illYru08YJrWY1JQ0ma49VSs7hC-rksJWJQULP4ZTBBQck_-boDmVlP8DrTeOkO1B71XObgzCxo6jBnP6KTIaRSayZaUPQKeNkAvsgYYGtIW7Sp3aHwqUods_OHlnUbhmYK2_wkDb9X6F6iMNgZqeS0YvInN2jhfPTUZjhWFpA2ovcDZR_agINHh_0QiPBsFtP-178Aqn06qg7cuCCr1ZbwyjRsGyueW9cUbSPuaq9LGqbTmpVc30RMJIANlZPZcvmyxQ8Q8mcr2BkESlNF3W2uq-yrnbLUlZlivCq_P3fQ0galEydaPScg.jpg",
+          "thumbnail_path": "channels/manototv/media/dd926d927bfb737b154ef2ae.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110289?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/vMlHTmwNLrNRrJCK7EI4blN1jOioSVQHm8oTqW1z9RosPbg9x6f8eF4-56Tc3TagQMX07StEGq28Gkit1z8LE_XPJca-Op_gtWDZnok1dbUXE9XxA-5GEqW3xxWiXxf-1P2STSVCceqRO2OWCniRuKcQOSdNwx3hNWy7kvB4WtygrziJosKKdPl8umDWmeoYNBk2EtizQYN_4oXk8h0Rrp6q_5hFBT_PH4mK0FJ_iZEeRZj16OtfJMVAH_G-PWtM7qvG0qQ8JHKF_zgGgXj0I_3gpYhpmakeBINuZe50ZH15tPT76YI9JU1Ui2Bw4K4SezoDoHqj-4tG6HRS3GTCXg.jpg",
+          "thumbnail_path": "channels/manototv/media/9dad5056d4e311509be28e64.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110290?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/f-UfvKFT3JmySeG-9eXKt-DyATdbmVOBjbxnx8qs2AgyMa8SFKfBzA5fSVC-RPaGdAMcKqC_Mp2uhYIibuxUcXaHPgFD2wcnJuA3i59v6qXP4SKXSSWHnEq366el1T7MLHEFk0XnlOotuTZImwdJJYiS-mHeJtND0iDcXkrE191sepyCcXaNZ2VuI8qUiRR-CqvnE3HFljuR5xI1GghmRWLLCarwTUPjSnKuVPNwY86cYJu_a2GOEf46ejPTzHtxKRqI2eNO3cCiLozuelPXDNZ1N9Lyv9eqCEM0rH9HZNE6r1ouoY6IWyGq9AAnJd9_RajvTPvG9rmIZSUzf8sS0w.jpg",
+          "thumbnail_path": "channels/manototv/media/165812cec7e7936db81cb90f.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110291?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/pA6gL_9WgfKyd8y7sKtwxWFPT6mfFOfWixtjINGhh3pSwxqcrreZpFsOabAX99g3zvDsl7oHYYl-PnjPRGfRjA9YLP7AeSCNEeMfrz8hfokFJRpNve2b8OnY4GHqLke1jWYn-JNyHnFptF49rkgb2UhC7jz-QvR6WxOd50ypVpQtEE2SkbBnocIvRyZ5rpG4Olpxbluiu1I4XQMU_8mNUEBd7vk-td_pUpczv2pD3uevUQuMeaPsdkKFGMN6-15GCWCeTuz2hAcaRTt-pCdNLzsY2lccYowCbo4_9X9_Ee11BMUj9KtxVHYhNfqAY4lOcKzXrOUI56qfmCTO26V3iQ.jpg",
+          "thumbnail_path": "channels/manototv/media/156f8319ef7220ec2ad43032.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110292?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/CsHotGa8fuJF2O43eIfyVT2LjS5W3btHfl7F_nH_JWehZ_jLjksq_Lt5OG60Fve3reqL_1pwznbP1LqSb7JLbDcwIjWaG3q_uNVf1jIqV3sl1g6Ckk-U_J9BqEBheGTqIjvAEmbF9GIewpp-4rOcXAKLqy6O8ickwm3i4qDduOViCYXzZE4Ke3iSoP9kcWcGcCHIYD6M6pOjN6XjvmyWSK_PkWfEyq4aWCMf9qUaARhSuVE0ekK51VqeF1THeyfA4QalRFmKn74rOzzKiUwh1Hx11XivzHErtW1aMIjBvpFyITbanfmwk3PwwzPcv0mT0q5SMGXDgfpsYTKDoXra5w.jpg",
+          "thumbnail_path": "channels/manototv/media/7c3a3b19a6fc6f84c07df2f3.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110293?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/W29HCyL1rRRRS3SwOUfN0w0TTqHI0HeYVxHG7HI9ewdKuH3LsVYr9x4rdpByTHeOM93erNPGj9srbF_iNm3JA16pHznr0M7RJMBx1jsuAaoG6aDLQ04ZZU4mp6TU1JK99pB6-RT4IZfgbp_GJ6eJgAeG1e4cupo4l81cuH-zvdkxU31x3kTjupYKcpYI3k6LPmqc1hiTcXI-epQdh6StuSZomRHcBVGP7OwWWBAcCvpHXxvUrQ1IVyvfJC9vcOvjRERtLrq83788ZEY401qu27eRpdCLPE5msh84ms47sBxUcCrHa9-yT5P95wBMmmL4pXBSliKFMlIs5sYWgOrL5w.jpg",
+          "thumbnail_path": "channels/manototv/media/1119ebacf0b1be0f2b5aacb3.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110294?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/B6t3XBMXjmIVXrp225R7MQpm6m-EnINidrYN56MPdpNdVndYFbRRWi3tScroUWSHYwxPYSZg6vQlZgtpd0Lo8Z5StvVqj5Cbh4MLTOuokxoC3RyrerEwsfEwDoDisdyliCrsksL9auGVZMjoRZQkE8Ar2XZkJ2c_YAqBflbnz0B3MeRFccTfQzROnTXsoLuhrn6EHsH1RcTnvndG7JiutZZSGRfemHw1PWBTcGLJ6RFIvYmdssM6WWXoFOIjSiDfbTHGTVNXzVnvdoi1N2JnlQ3pAjy2oIQeqIvyLYrZ1rQRTgdMeTQz6Z6Mj8L4oF8jLYuQiD8iFPQ2r7VMHB7MGg.jpg",
+          "thumbnail_path": "channels/manototv/media/73b9efdb5641d26c13264c6f.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110295?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/v8732POHIfbYAwg_GRbxGOpzwLnRq-vPQvISgR0nyyA53qsA_GQ76FVphFdVEkeJtlNoq6wLJyTG_U9xrfB9PldijWV1gZMqcrwWDk5-vSStloMeX_W7Jorra931URFhLTvCHprA7lfTXPceO9ujrVrK0Ihyqm65NijjSxsnXzdBBTwMySLCrZ4gjOuJFoo9lp2JUksOmMtXVZFVmtLzOnqaG-TGqphvEuVBjiq7vpa-fFOUhtfCEG-vyySi065nAJkgnwkp-oUuMCsMvmeWoeFtUrBZ5XVxLDb7Dtwb4txJk4ZdpB8n8ZJL5EVxnq-8H9ve6RTHfdt89qSSLOdAow.jpg",
+          "thumbnail_path": "channels/manototv/media/bf6b26fa4c76b5c12cfcf702.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110296?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/PsmP7Inbef8c21XF6cyxCIZNBVOvtPpjLMZjBuDPQ-iP-6Ye7YVhyPBnWSpOuGR0eq3SZEkVKBq33CG9pPrgCmW7XDXInoEH4bfUVoyj6RZGu-6jmimdqcskgU-MYYs6Zp8f9z_QcyTPBt14kUs3XygdHWDBSYVFyY7FfknmzEN631uacap_5rwp8BJWms4OY_KkWNxfyQD71AyKxWE8dX1stL6jbtFIXT9OKXYa4PChlLDQdosfsGEQvzq2TVeqR_vsbKRcDCpQq1pysJ58tzhDdlVAjLNQGmj6DZLBGG1cSEQUm8G1cqJqvETbCUrpH498rgsztCzdHvWsDfOBrA.jpg",
+          "thumbnail_path": "channels/manototv/media/bc6792a2abfc1707abec6cdc.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/110297?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/X-AVc1QhpzsXLgOo-Y2pYMCMjG4Ieuw_SYaKOin31S88WF4H3vFm6cFbm0fUGCk5a2yiTdfL04SEOAM3JO5hsgcrAGn6idO5TmLzeMqo8ppsuhK0FDY_lW0X3mpTi90MMHItjfaTDfem8UIgBprjLLxeVqpbnbkTunLlsP4curHMkaGFX_NGvLP77o7tveYE7cer_IxasNCLqpWhJh5aQQwsUdWckNenEidNQ37JVC-0I-XCfdnGSyXmhfSCOkZZT9wXUAw6vE8wZe9NiDewGu9suc1JtrzHy187sPJh_bTU0wUBmZkJI3fC3dK8Pbrwg23zJWKDMLaQY_I_B1xg1g.jpg",
+          "thumbnail_path": "channels/manototv/media/95c0a2f4a83fca8b9d7bd2d2.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🥴",
+          "count": "45"
+        },
+        {
+          "emoji": "👎",
+          "count": "16"
+        }
+      ],
+      "views_label": "5.26K",
+      "posted_at": "2026-11-29T15:05:24+00:00",
+      "edited": false,
+      "permalink": "https://t.me/ManotoTV/110288"
+    },
     {
       "id": "ManotoTV/110258",
       "author_name": "تلویزیون منوتو",
@@ -6873,141 +7152,6 @@
       "posted_at": "2026-11-17T16:00:53+00:00",
       "edited": false,
       "permalink": "https://t.me/ManotoTV/109706"
-    },
-    {
-      "id": "ManotoTV/109705",
-      "author_name": "تلویزیون منوتو",
-      "author_photo_url": "https://cdn4.telesco.pe/file/nB-1Ywdf_zeZ5pNiLj8BwML7K8uJ0WLpSr7X22kREWMDzpaTt_ovU6d4v7mBZUmQ_Rv9JGtuYi5XHMFsH5QGOjkxr3tH-cpzSk4x_8lfR7dBE9NbcUY1OchwQTGaCZknj0GaCVxeZ0qbm2rDlTzFfzLqW-3QESMpbCfJOEI3XZ1dDX5ArBgSJWvqEn94TqDJyW4pAOfv4sGWqNQjYn_mXNp4SJH7s3EesAZZGiu5xm5yZsEpq7DLmeSXJXNuqaKSsDjfhXt4F2RGTiprnh1jKmvPAOHwkJy7Eo6ZWsSmSZ85F6Q_UiVw0tep4uklwP1CMsgrtKasObEuOfTeWe4Eog.jpg",
-      "author_photo_path": "channels/manototv/media/fb1adad0a8cff660846b2e85.jpg",
-      "body_html": "روز سه‌شنبه ۲۶ آبان، شماری از مردم آبدانان در پی جان باختن ۱۳ نفر در حادثه واژگونی اتوبوس حامل کارکنان شرکت پتروپالایش دهلران تجمع کردند.<br><br>در جریان این تجمع، حاضران نام علیرضا (زانیار) صیدی، نوجوان ۱۶ ساله اهل آبدانان را نیز فریاد زدند. علیرضا صیدی روز ۱۸ دی ۱۴۰۴ در جریان اعتراضات شهر قدس تهران با شلیک گلوله نیروهای حکومتی کشته شد.",
-      "plain_text": "روز سه‌شنبه ۲۶ آبان، شماری از مردم آبدانان در پی جان باختن ۱۳ نفر در حادثه واژگونی اتوبوس حامل کارکنان شرکت پتروپالایش دهلران تجمع کردند. در جریان این تجمع، حاضران نام علیرضا (زانیار) صیدی، نوجوان ۱۶ ساله اهل آبدانان را نیز فریاد زدند. علیرضا صیدی روز ۱۸ دی ۱۴۰۴ در جریان اعتراضات شهر قدس تهران با شلیک گلوله نیروهای حکومتی کشته شد.",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/ManotoTV/109705",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/WGWBoa9qQ3hW4laXwufKPbNAtWZ7DdsRw2spgh9b2bSELubb6K9KLe3bB4gy06o5qZkpt7QEtCTz3EcnFqo01fcFZrnw2euFmGElZwYoSiPiRTcOPkgKb3jGrtlEKyQ49Nzd_Uu4imJUs0mC4nzmi23JWoGjmGZTJW4-4YhxrYQs9wqro0iHqreWdfA61wQPJvWmjG43KxfWzTc7akbSAfLcLKpwo6t5kf4CFsgSVXNpZenLllMH8jr606jyXlNH9y7XMGc2j_qc6NkwGvJUyeepmKDJjJzjbyV2-gTbn11SpDJ9CGiQCBvVWVj3JjHUb5SerL9_Hinp4-XawwrilA",
-          "thumbnail_path": "channels/manototv/media/6dd925b27e572682957ea4fc.jpg",
-          "duration_label": "0:15",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🔥",
-          "count": "105"
-        },
-        {
-          "emoji": "🍌",
-          "count": "2"
-        }
-      ],
-      "views_label": "3.97K",
-      "posted_at": "2026-11-17T16:00:47+00:00",
-      "edited": false,
-      "permalink": "https://t.me/ManotoTV/109705"
-    },
-    {
-      "id": "ManotoTV/109700",
-      "author_name": "تلویزیون منوتو",
-      "author_photo_url": "https://cdn4.telesco.pe/file/nB-1Ywdf_zeZ5pNiLj8BwML7K8uJ0WLpSr7X22kREWMDzpaTt_ovU6d4v7mBZUmQ_Rv9JGtuYi5XHMFsH5QGOjkxr3tH-cpzSk4x_8lfR7dBE9NbcUY1OchwQTGaCZknj0GaCVxeZ0qbm2rDlTzFfzLqW-3QESMpbCfJOEI3XZ1dDX5ArBgSJWvqEn94TqDJyW4pAOfv4sGWqNQjYn_mXNp4SJH7s3EesAZZGiu5xm5yZsEpq7DLmeSXJXNuqaKSsDjfhXt4F2RGTiprnh1jKmvPAOHwkJy7Eo6ZWsSmSZ85F6Q_UiVw0tep4uklwP1CMsgrtKasObEuOfTeWe4Eog.jpg",
-      "author_photo_path": "channels/manototv/media/fb1adad0a8cff660846b2e85.jpg",
-      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">افزایش مداوم قیمت‌ها در ایران دیگر تنها به معنای گران‌تر شدن مواد غذایی و مسکن نیست. کارشناسان هشدار می‌دهند که پیامدهای تورم مزمن می‌تواند تا سال‌ها بر سلامت، آموزش و آینده اقتصادی کودکان و جوانان باقی بماند.<br><br>وحید محمودی، اقتصاددان و استاد دانشگاه تهران، در گفت‌وگو با روزنامه شرق هشدار داده است که ادامه تورم و رکود اقتصادی، زمینه انتقال فقر از نسلی به نسل دیگر را فراهم می‌کند.<br><br>خانواده‌هایی که توان خرید مواد غذایی مغذی را ندارند، ممکن است ناچار شوند از کیفیت تغذیه فرزندانشان بکاهند. بر اساس اطلاعات منتشرشده از سوی یونیسف، بیش از ۱۲ درصد کودکان زیر شش سال در ایران در داده‌های مورد استناد این نهاد با لاغری ناشی از سوءتغذیه مواجه بوده‌اند.<br><br>از سوی دیگر، افزایش هزینه‌های زندگی باعث می‌شود برخی خانواده‌ها مخارج آموزش، ورزش و فعالیت‌های فرزندانشان را کاهش دهند. محرومیت‌هایی که می‌توانند فرصت‌های تحصیلی و شغلی آنها را در آینده محدود کنند.<br><br>محمودی، کسری بودجه و سیاست‌های پولی نامناسب را از عوامل تداوم تورم می‌داند و هشدار می‌دهد حتی کنترل گرانی در سال‌های آینده نیز لزوما تمام آسیب‌های واردشده به نسل امروز را جبران نخواهد کرد.<br><br>وقتی یک کودک به دلیل فقر از تغذیه و آموزش مناسب محروم می‌شود، هزینه واقعی تورم را چه کسی و تا چند نسل پرداخت خواهد کرد؟</div>",
-      "plain_text": "افزایش مداوم قیمت‌ها در ایران دیگر تنها به معنای گران‌تر شدن مواد غذایی و مسکن نیست. کارشناسان هشدار می‌دهند که پیامدهای تورم مزمن می‌تواند تا سال‌ها بر سلامت، آموزش و آینده اقتصادی کودکان و جوانان باقی بماند. وحید محمودی، اقتصاددان و استاد دانشگاه تهران، در گفت‌وگو با روزنامه شرق هشدار داده است که ادامه تورم و رکود اقتصادی، زمینه انتقال فقر از نسلی به نسل دیگر را فراهم می‌کند. خانواده‌هایی که توان خرید مواد غذایی مغذی را ندارند، ممکن است ناچار شوند از کیفیت تغذیه فرزندانشان بکاهند. بر اساس اطلاعات منتشرشده از سوی یونیسف، بیش از ۱۲ درصد کودکان زیر شش سال در ایران در داده‌های مورد استناد این نهاد با لاغری ناشی از سوءتغذیه مواجه بوده‌اند. از سوی دیگر، افزایش هزینه‌های زندگی باعث می‌شود برخی خانواده‌ها مخارج آموزش، ورزش و فعالیت‌های فرزندانشان را کاهش دهند. محرومیت‌هایی که می‌توانند فرصت‌های تحصیلی و شغلی آنها را در آینده محدود کنند. محمودی، کسری بودجه و سیاست‌های پولی نامناسب را از عوامل تداوم تورم می‌داند و هشدار می‌دهد حتی کنترل گرانی در سال‌های آینده نیز لزوما تمام آسیب‌های واردشده به نسل امروز را جبران نخواهد کرد. وقتی یک کودک به دلیل فقر از تغذیه و آموزش مناسب محروم می‌شود، هزینه واقعی تورم را چه کسی و تا چند نسل پرداخت خواهد کرد؟",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/109700?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/JP0gtc2-VbaaE6jhCdJ7VXtTD8I8LbLzo4pX90AjrVWI6lVersy4uvOjGGzSwC5sGev2r7rwlYUMvWHYVwyZZZ_cJ3l2ed1Mikm2hDaqDLElrYD9PZpjnJf4gh2d3f_maRmLgwUPvOYby1Xj3rGuMRj1EJfMP88rvjxtTr_D-SKPN0uRShflaxUvUoum4gh2HjHd4cHE8I-hgHF0KLhZG8tDhKc6qYxTH9TQgcMsas3ul-m4CpQpl8T-Q6mKy0mQ5sJJUc2fj_j3ORR9oTcTMYM1_mZwVAa9eZuuuTrMx18tMwIIkPa71YqoWTPPlgNu4vN1hLzFDQAZCUqvzDwOBg.jpg",
-          "thumbnail_path": "channels/manototv/media/cf7afb50417ea8fbaeb27223.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/109701?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/Kktude628JoFXlUHFkNE4EC_fNYs4d4CH_DJiDGc_WrK1zs_BHtQiFcQl2_dGMKQEzrxRRrW9W5AHfpaTS6pXCmI8CTToi8PE1gpYfe9kC-07GqxiF5ch_Run9vLlKTWbzC8lqPQf2DXUtL6q0iTLwPRoEe5Hd8OsTzaQxjYrEEJH0605TEvd2jOowYO82uKpp_hLNw7y8RTm80UkCrX6g_wSxIhLAnlmoD9ZDjiCj4_yM5rBh78n-Fob8williMXCFq4lidPQEkaboLAJM47_yAfwajoaII_kosId1K1SNmESeBQbS_Y1b978FsWQ0qCyswjq1co_50mXRMdiizqg.jpg",
-          "thumbnail_path": "channels/manototv/media/ddabacf4c79db101c88f3628.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/109702?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/oZYdkv3tsAlDs7rp2bFhwgIzoyAIHizBFYCiRyowuzAXV3UZoQ4ueI39PSHuznL3sHzHm3xXezX9h3pmZcrhnvpPKNIvDW2EQcgzgkDpOudXzFlURhln7ZN_RTye79I3XnmLJYBgQ15ZWYGJMZg6nLLXQGuNcvYq2czZ51TrzLWkntY2-uLjLdjQSAXCrjc7IaFnHBUD5QrtdrghQ4BrNtiZLxPSgCeycNmNB7Xy_NwPsOPUZ1VQXdPW5c7mGAWofA-ho_dF8fr4z_Zuni6soMnL6z703K0872-m4sea3sC48cWj8Z8ELw7A9EWbTj9A1Zfkh16UhfckshJWwHHAXQ.jpg",
-          "thumbnail_path": "channels/manototv/media/c4ae74361b27054a1d001f08.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/109703?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/HltBr446BgxtGvGAZ4i2x71i-rY9957nRZskV7ZobboZIzgxGRus55EuQ3neMUVHXegMYOT2eDcPGAPjUKttF4_Dh10ZPz70DNGHtcGd2osuEAPFHQ4ChHKe1sJfYScu_zSune-F3zL-uRr4QR92jZmATJkRVAAkVPxtGJmh_JeWi3tsNP8azOe_sfPUA9QJ38D0YxEUl4VIKOHufCsxVceFKSlgTYJvrDLk71I0HzR2Be-GJ6BW4LtukbO674ibNKw8lG2IBkoFmHwLfY-30FJKGBJJfVlkdtIrFw2SSHCfMCcgcW84tHZ-t7iwu9YO4PE171GKysMeNdCIgGTssg.jpg",
-          "thumbnail_path": "channels/manototv/media/314643d2ee1114587f418e0b.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/109704?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/vdxBWbAOwGd8Bl5rVicpS2I2MTasWBAEeFC7gEVK9b7cy0CQdE2u12aTtgDhjIlXkRuewarx4rTzEepmELcGKIMZTzm786dW6YLc3FfdcZBLch1cP6zLGeWQh6S5JwWMWY0h3f76ydz7eRoXejaP3kL8LKUdd_H4wMDGjX3rLACVQcje0ZMcLWt-gJB3O4eIsTBNRgUfeoHZ2Wf2ZATgAcHFrHo35mNp5AgpIBB6jZ-fnB5mE4sRDWbGzRjqVNlG-1RA4VX0kIdO_8qIhBal_OJXaDSTVPlRxSsnDz8Tk4liAgO_ZjTo8F4aQLbe7btf6UNs1c003-LGstYGyFPupA.jpg",
-          "thumbnail_path": "channels/manototv/media/d0ba7ec101941521941dc7b8.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "👏",
-          "count": "33"
-        },
-        {
-          "emoji": "🍌",
-          "count": "1"
-        }
-      ],
-      "views_label": "3.56K",
-      "posted_at": "2026-11-17T16:00:23+00:00",
-      "edited": false,
-      "permalink": "https://t.me/ManotoTV/109700"
-    },
-    {
-      "id": "ManotoTV/109699",
-      "author_name": "تلویزیون منوتو",
-      "author_photo_url": "https://cdn4.telesco.pe/file/nB-1Ywdf_zeZ5pNiLj8BwML7K8uJ0WLpSr7X22kREWMDzpaTt_ovU6d4v7mBZUmQ_Rv9JGtuYi5XHMFsH5QGOjkxr3tH-cpzSk4x_8lfR7dBE9NbcUY1OchwQTGaCZknj0GaCVxeZ0qbm2rDlTzFfzLqW-3QESMpbCfJOEI3XZ1dDX5ArBgSJWvqEn94TqDJyW4pAOfv4sGWqNQjYn_mXNp4SJH7s3EesAZZGiu5xm5yZsEpq7DLmeSXJXNuqaKSsDjfhXt4F2RGTiprnh1jKmvPAOHwkJy7Eo6ZWsSmSZ85F6Q_UiVw0tep4uklwP1CMsgrtKasObEuOfTeWe4Eog.jpg",
-      "author_photo_path": "channels/manototv/media/fb1adad0a8cff660846b2e85.jpg",
-      "body_html": "یدالله غلامی، بازیکن تیم ملی فوتبال قطع عضو ایران، در پیامی به منوتو از لغو اعزام این تیم به جام جهانی مکزیک خبر داد.<br><br>به گفته او، تیم ملی سال گذشته با قهرمانی در آسیا سهمیه حضور در جام جهانی را کسب کرد و بازیکنان امسال پنج ماه در اردو بودند، اما وزارت ورزش و فدراسیون انجمن‌های ورزشی در آخرین روز اعزام را لغو کردند.<br><br>غلامی می‌گوید بازیکنان چهار سال با هزینه شخصی برای حضور در این رقابت‌ها تمرین کرده بودند و اکنون فرصت حضور در جام جهانی را از دست داده‌اند.",
-      "plain_text": "یدالله غلامی، بازیکن تیم ملی فوتبال قطع عضو ایران، در پیامی به منوتو از لغو اعزام این تیم به جام جهانی مکزیک خبر داد. به گفته او، تیم ملی سال گذشته با قهرمانی در آسیا سهمیه حضور در جام جهانی را کسب کرد و بازیکنان امسال پنج ماه در اردو بودند، اما وزارت ورزش و فدراسیون انجمن‌های ورزشی در آخرین روز اعزام را لغو کردند. غلامی می‌گوید بازیکنان چهار سال با هزینه شخصی برای حضور در این رقابت‌ها تمرین کرده بودند و اکنون فرصت حضور در جام جهانی را از دست داده‌اند.",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/ManotoTV/109699",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/ScJELgMgqw9-qGWvs82nYfX92DZ5odK35GbzMKoUfH6OIuCcBAsSvXYJy3zQVqyxc3WjYpTi1vv_ybufZwLIQ4abmfyw3FFvNvmNmZeqTGxUoSNhD-hpnYOU4hgsg0kSHp8dXOAKvoorzrrEM6bLaeakFBWfBxEjMzkRs2tO6f_CJu5r869fIr7rg5LR9JdrD6O_IAfZaSMZCf1ckDBLBYUNwCbDR5oyOIHMHhUXadHd16kdDEYhmlPhVFJfqXZrZe4x8MSVQA58qYhVeOXiLvTc3mt-dYiBgeX8sqE8VUa36z8B77liWx1O_eQ3fLGBdwDsRaLu6BqP_ohylp7beQ",
-          "thumbnail_path": "channels/manototv/media/b2447114372b166dad47d02d.jpg",
-          "duration_label": "0:43",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "💔",
-          "count": "32"
-        },
-        {
-          "emoji": "❤",
-          "count": "15"
-        }
-      ],
-      "views_label": "3.85K",
-      "posted_at": "2026-11-17T15:59:25+00:00",
-      "edited": false,
-      "permalink": "https://t.me/ManotoTV/109699"
     }
   ]
 }
