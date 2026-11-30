@@ -1,15 +1,1227 @@
 {
   "schema": 2,
-  "fetched_at": "2026-11-30T09:08:12.618Z",
+  "fetched_at": "2026-11-30T21:27:49.020Z",
   "channel": {
     "username": "drtel",
     "title": "𝐃𝐫 𝐓𝐞𝐥",
     "description_html": "پوشش اخبار و اتفاقات جهان به سبک با ادب ترین دکترِ جهان<br><br>+ بدون وابستگی به هیچ گروه یا ارگانی",
     "photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
     "photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
-    "subscriber_count": "806K"
+    "subscriber_count": "809K"
   },
   "posts": [
+    {
+      "id": "drtel/73360",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "",
+      "plain_text": "",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "⭐",
+          "count": "1"
+        },
+        {
+          "emoji": "❤",
+          "count": "1.85K"
+        },
+        {
+          "emoji": "🤣",
+          "count": "1.41K"
+        },
+        {
+          "emoji": "🖕",
+          "count": "26"
+        },
+        {
+          "emoji": "💔",
+          "count": "23"
+        },
+        {
+          "emoji": "👍",
+          "count": "18"
+        },
+        {
+          "emoji": "😁",
+          "count": "13"
+        },
+        {
+          "emoji": "😐",
+          "count": "9"
+        },
+        {
+          "emoji": "🔥",
+          "count": "5"
+        },
+        {
+          "emoji": "😭",
+          "count": "3"
+        },
+        {
+          "emoji": "👏",
+          "count": "1"
+        },
+        {
+          "emoji": "🤬",
+          "count": "1"
+        }
+      ],
+      "views_label": "52.3K",
+      "posted_at": "2026-11-30T20:54:26+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73360"
+    },
+    {
+      "id": "drtel/73358",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>امروز به مناسبت روز مادر، دوستای \"آرتین خاجوی‌نیا\"، رفتن به دیدنِ مادرِ آرتین و روز مادر رو بهش تبریک گفتن ؛<br><br>آرتینِ 16 ساله، 18 دی‌ماه، تو قلعه‌حسن‌خان تهران، به ضرب گلوله کشته شد.<br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a></div>",
+      "plain_text": "🔴امروز به مناسبت روز مادر، دوستای \"آرتین خاجوی‌نیا\"، رفتن به دیدنِ مادرِ آرتین و روز مادر رو بهش تبریک گفتن ؛ آرتینِ 16 ساله، 18 دی‌ماه، تو قلعه‌حسن‌خان تهران، به ضرب گلوله کشته شد. @DrTeL",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/drtel/73358?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/M-6dpTs5HSppRFiBR8oZXet8rv6fcTbArIWbbxwcq_QJ9cmvWhAVcPTh8uxw4uLghbBObnEQ40m7XgYbqyrboj7yIOHgTLnyNVFdCNsUc1zicqPHFiz5ptZw21S3hrwIYMxtJp9hFvx5RTPwUbMWxRiKlWmIzyJRh8b0LzjBoW709dpq3Kxn4dF4DrwLGB7Gr7dixhXB4cY88QTNvR_6L7nJgwLYi0GjI4LidmNy_BiVwTWchfSlMjWwu_mh9SLg5sGIRqlgbfZugJUdEqCxYjw6zTsJGPAHPCZd_r2-lDM4GHOkz2lEOQxWoU_nLXzwmTEm1oQeRZ1op3HJN9F9oQ",
+          "thumbnail_path": "channels/drtel/media/73d6c46c6dd6921e7e002796.jpg",
+          "duration_label": "0:33",
+          "aspect_ratio": null
+        },
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/drtel/73359?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/K66wT-8x77Cv3CCRoJxH4AiUdhg5ayhwzgc_IEQd3fTCtMtVTBwjqP8rY09sHbJSdGWHo5zH0V7TkRqk_S1AmZDmW2l_HbjFS7YyYhwseCCxqtASxU-2noRMSjOm5686T4howEF6pJ6z8tVGbAhOe42qoj2_ipPZ5b0CVa_i1re5Y3Xy-qbeJqvGpUl3NVQQgN2auR4LVCSsOsIvxs7unbYVOqt0Vu0evHbjg1U0DWT0i-rJepTDuoMbyasIbgt0lK8YcQ2P4GOOrYAvyFPVWG8SfJhvq1KTJq4RPocyQtrSqAXUTVxisXq9iG-Cwuv3MbF718-d6nc9rQuxmzPBXg",
+          "thumbnail_path": "channels/drtel/media/6669eb4d32328f28e1aaeda5.jpg",
+          "duration_label": "0:52",
+          "aspect_ratio": null
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "⭐",
+          "count": "3"
+        },
+        {
+          "emoji": "❤",
+          "count": "7.93K"
+        },
+        {
+          "emoji": "💔",
+          "count": "2.5K"
+        },
+        {
+          "emoji": "🫡",
+          "count": "123"
+        },
+        {
+          "emoji": "🤣",
+          "count": "114"
+        },
+        {
+          "emoji": "😭",
+          "count": "78"
+        },
+        {
+          "emoji": "🖕",
+          "count": "63"
+        },
+        {
+          "emoji": "🕊",
+          "count": "34"
+        },
+        {
+          "emoji": "👍",
+          "count": "15"
+        },
+        {
+          "emoji": "👎",
+          "count": "6"
+        },
+        {
+          "emoji": "👏",
+          "count": "4"
+        },
+        {
+          "emoji": "🤬",
+          "count": "2"
+        }
+      ],
+      "views_label": "79.8K",
+      "posted_at": "2026-11-30T20:23:00+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73358"
+    },
+    {
+      "id": "drtel/73357",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>حسینی، خبرنگار خبرگزاری فارس :<br><br>دیگه چاره‌ای جز شکستن محاصره دریایی نداریم!</b><br><blockquote>افزایش قیمت دلار ربطی به همتی (رئیس بانک مرکزی) یا مدنی‌زاده (وزیر اقتصاد) نداره.</blockquote><br><blockquote>هرچی نفت طی اون تفاهمنامه اسلام‌آباد فروختیم، ارزش خرج شده.</blockquote><br><blockquote>پولِ نفتی که قبل جنگ فروختیم هم دست تراستی‌ها مونده.</blockquote><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a>",
+      "plain_text": "🔴حسینی، خبرنگار خبرگزاری فارس : دیگه چاره‌ای جز شکستن محاصره دریایی نداریم! افزایش قیمت دلار ربطی به همتی (رئیس بانک مرکزی) یا مدنی‌زاده (وزیر اقتصاد) نداره. هرچی نفت طی اون تفاهمنامه اسلام‌آباد فروختیم، ارزش خرج شده. پولِ نفتی که قبل جنگ فروختیم هم دست تراستی‌ها مونده. @DrTeL",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/drtel/73357",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/lVzgmQSfeWRURqsismqANyL6f0pBOEeIHkA5oY2WGjx10pQzgB7eg5JytywDFnhDeGPihVF6BuRYmGy1_1Cu1kkAIHg7ddyatO0XAcf5OKXCXm76gWjTLiiMszHDtE4R8oCNzL0uS0MkK5Iva945cMDs7hYwnAUfiqA6guTxQZ22AuhffHeMVtQmWFXQT1me5PdzwNNNCFlAQVWGYTaQjXpZFBJJmcJyHAlX48MBBUgZpqCEhRTms_nLR596d1uOzb4E-b4iflryxR9eEBP5TBx2-P459ELX78D8iEuZPRsseiXJ8QXTmdbWeq0V_JuapmZGyKwDChbWfKDd8oTwPw.jpg",
+          "thumbnail_path": "channels/drtel/media/781d5fbd0d3e94ee824e50f1.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.075268817204301
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "⭐",
+          "count": "1"
+        },
+        {
+          "emoji": "❤",
+          "count": "2.21K"
+        },
+        {
+          "emoji": "🤣",
+          "count": "1.76K"
+        },
+        {
+          "emoji": "🖕",
+          "count": "229"
+        },
+        {
+          "emoji": "👍",
+          "count": "70"
+        },
+        {
+          "emoji": "😁",
+          "count": "29"
+        },
+        {
+          "emoji": "🤬",
+          "count": "15"
+        },
+        {
+          "emoji": "🔥",
+          "count": "10"
+        },
+        {
+          "emoji": "🕊",
+          "count": "6"
+        },
+        {
+          "emoji": "💔",
+          "count": "4"
+        },
+        {
+          "emoji": "👎",
+          "count": "3"
+        },
+        {
+          "emoji": "👏",
+          "count": "2"
+        }
+      ],
+      "views_label": "97.1K",
+      "posted_at": "2026-11-30T20:00:23+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73357"
+    },
+    {
+      "id": "drtel/73356",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>یکی از شهروندها رفته بود میوه بخره که اینجوری بابت چند کیلو میوه، چند کیلو پول داد :<br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a>",
+      "plain_text": "🔴یکی از شهروندها رفته بود میوه بخره که اینجوری بابت چند کیلو میوه، چند کیلو پول داد : @DrTeL",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/drtel/73356",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/iy_KDxMFlr5HAE0qfFMdscWDei8SIE6ZJ_iq7mY6RkP-JEnm5NIbfw1_cwzrR4iT0ikGvi_mum7UeoU7d_CwWy6WqGF_uv79O_6y9gVdG9u2xw3MKoyJQxBli5U6GIIaV0Emc_HtiH3dR1tUZ28OaSP58tlEihqSWTUQA5JtDP09ZwJciVrxltl1IATZ4xisLDMgxIAF-M8aA0JWVU6OfVbX_O1OLB6iPjURhYqnFyEguGfVJ_wJeCkw0Bysx2Vm4CDsDvoHPtGq0uLvMpacHa3ZHnNj1D1xB_jcuxaSd1RyY3UrP3-VkXob84hNmGPjPlY2pGPICryFmaRvpSSHbg",
+          "thumbnail_path": "channels/drtel/media/bc1be5b675be21cfc8c98e4a.jpg",
+          "duration_label": "0:31",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "⭐",
+          "count": "1"
+        },
+        {
+          "emoji": "💔",
+          "count": "3.74K"
+        },
+        {
+          "emoji": "❤",
+          "count": "1.99K"
+        },
+        {
+          "emoji": "🤣",
+          "count": "375"
+        },
+        {
+          "emoji": "🖕",
+          "count": "61"
+        },
+        {
+          "emoji": "🤬",
+          "count": "45"
+        },
+        {
+          "emoji": "😐",
+          "count": "38"
+        },
+        {
+          "emoji": "👎",
+          "count": "13"
+        },
+        {
+          "emoji": "😁",
+          "count": "12"
+        },
+        {
+          "emoji": "😢",
+          "count": "9"
+        },
+        {
+          "emoji": "🗿",
+          "count": "8"
+        },
+        {
+          "emoji": "🫡",
+          "count": "4"
+        }
+      ],
+      "views_label": "113K",
+      "posted_at": "2026-11-30T19:29:43+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73356"
+    },
+    {
+      "id": "drtel/73355",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>فارس :<br><br><b>شنیده‌شدن صدای انفجار تو چابهار و جاسک</b><br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a>",
+      "plain_text": "🔴فارس : شنیده‌شدن صدای انفجار تو چابهار و جاسک @DrTeL",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "⭐",
+          "count": "1"
+        },
+        {
+          "emoji": "❤",
+          "count": "3.08K"
+        },
+        {
+          "emoji": "🔥",
+          "count": "816"
+        },
+        {
+          "emoji": "🤣",
+          "count": "227"
+        },
+        {
+          "emoji": "💔",
+          "count": "203"
+        },
+        {
+          "emoji": "🖕",
+          "count": "45"
+        },
+        {
+          "emoji": "☃",
+          "count": "31"
+        },
+        {
+          "emoji": "👍",
+          "count": "24"
+        },
+        {
+          "emoji": "🤷‍♂",
+          "count": "21"
+        },
+        {
+          "emoji": "🤷‍♀",
+          "count": "9"
+        },
+        {
+          "emoji": "🐳",
+          "count": "7"
+        },
+        {
+          "emoji": "🦄",
+          "count": "5"
+        }
+      ],
+      "views_label": "143K",
+      "posted_at": "2026-11-30T18:10:19+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73355"
+    },
+    {
+      "id": "drtel/73354",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> تو انتصابات جدید دبیرخونه شورای عالی امنیت ملی، <br>“ علیرضا پیمان‌پاک ” که از متهم‌های پرونده جنجالی فساد <a href=\"https://t.me/drtel/22341\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\">چای دبش</a> بود؛<br><br><b>با حکم فیلد مارشال محسن رضایی، رئیس قرارگاه امنیت غذایی شد!</b><br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a>",
+      "plain_text": "🔴 تو انتصابات جدید دبیرخونه شورای عالی امنیت ملی، “ علیرضا پیمان‌پاک ” که از متهم‌های پرونده جنجالی فساد چای دبش بود؛ با حکم فیلد مارشال محسن رضایی، رئیس قرارگاه امنیت غذایی شد! @DrTeL",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/drtel/73354",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/L6uRMSjJ3KDGzIc6nqLKjgvs-qM_2ugkvN2oMUyLYQnH_pjJZelKFI1hAenttbs68R2JWaqESukF-puKdu7UjdEEbWC1W7EbOnGhdq3hjIl56BTgAZ2QTReE8xdbRAu6WhPEMk1BxSWrysdbxVLpchslqBvKqXYE1hRPD5bZndwJ3Yxei89VCFRSqRTZ0-8nR6rnXjw6ulsCQR59wNRYzKWIklesvR9Zp-yCtnNb1_ounj27AuhT-lxHiUtVJTBUAL6WoeufUlS-I2eiRqnk8_kRPaMo1wm3rXYYKKE_MoRovk7bx_1WiGhGKG7j6q7FRI9HzxI1Ya25EropK30bRg.jpg",
+          "thumbnail_path": "channels/drtel/media/493a34be77a374991ca33f63.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.9712500000000279
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "5.2K"
+        },
+        {
+          "emoji": "🖕",
+          "count": "2.08K"
+        },
+        {
+          "emoji": "🤬",
+          "count": "1.62K"
+        },
+        {
+          "emoji": "😐",
+          "count": "145"
+        },
+        {
+          "emoji": "❤",
+          "count": "119"
+        },
+        {
+          "emoji": "🤯",
+          "count": "19"
+        },
+        {
+          "emoji": "😁",
+          "count": "18"
+        },
+        {
+          "emoji": "👍",
+          "count": "13"
+        },
+        {
+          "emoji": "🔥",
+          "count": "11"
+        },
+        {
+          "emoji": "👏",
+          "count": "7"
+        },
+        {
+          "emoji": "😡",
+          "count": "5"
+        }
+      ],
+      "views_label": "145K",
+      "posted_at": "2026-11-30T18:05:25+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73354"
+    },
+    {
+      "id": "drtel/73353",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>آموزش \"کِل کشیدن\" تو تجمعات شبانه، با دلار 300هزار تومنی:<br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a>",
+      "plain_text": "🔴آموزش \"کِل کشیدن\" تو تجمعات شبانه، با دلار 300هزار تومنی: @DrTeL",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/drtel/73353",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/NCHuOX9YRjgpF9mTF_TL6N8wHX3_7P3eKvK0EBONbrJ6NKBL9o0wuuaCLgjZS4FiEt9CmUSTUPj7iJgD_3ZmjGP_q_eMyRTpswjXDQcSYt6juTMJMXGgOgd95qCo1m5tKpOs81ecEKMs0q9FpUh72Lvx_CJbWlc_LmJPYAMLKQDRfuuyhQstAShKSnicXAkHHHQlkkbdiFolrWV6KymJPkuzzt0eoPlvo7r__UZXY8nueakoDtVyWLzohDrIPOcALu8zpDGTsyWgP47mHsPaI24DwzKwSw1jnEgJsIvPzVYInTvbjf1JQsbLKlnC_44qi0Z-jziuetNMuQlMTQ7aWg",
+          "thumbnail_path": "channels/drtel/media/56e9d15cd6647c7cf398b874.jpg",
+          "duration_label": "0:33",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🖕",
+          "count": "6.83K"
+        },
+        {
+          "emoji": "🤬",
+          "count": "908"
+        },
+        {
+          "emoji": "🤣",
+          "count": "404"
+        },
+        {
+          "emoji": "❤",
+          "count": "147"
+        },
+        {
+          "emoji": "💔",
+          "count": "85"
+        },
+        {
+          "emoji": "😐",
+          "count": "60"
+        },
+        {
+          "emoji": "🐳",
+          "count": "6"
+        },
+        {
+          "emoji": "👎",
+          "count": "5"
+        },
+        {
+          "emoji": "🔥",
+          "count": "4"
+        },
+        {
+          "emoji": "🦄",
+          "count": "3"
+        },
+        {
+          "emoji": "👾",
+          "count": "3"
+        }
+      ],
+      "views_label": "152K",
+      "posted_at": "2026-11-30T17:23:14+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73353"
+    },
+    {
+      "id": "drtel/73352",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "با شارژ ۲ هزار تومنی رل زدی با شارژ ۵۰ تومنی نصیحتم نکن",
+      "plain_text": "با شارژ ۲ هزار تومنی رل زدی با شارژ ۵۰ تومنی نصیحتم نکن",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "10.3K"
+        },
+        {
+          "emoji": "👍",
+          "count": "483"
+        },
+        {
+          "emoji": "💔",
+          "count": "244"
+        },
+        {
+          "emoji": "❤",
+          "count": "35"
+        },
+        {
+          "emoji": "😁",
+          "count": "34"
+        },
+        {
+          "emoji": "👏",
+          "count": "31"
+        },
+        {
+          "emoji": "🖕",
+          "count": "26"
+        },
+        {
+          "emoji": "🤬",
+          "count": "13"
+        },
+        {
+          "emoji": "🗿",
+          "count": "8"
+        },
+        {
+          "emoji": "☃",
+          "count": "4"
+        },
+        {
+          "emoji": "😱",
+          "count": "4"
+        }
+      ],
+      "views_label": "153K",
+      "posted_at": "2026-11-30T16:48:46+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73352"
+    },
+    {
+      "id": "drtel/73350",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> تو این اوضاع گرونی و بدبختی؛<br><br> همراه‌اول و ایرانسل بعد از حذف شارژهای ارزون قیمت، حالا شارژِ 20 هزارتومنی رو هم حذف کردن و حالا حداقل مبلغِ خرید هر شارژ ، 50 هزارتومن شده!<br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a></div>",
+      "plain_text": "🔴 تو این اوضاع گرونی و بدبختی؛ همراه‌اول و ایرانسل بعد از حذف شارژهای ارزون قیمت، حالا شارژِ 20 هزارتومنی رو هم حذف کردن و حالا حداقل مبلغِ خرید هر شارژ ، 50 هزارتومن شده! @DrTeL",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/drtel/73350?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/aWsOuedDs8Z6dceIvOb-ZOiWcFdcMo_mNrk1Zt3jQ4yaPCpXrlcptYUY2hkdjMqHNXjdRbTDZJ4yK7tb5bGPUpVA1KrYd5EQpejPSX9YzEhL-Jk2cBS0D6B69ut1-1QND2T37OeUL3ZHVviNv9QWBn0pGemxsDNy-Vb-5bhvCVVIk9K_K3LBNlyaT8hK1EfhjiVAgYmMJ6HcjOe9uAYEvaBmZjuNsS_bf0Ha51GYhdeJibzgsi_oeaKDwBQDms4wZzxJuA2_G1hQVInlAXgzjwVmgx2FAgO0aJvsbHNGDXC9vWz2txmiOB4NyvJ6F1rblOAA26Z9Z2Duzu8ugzq5iQ.jpg",
+          "thumbnail_path": "channels/drtel/media/23fadad4321d46df828fb1d5.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.89409984871407
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/drtel/73351?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/OFlHb50vdsKOtIOMk2rE8KdIBgL2DYHWjbs3decSyXDnr9Dj9yCtzLFWSu4EVAbsdK93d84dXBKMiMqZdJZWp19CVgtyS0Xs5hazfrceTXzFGDpxS4lgUO5HJm8bnVeBR7636ZdoBvkwzK5UjF1JlgYsvf5_WPceFnlC72i-ZQsPD-8lh5tm3UADX6DSZJV3EywPrQFWeZXO9BS3jhjCu3tzi_hLqTX1wBMm4Tg8e26iG_psigcpIm4qQl6dIAkEkGgf9f6aVsqcQ1As-Dyzfg6dqgxKNmQ13zMz3fQ6JCe2Iw7LlF9GBNmt9P6PQJQy8ht3CWi0b01x9pJX1SMw3g.jpg",
+          "thumbnail_path": "channels/drtel/media/51e58ee8b5e63d77a75caec5.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.7975
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "⭐",
+          "count": "1"
+        },
+        {
+          "emoji": "🖕",
+          "count": "10.8K"
+        },
+        {
+          "emoji": "❤",
+          "count": "1.59K"
+        },
+        {
+          "emoji": "🤬",
+          "count": "836"
+        },
+        {
+          "emoji": "💔",
+          "count": "224"
+        },
+        {
+          "emoji": "🤣",
+          "count": "214"
+        },
+        {
+          "emoji": "😐",
+          "count": "123"
+        },
+        {
+          "emoji": "👍",
+          "count": "38"
+        },
+        {
+          "emoji": "👏",
+          "count": "9"
+        },
+        {
+          "emoji": "🕊",
+          "count": "6"
+        },
+        {
+          "emoji": "🐳",
+          "count": "4"
+        },
+        {
+          "emoji": "🔥",
+          "count": "2"
+        }
+      ],
+      "views_label": "159K",
+      "posted_at": "2026-11-30T16:34:48+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73350"
+    },
+    {
+      "id": "drtel/73349",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>یکم بریم گالری مردم چیز یعنی اکسپلور ببینیم دنیا دست کیه :<br><br><br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a>",
+      "plain_text": "🔴یکم بریم گالری مردم چیز یعنی اکسپلور ببینیم دنیا دست کیه : @DrTeL",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/drtel/73349",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/DG29tA1ZJPHo3v6RUseU7hvTtSJBSHhoatAwCuAIZ592idXe7WHioBDHvLRqFkm1CAkhzfwFIAbMa4fhA2n0ZhSo_esrzpnTSLaLwlNZpVVKXDoAAu00AagEom4-xmzZhjNXeKDoergSnOYdXWVLzdu9rAg7gNw5DKF-w1H64xQ1NWUeS3clIFmoLb29B5qxwBL8f17moY3S_m2J3kUeqvmy0GWCKwfVP21knWsjLasmIdLloBSQK9ZHUxUlH7bGmYhi9tiNh-D7o8TP0QBimd4_bnWWIn10GvyagHz8YB_Kpr6KuVpkQmf3W3glb1KN0f_xFke6nrrHcp55uEJ-6A",
+          "thumbnail_path": "channels/drtel/media/ca02ba7e586fe38c3d30ef96.jpg",
+          "duration_label": "0:18",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "😐",
+          "count": "5.39K"
+        },
+        {
+          "emoji": "🤣",
+          "count": "875"
+        },
+        {
+          "emoji": "🖕",
+          "count": "426"
+        },
+        {
+          "emoji": "❤",
+          "count": "67"
+        },
+        {
+          "emoji": "🗿",
+          "count": "28"
+        },
+        {
+          "emoji": "🤷‍♂",
+          "count": "26"
+        },
+        {
+          "emoji": "😁",
+          "count": "18"
+        },
+        {
+          "emoji": "🤷‍♀",
+          "count": "11"
+        },
+        {
+          "emoji": "🐳",
+          "count": "8"
+        },
+        {
+          "emoji": "😭",
+          "count": "5"
+        },
+        {
+          "emoji": "👎",
+          "count": "4"
+        }
+      ],
+      "views_label": "163K",
+      "posted_at": "2026-11-30T15:43:08+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73349"
+    },
+    {
+      "id": "drtel/73348",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5796402388537450342\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B5.png')\"><b>🔵</b></i></tg-emoji><b> « نبرد جزیره و روسونری؛ میلان در جست‌وجوی سه امتیاز در خانه کالیاری! »</b><br><br><b>[</b> <a href=\"http://Sportn5b2.com/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><b>کالیاری</b></a> <tg-emoji emoji-id=\"5807580135414571728\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji> <tg-emoji emoji-id=\"5881739793821344050\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F869A.png')\"><b>🆚</b></i></tg-emoji><tg-emoji emoji-id=\"5807625782326993226\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji> <a href=\"http://Sportn5b2.com/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><b>میلان</b></a><b> ]</b><br><br><tg-emoji emoji-id=\"5780755238562570238\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29ABD.png')\"><b>⚽️</b></i></tg-emoji><b> [ نکات کلیدی و مهم ]:</b><tg-emoji emoji-id=\"5470177992950946662\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"5785194576889258557\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/31E283A3.png')\"><b>1⃣</b></i></tg-emoji>. میلان با سه پیروزی متوالی در سری‌آ وارد این مسابقه می‌شود و از نظر فرم هجومی شرایط بهتری دارد.<br><tg-emoji emoji-id=\"5789526880335961698\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/32E283A3.png')\"><b>2⃣</b></i></tg-emoji>. کالیاری در ۶ بازی اخیر لیگ، ۵ شکست داشته و با ۱۰ گل زده، یکی از خطوط حمله کم‌ثمر لیگ را در اختیار دارد.<br><tg-emoji emoji-id=\"5787238371436797705\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/33E283A3.png')\"><b>3⃣</b></i></tg-emoji>. میلان با ۲۸ گل زده در ۱۲ هفته، اختلاف هجومی قابل‌توجهی با کالیاری (۱۰ گل) دارد.<br><tg-emoji emoji-id=\"5787678953476990151\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/34E283A3.png')\"><b>4⃣</b></i></tg-emoji>. روسونری در ۸ تقابل آخر خارج از خانه مقابل کالیاری شکست نخورده و از نظر آماری دست بالاتر را دارد.<br><tg-emoji emoji-id=\"5789809029622537844\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/35E283A3.png')\"><b>5⃣</b></i></tg-emoji>. میلان در ۶ بازی متوالی اخیر کلین‌شیت نکرده؛ بنابراین با وجود برتری هجومی، احتمال خلق موقعیت برای میزبان هم وجود دارد.<br><br><blockquote><tg-emoji emoji-id=\"5787541587537960743\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B5.png')\"><b>🔵</b></i></tg-emoji> &nbsp;&nbsp; بونوس ویژه ثبت‌نام برای کاربران سایت، با شارژ حساب از طریق کریپتو ۴٪ بیشتر از مبلغ شارژ حساب دریافت کنید.<br></blockquote><tg-emoji emoji-id=\"5787272602326147993\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9497.png')\"><b>🔗</b></i></tg-emoji> <b>برای پیش‌بینی این دیدار همین حالا وارد ربات رسمی اسپورت‌نود شو و پیش‌بینی خودتو با بونوس ویژه ثبت کن: </b><tg-emoji emoji-id=\"5231102735817918643\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"5785389950656586295\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B5.png')\"><b>🔵</b></i></tg-emoji> <a href=\"https://t.me/Sportnavad_bot\" target=\"_blank\">@Sportnavad_bot</a><br><tg-emoji emoji-id=\"5785389950656586295\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B5.png')\"><b>🔵</b></i></tg-emoji> <a href=\"https://t.me/Sportnavad_bot\" target=\"_blank\">@Sportnavad_bot</a><br><br><tg-emoji emoji-id=\"5787272602326147993\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9497.png')\"><b>🔗</b></i></tg-emoji> <b>کانال رسمی اسپورت نود:</b><tg-emoji emoji-id=\"5231102735817918643\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"5785385999286673311\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B5.png')\"><b>🔵</b></i></tg-emoji> <a href=\"https://t.me/Sportnavad\" target=\"_blank\">@Sportnavad</a>",
+      "plain_text": "🔵 « نبرد جزیره و روسونری؛ میلان در جست‌وجوی سه امتیاز در خانه کالیاری! » [ کالیاری 🔴 🆚🔴 میلان ] ⚽️ [ نکات کلیدی و مهم ]:👇 1⃣. میلان با سه پیروزی متوالی در سری‌آ وارد این مسابقه می‌شود و از نظر فرم هجومی شرایط بهتری دارد. 2⃣. کالیاری در ۶ بازی اخیر لیگ، ۵ شکست داشته و با ۱۰ گل زده، یکی از خطوط حمله کم‌ثمر لیگ را در اختیار دارد. 3⃣. میلان با ۲۸ گل زده در ۱۲ هفته، اختلاف هجومی قابل‌توجهی با کالیاری (۱۰ گل) دارد. 4⃣. روسونری در ۸ تقابل آخر خارج از خانه مقابل کالیاری شکست نخورده و از نظر آماری دست بالاتر را دارد. 5⃣. میلان در ۶ بازی متوالی اخیر کلین‌شیت نکرده؛ بنابراین با وجود برتری هجومی، احتمال خلق موقعیت برای میزبان هم وجود دارد. 🔵 بونوس ویژه ثبت‌نام برای کاربران سایت، با شارژ حساب از طریق کریپتو ۴٪ بیشتر از مبلغ شارژ حساب دریافت کنید. 🔗 برای پیش‌بینی این دیدار همین حالا وارد ربات رسمی اسپورت‌نود شو و پیش‌بینی خودتو با بونوس ویژه ثبت کن: 👇 🔵 @Sportnavad_bot 🔵 @Sportnavad_bot 🔗 کانال رسمی اسپورت نود:👇 🔵 @Sportnavad",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/drtel/73348",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/Rtu3xeCLqKFvKsh9auv1QMU14XANu61JRjjp8K1Mk1C6df9EG7CMDMDcxfu5Ku63Bv5N01EmSGMmQ5NhgnqW6lElrL258HXNmk2gsx_fT5ltllnNQkBxR5JPW2xkkW-Z9tSeJImkKfAICy-gc_J8Q0T_o3wx3UJkcpOclsQYHmx4wM-_-aesLEWvO5U2SfWy8RL-4CRtEVkseXAsFeWe7YajrW3EWGPOm0EOIFuFgLlcuiKzP1Nc3PcKCOJkIFALyk6grHhVuH1C4qJEcbwaSGyABNUsJJ5aoFobYEcgiPGY1P0LWEqfiLbxPsDJ4RR5bBotqPwiLncfq_K9cmochg.jpg",
+          "thumbnail_path": "channels/drtel/media/2a070e72929a2fadb526346c.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🖕",
+          "count": "66"
+        },
+        {
+          "emoji": "❤",
+          "count": "47"
+        },
+        {
+          "emoji": "👎",
+          "count": "8"
+        },
+        {
+          "emoji": "🤣",
+          "count": "4"
+        },
+        {
+          "emoji": "👍",
+          "count": "3"
+        },
+        {
+          "emoji": "🤬",
+          "count": "3"
+        },
+        {
+          "emoji": "👨‍💻",
+          "count": "1"
+        }
+      ],
+      "views_label": "154K",
+      "posted_at": "2026-11-30T15:43:06+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73348"
+    },
+    {
+      "id": "drtel/73347",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> تپسی اومده از لوگوی جدیدش رونمایی کرده و نوشته:<br> گُممون نکنید.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AAA.png')\"><b>⚪️</b></i> حالا انقد لوگوی جدیدش تخمیه که برند \"رامک\" اومده به دو قطره ماست تشبیهش کرده نوشته :<br>گمت کردم روی میز دو ظهر<br><br><blockquote>+یه تیکه آهنگ از مهراد هیدنه که میگه:<br>تا گم کردمت روی مبل 9 صبح، چقد حرف برا گفتن داشتیم.</blockquote><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a>",
+      "plain_text": "🔴 تپسی اومده از لوگوی جدیدش رونمایی کرده و نوشته: گُممون نکنید. ⚪️ حالا انقد لوگوی جدیدش تخمیه که برند \"رامک\" اومده به دو قطره ماست تشبیهش کرده نوشته : گمت کردم روی میز دو ظهر +یه تیکه آهنگ از مهراد هیدنه که میگه: تا گم کردمت روی مبل 9 صبح، چقد حرف برا گفتن داشتیم. @DrTeL",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/drtel/73347",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/tDip68lGayO3ffbT4xgoFFHGc0TDQARgxZN1taDxL0hKCVsfANFI-YFMzIlPWssr1ldpnjXKP9TCAdsKh3fWm-pQeHl78NMoFBMBY8m--zAk0GNof26UNln_5YQ5siJgvDrYkWdkM8n1-wpKvoZG-s-s_ze3ehTSA9CKq5zNUv_tXqqWHI2NGWQvzICvSwNHa372GCl0eha5GNkj72irUEMEMG6h8cP6OPRdqIvj8VJOZLRZTbSI1J0eblA7VDMEO1l8F_sS6TOqA2fFu6I_qCpAwxCYsHePElgsB93W-xlpZP7nuNLcI0MhGbUir_FvK-LJeizHfXp7HcAjv3UYFA.jpg",
+          "thumbnail_path": "channels/drtel/media/7a242d272edd68874315c055.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.9212500000000067
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "7.3K"
+        },
+        {
+          "emoji": "🖕",
+          "count": "1.13K"
+        },
+        {
+          "emoji": "🤬",
+          "count": "514"
+        },
+        {
+          "emoji": "❤",
+          "count": "147"
+        },
+        {
+          "emoji": "😁",
+          "count": "35"
+        },
+        {
+          "emoji": "😐",
+          "count": "25"
+        },
+        {
+          "emoji": "👍",
+          "count": "19"
+        },
+        {
+          "emoji": "👎",
+          "count": "14"
+        },
+        {
+          "emoji": "🔥",
+          "count": "13"
+        },
+        {
+          "emoji": "🐳",
+          "count": "7"
+        },
+        {
+          "emoji": "💔",
+          "count": "5"
+        }
+      ],
+      "views_label": "156K",
+      "posted_at": "2026-11-30T15:28:14+00:00",
+      "edited": true,
+      "permalink": "https://t.me/drtel/73347"
+    },
+    {
+      "id": "drtel/73346",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AAB.png')\"><b>⚫️</b></i> آنفولانزا، جونِ سومین دانش‌آموز رو هم گرفت!  امیرکیان مخدومی، دانش‌آموز 16 ساله‌ی شهرستان قروه تو کردستان، بعد از ابتلا به این ویروس و بیماری، متاسفانه زیاد نتونست دووم بیاره و جون خودش رو از دست داد.  @DrTeL | Rokna",
+      "plain_text": "⚫️ آنفولانزا، جونِ سومین دانش‌آموز رو هم گرفت! امیرکیان مخدومی، دانش‌آموز 16 ساله‌ی شهرستان قروه تو کردستان، بعد از ابتلا به این ویروس و بیماری، متاسفانه زیاد نتونست دووم بیاره و جون خودش رو از دست داد. @DrTeL | Rokna",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/drtel/73346",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/sa9rrkPmaX3JVvfj3GObPL6g9SrxyjLTWXk9LX7ZUu-d80oXOT8E47o2Y0Rd0p6KNnj882SuJCCSv2983ace-NU9yayRRNNOWxUeHr6lVRiQqPSDtbXYdXAJrpbdME5AYa-odCX_rXuh6fP2CphvQJVIaiRC0vtxwhwcuBjr0cRmR7PamL9QtV3KkaCALlWD2FKswM5VJ9Ca0_NDJQWUCwjzveecuSeDNBisCL3NHO22wZ0aReqSY9Dp6XJTQnUKdIWwF7Yqn1xwtbyDmj5qhJ00iuy4iW_MwFb3cwDiaQWhLe0niuYA_-6V9ER0OdFZs_gRQdAnSttxg8bWLbNnqg.jpg",
+          "thumbnail_path": "channels/drtel/media/9cebfc9dcdc3edaeec725d1e.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.5009380863039399
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "3.3K"
+        },
+        {
+          "emoji": "💔",
+          "count": "629"
+        },
+        {
+          "emoji": "🔥",
+          "count": "108"
+        },
+        {
+          "emoji": "🤣",
+          "count": "105"
+        },
+        {
+          "emoji": "👍",
+          "count": "93"
+        },
+        {
+          "emoji": "👎",
+          "count": "35"
+        },
+        {
+          "emoji": "🤬",
+          "count": "31"
+        },
+        {
+          "emoji": "🖕",
+          "count": "23"
+        },
+        {
+          "emoji": "😢",
+          "count": "13"
+        },
+        {
+          "emoji": "😁",
+          "count": "11"
+        },
+        {
+          "emoji": "🕊",
+          "count": "10"
+        }
+      ],
+      "views_label": "179K",
+      "posted_at": "2026-11-30T13:54:06+00:00",
+      "edited": true,
+      "permalink": "https://t.me/drtel/73346"
+    },
+    {
+      "id": "drtel/73345",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>هرسال \"علی خامنه‌ای\" دیداری رو با مداحان کشور برگزار میکرد؛<br><br>ولی چون پارسال ترور و کشته شد، امسال فقط ویدیوی ورودش رو برای مردم پخش کردن:<br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a>",
+      "plain_text": "🔴هرسال \"علی خامنه‌ای\" دیداری رو با مداحان کشور برگزار میکرد؛ ولی چون پارسال ترور و کشته شد، امسال فقط ویدیوی ورودش رو برای مردم پخش کردن: @DrTeL",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/drtel/73345",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/UqoBalXHs5A08vIqPV1Y3pbXGbB83nlJymLr1Ysxcx6n9sABvmTP8RCN2xs0-B-eJ2cNz_gDLZuX1F3M7ssaKoBWpP_l3PFVQR4wgWqgbkpaMYLYvlHUEHhZhtG3bEeU6p0CSE0gXFmsl1X8Eahs-EpfNohXojb6Umtqf5sdGfp5BrdtipbfCL5_m05mZmSkAcxLBuHuYmnK52X5vD-Mtz6Iuz5BhuKdTFCk_DVHUXpJi6t8zqQnKti227qQz8hSifIjgSJayBtTqp-gz7F6_HokaOyhngERBelI_1tk6L2ZF9UTzr7L26SVMmg-wIjWZJB3OC902klONu_LX3ro5Q",
+          "thumbnail_path": "channels/drtel/media/ccecb54f707487e1fa3d0079.jpg",
+          "duration_label": "0:44",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "⭐",
+          "count": "3"
+        },
+        {
+          "emoji": "💔",
+          "count": "20.1K"
+        },
+        {
+          "emoji": "🤣",
+          "count": "17.7K"
+        },
+        {
+          "emoji": "😢",
+          "count": "7.07K"
+        },
+        {
+          "emoji": "🖕",
+          "count": "1.3K"
+        },
+        {
+          "emoji": "😁",
+          "count": "1.06K"
+        },
+        {
+          "emoji": "🤬",
+          "count": "510"
+        },
+        {
+          "emoji": "❤",
+          "count": "93"
+        },
+        {
+          "emoji": "😐",
+          "count": "26"
+        },
+        {
+          "emoji": "🤷‍♂",
+          "count": "14"
+        },
+        {
+          "emoji": "😍",
+          "count": "6"
+        },
+        {
+          "emoji": "👏",
+          "count": "3"
+        }
+      ],
+      "views_label": "197K",
+      "posted_at": "2026-11-30T13:02:32+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73345"
+    },
+    {
+      "id": "drtel/73344",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AAB.png')\"><b>⚫️</b></i>امروز متاسفانه دو دانش‌آموزِ پسر تو سیرجان - کرمان، بعد اینکه دچار علائم شدید تنفسی شدن، جون خودشون رو از دست دادن!  + مدارس این شهرستان فردا \"شنبه\" به طور کامل به دلیل \"شیوع آنفولانزا\" مجازی شدن و قراره همون فردا تصمیم بگیرن که این تعطیلی ادامه دار باشه…",
+      "plain_text": "⚫️امروز متاسفانه دو دانش‌آموزِ پسر تو سیرجان - کرمان، بعد اینکه دچار علائم شدید تنفسی شدن، جون خودشون رو از دست دادن! + مدارس این شهرستان فردا \"شنبه\" به طور کامل به دلیل \"شیوع آنفولانزا\" مجازی شدن و قراره همون فردا تصمیم بگیرن که این تعطیلی ادامه دار باشه…",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/drtel/73344",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/Sq_661-S8NDOlwYQHnqfSRRz7JkDjkYbPSwHv9TjBJ29qC4b2cHz_zD7qhknwlmIEbiOM7nSJDJ5w2JjHnK1YpDA28qGCUCH7FFO0IO8LuAOqMn2bxDeKo7YkQ4FVWJF-SQdW1drzR7W4QOqn98BHD8gMXuOKYsbEw8KUG8ggjyRCsCayoPS7TUutSwslWKy_Oj8iRIgzrrKNFEq3id-RVJXQ_78IRMhKfSy4OfZl7LDgdsGMtcWlIGbZROrhpgKA96J2VWbf973L5ZOSXmQgIhbNnztEbjsJVLYSyz_kIBFAVKyGCYixdGZNavi8kBB2O6NKQvkyn_IUc3VGOzuvw.jpg",
+          "thumbnail_path": "channels/drtel/media/b774e1141c09d1bcd997d758.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.1299435028248588
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "⭐",
+          "count": "2"
+        },
+        {
+          "emoji": "💔",
+          "count": "8.39K"
+        },
+        {
+          "emoji": "🖕",
+          "count": "1.13K"
+        },
+        {
+          "emoji": "🤬",
+          "count": "688"
+        },
+        {
+          "emoji": "❤",
+          "count": "85"
+        },
+        {
+          "emoji": "😱",
+          "count": "57"
+        },
+        {
+          "emoji": "🤣",
+          "count": "51"
+        },
+        {
+          "emoji": "😐",
+          "count": "32"
+        },
+        {
+          "emoji": "😭",
+          "count": "24"
+        },
+        {
+          "emoji": "🤯",
+          "count": "14"
+        },
+        {
+          "emoji": "👍",
+          "count": "11"
+        },
+        {
+          "emoji": "👎",
+          "count": "11"
+        }
+      ],
+      "views_label": "180K",
+      "posted_at": "2026-11-30T12:14:02+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73344"
+    },
+    {
+      "id": "drtel/73343",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>رزیدنت یکی از بیمارستان‌های کشور:<br><br><b>پیک کرونا و آنفولانزایی که جدیدا وارد کشور شده به قدری شدیده که من خودمم ترسیدم و ماسک زدم.</b><br><br>حتما از خودتون مراقبت کنید و کسایی که دیابت، مشکل قلبی یا تنفسی دارن حتما بیشتر رعایت کنن.<br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a>",
+      "plain_text": "🔴رزیدنت یکی از بیمارستان‌های کشور: پیک کرونا و آنفولانزایی که جدیدا وارد کشور شده به قدری شدیده که من خودمم ترسیدم و ماسک زدم. حتما از خودتون مراقبت کنید و کسایی که دیابت، مشکل قلبی یا تنفسی دارن حتما بیشتر رعایت کنن. @DrTeL",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/drtel/73343",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/P3O_p3I3mSqfJPHrBXuQoIl3VvKR44B3he-2Hl9dOqAG_ahmn_y14eDQNT7LmcTvbwX6HZgaImKaTUMZZEjqtLIXFcwjhWEII_ysDwYetWI9aKu5BDz_3rus3PBKL09ASJ8CNkC5nzBWm_XPyU1J4yi5vpBp5yp8TeemwJ7_HuE2rbdpb2dRlukgGU0V3Q3plx1m2W4RcdmlOgXf5lsUCYdqKb222r-EwzYY66j1CiPCRiuURUgD3ZfbgCkUo5amzZJdY6YImFOlpfJZhEYc-XktUxedKhMx-XtmP2K9vgPPudQR61f23MulfiTxcyU6xodSRxr7RJvZACSSjrPk9w",
+          "thumbnail_path": "channels/drtel/media/4414fc512fbb4e03ed96b404.jpg",
+          "duration_label": "0:18",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "4.87K"
+        },
+        {
+          "emoji": "👍",
+          "count": "496"
+        },
+        {
+          "emoji": "💔",
+          "count": "314"
+        },
+        {
+          "emoji": "🤣",
+          "count": "125"
+        },
+        {
+          "emoji": "🖕",
+          "count": "44"
+        },
+        {
+          "emoji": "😭",
+          "count": "24"
+        },
+        {
+          "emoji": "🕊",
+          "count": "14"
+        },
+        {
+          "emoji": "🗿",
+          "count": "9"
+        },
+        {
+          "emoji": "🤷‍♂",
+          "count": "7"
+        },
+        {
+          "emoji": "👎",
+          "count": "7"
+        },
+        {
+          "emoji": "🔥",
+          "count": "6"
+        }
+      ],
+      "views_label": "178K",
+      "posted_at": "2026-11-30T11:31:51+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73343"
+    },
+    {
+      "id": "drtel/73342",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5811923073200298659\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B5.png')\"><b>🔵</b></i></tg-emoji><b> میکس امشب وینکوبت آماده‌ست؛ تقابل جذاب امشب با یک میکس ویژه اختصاصی!</b><br><br><tg-emoji emoji-id=\"5951770519777844127\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji><b> Cagliari</b><b><tg-emoji emoji-id=\"5881859133782629753\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F869A.png')\"><b>🆚</b></i></tg-emoji></b><tg-emoji emoji-id=\"5951994498027363270\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji><b> Milan<br></b><b><tg-emoji emoji-id=\"5823247248397442627\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E28FB0.png')\"><b>⏰</b></i></tg-emoji></b><b> Tonight 23:15</b><br><tg-emoji emoji-id=\"5814612315433082387\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8F9F.png')\"><b>🏟</b></i></tg-emoji><b> Unipol Domus<br> </b><br><tg-emoji emoji-id=\"5814498022058368474\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji><b>[ MIX CODE ]:</b> <code>94899b</code><br><br><blockquote><tg-emoji emoji-id=\"5811966220441754634\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E81.png')\"><b>🎁</b></i></tg-emoji>    <b>کد میکس بالا رو کپی کنید و داخل برگه شرط خود، در سایت وارد کنید و از میکس پیشنهادی بازی‌های امشب نهایت استفاده رو ببرید.<br></b></blockquote><b><tg-emoji emoji-id=\"5812382565981495050\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9497.png')\"><b>🔗</b></i></tg-emoji></b><b> همین حالا وارد مینی‌اپ وینکوبت شو و فرصت رو از دست نده و دیدار جذاب امشب رو پیش‌بینی کن:</b><tg-emoji emoji-id=\"5470177992950946662\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"5800824701613775891\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA496.png')\"><b>🤖</b></i></tg-emoji> <a href=\"https://t.me/Wincobet_bot\" target=\"_blank\">@Wincobet_bot</a><br><tg-emoji emoji-id=\"5800824701613775891\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA496.png')\"><b>🤖</b></i></tg-emoji> <a href=\"https://t.me/Wincobet_bot\" target=\"_blank\">@Wincobet_bot</a><br><tg-emoji emoji-id=\"5886254242536104136\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F938C.png')\"><b>📌</b></i></tg-emoji><b>کانال رسمی وینکوبت:</b><br><br><tg-emoji emoji-id=\"5812106360929654787\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B5.png')\"><b>🔵</b></i></tg-emoji> <a href=\"https://t.me/Wincobetofficial\" target=\"_blank\">@Wincobetofficial</a>",
+      "plain_text": "🔵 میکس امشب وینکوبت آماده‌ست؛ تقابل جذاب امشب با یک میکس ویژه اختصاصی! 🔴 Cagliari🆚🔴 Milan ⏰ Tonight 23:15 🏟 Unipol Domus ✅[ MIX CODE ]: 94899b 🎁 کد میکس بالا رو کپی کنید و داخل برگه شرط خود، در سایت وارد کنید و از میکس پیشنهادی بازی‌های امشب نهایت استفاده رو ببرید. 🔗 همین حالا وارد مینی‌اپ وینکوبت شو و فرصت رو از دست نده و دیدار جذاب امشب رو پیش‌بینی کن:👇 🤖 @Wincobet_bot 🤖 @Wincobet_bot 📌کانال رسمی وینکوبت: 🔵 @Wincobetofficial",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/drtel/73342",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/T-kjLTrG8s9fl_Fy-HU9C4o7y2f_mT1NeX5vG4HubbHN7U1MFhT1Vm8B5dlozHBz0WLaUGrQqWqx-OiamjyjzL52_GqhXTqPnLV2lokYxV4q748GKU2AgpdbkuvOJWTItshA8QUe7IlQNAEMARXBeyMUYTHvJXIlnjGgy0eJIlbwMB1Ir2uXubDVFbB3iH1USKlQmEaNp9Dagi9G2uuG2FgkYYY7DFyJp_kAWUfkWwZH_OjCTLNUWPYC7iBfXfs_DJ8oVEwcbvm4H-9PBzVgAhErc5fh-8qqkRAxVriTJEK-eFLrWoge88EmeTrFKG4gtN1TtSoapQcADnlaMMr2mw.jpg",
+          "thumbnail_path": "channels/drtel/media/65869f8214b50735a9180d5f.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🖕",
+          "count": "1.18K"
+        },
+        {
+          "emoji": "🤬",
+          "count": "497"
+        },
+        {
+          "emoji": "❤",
+          "count": "31"
+        },
+        {
+          "emoji": "👎",
+          "count": "8"
+        },
+        {
+          "emoji": "👍",
+          "count": "3"
+        },
+        {
+          "emoji": "👏",
+          "count": "1"
+        },
+        {
+          "emoji": "🤣",
+          "count": "1"
+        }
+      ],
+      "views_label": "170K",
+      "posted_at": "2026-11-30T11:31:47+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73342"
+    },
+    {
+      "id": "drtel/73341",
+      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
+      "author_photo_url": "https://cdn4.telesco.pe/file/rUaBt-vNKNMsAdHF4y93iYyfRnykoVxouzNgtG3oyLJhRhe2mQm1DbHzWR3IeGd42GvW0SOVbYzwaGSsOKHgR9LRd06HtI_fKFG8WfdcfOB3YaeEuKguD-njffw_rFa-JWRadv6DFhGAvJqBI5GF_NSXY0VE81LkXoSSRD8lf57RWdNvNM7k7mHKNPcooDsv5lmAFy9k5rsIxhwMmwnFNRm8RtyWG48tKnloSWYqVXPm_M18sDA1Cv27mldYG7b5zRPEG6pf79Uq_r2YRA4y2OfG5sPH1Vzz9c7TuPqsAkFBTW4tdBlC3TFQvsrrkJUJrpNB_Uo7nNCT_K-rZ0egOg.jpg",
+      "author_photo_path": "channels/drtel/media/2012f4ca51805706cfd734e8.jpg",
+      "body_html": "بعنوان  یه شهروند حتما پیگیری میکنم",
+      "plain_text": "بعنوان یه شهروند حتما پیگیری میکنم",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "6.13K"
+        },
+        {
+          "emoji": "❤",
+          "count": "2.36K"
+        },
+        {
+          "emoji": "👏",
+          "count": "79"
+        },
+        {
+          "emoji": "👍",
+          "count": "44"
+        },
+        {
+          "emoji": "🖕",
+          "count": "26"
+        },
+        {
+          "emoji": "💔",
+          "count": "21"
+        },
+        {
+          "emoji": "😁",
+          "count": "8"
+        },
+        {
+          "emoji": "🐳",
+          "count": "8"
+        },
+        {
+          "emoji": "😭",
+          "count": "3"
+        }
+      ],
+      "views_label": "168K",
+      "posted_at": "2026-11-30T10:32:51+00:00",
+      "edited": false,
+      "permalink": "https://t.me/drtel/73341"
+    },
     {
       "id": "drtel/73337",
       "author_name": "𝐃𝐫 𝐓𝐞𝐥",
@@ -5584,1247 +6796,6 @@
       "posted_at": "2026-11-27T11:29:37+00:00",
       "edited": false,
       "permalink": "https://t.me/drtel/73242"
-    },
-    {
-      "id": "drtel/73241",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "",
-      "plain_text": "",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "⭐",
-          "count": "2"
-        },
-        {
-          "emoji": "❤",
-          "count": "5.58K"
-        },
-        {
-          "emoji": "🔥",
-          "count": "168"
-        },
-        {
-          "emoji": "🤣",
-          "count": "93"
-        },
-        {
-          "emoji": "😍",
-          "count": "85"
-        },
-        {
-          "emoji": "🖕",
-          "count": "43"
-        },
-        {
-          "emoji": "👍",
-          "count": "28"
-        },
-        {
-          "emoji": "💔",
-          "count": "24"
-        },
-        {
-          "emoji": "🦄",
-          "count": "13"
-        },
-        {
-          "emoji": "🐳",
-          "count": "9"
-        },
-        {
-          "emoji": "🕊",
-          "count": "8"
-        },
-        {
-          "emoji": "🌚",
-          "count": "6"
-        }
-      ],
-      "views_label": "145K",
-      "posted_at": "2026-11-27T10:17:26+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73241"
-    },
-    {
-      "id": "drtel/73240",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>یه پسره به خاطر اینکه دوست‌دخترش وزنش زیاد بوده و نشسته رو صورتش، دچار آسیب شدید چشمی شده و کور شده!<br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a> | Rokna",
-      "plain_text": "🔴یه پسره به خاطر اینکه دوست‌دخترش وزنش زیاد بوده و نشسته رو صورتش، دچار آسیب شدید چشمی شده و کور شده! @DrTeL | Rokna",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/drtel/73240",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/tLW89r-1rgOqO1sPQDRBDkCuXMx7B8HpoFHKnqt4AMD-ya8TWz4_wqBBP7YAxuDSCf2hApS7wAA2GRbrzo4lpinigWGRau9DechrNjWWM4Db7w22jFHOfUJi6tnhc7cfFTSUYMd_0leXiWFfwmNsxo_1pVZd56LoqeZYKx_9np3Y6xdXC07TpffpkRX-MPWbZ8h5mrZ7YRySeNdLFuu8iW9jxCSVzcMKLww9HmBu2ydhhV1nr2irIST8N4aKd9ZIYOFK1CfQQ7ifKlNcpoCAYLDSs31KGbUFGtYarf6DLOpyBvQQZkC3Sh4fqQqylOUNEQYytrr3IgnhDpuTOnsoSA.jpg",
-          "thumbnail_path": "channels/drtel/media/407de90e8e901aeb1ec53946.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.5431818181818195
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "6.61K"
-        },
-        {
-          "emoji": "😐",
-          "count": "1.57K"
-        },
-        {
-          "emoji": "💔",
-          "count": "346"
-        },
-        {
-          "emoji": "🤯",
-          "count": "118"
-        },
-        {
-          "emoji": "❤",
-          "count": "55"
-        },
-        {
-          "emoji": "🖕",
-          "count": "31"
-        },
-        {
-          "emoji": "👎",
-          "count": "26"
-        },
-        {
-          "emoji": "👍",
-          "count": "18"
-        },
-        {
-          "emoji": "😢",
-          "count": "13"
-        },
-        {
-          "emoji": "🦄",
-          "count": "8"
-        },
-        {
-          "emoji": "🫡",
-          "count": "4"
-        }
-      ],
-      "views_label": "163K",
-      "posted_at": "2026-11-27T09:12:51+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73240"
-    },
-    {
-      "id": "drtel/73236",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>امروز 27 November روز «بلک فرایدی» یا همون جمعه سیاهه؛ <br><br>روزی که بعد از عید شکرگزاری آمریکا برگزار میشه و فروشگاه‌ها تو سراسر دنیا (به جز ایران) محصولاتشون رو با تخفیف‌های ویژه می‌فروشن.<br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a></div>",
-      "plain_text": "🔴امروز 27 November روز «بلک فرایدی» یا همون جمعه سیاهه؛ روزی که بعد از عید شکرگزاری آمریکا برگزار میشه و فروشگاه‌ها تو سراسر دنیا (به جز ایران) محصولاتشون رو با تخفیف‌های ویژه می‌فروشن. @DrTeL",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/drtel/73239?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/JJvxZRo_JSk3zK0qrc0rlfnNMbtKnuQzkCZ9RdmaHoCEvFcJxhh73tqyU8UHGzXmG3eTGl339cdbuXm-OvLW8PSUO8OqfdEDMpdpsyk5ag4r6_rWhBZX0BErrpX13J1umSsovm9dB2XVuIfaJHnwxZUN8jYHW57yb8bXLzNP39J5WZoZN9q4tTc4mZ26MqQwB6qWPkt-6QHI_B8Mlw43hRnPLkLhV63SRXIdXDcAEm0B52sMvyTr7ndk0ZJt28UAtAeOl3M5pjkXfJ-S-GMeoPyCWNZItCnndIBf4IU7dYxSra9L2F6kSk4ozYc1Zt_GuTDf9J9nIHMSMgmjBZXCQw.jpg",
-          "thumbnail_path": "channels/drtel/media/22397ba412a5a8e07393727a.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.029601029601
-        },
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/drtel/73236?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/DGbEgBaFKCGKnF324L6r6XJNKxoAlIwtsDq6msMca5eClehja9XQCg0Bpf4zyIrxyHflkfhtiP46bjba1U4v8thxv3vUrr3qOwLgLCAKYeVe5FwtY32rfr4XgMzWGFyo7giIQ9jDJHfUANj5XZn15nUvgcY9dXcRuVYwIjQxmdFLlznmMYeD_Jz7HEcKxsAzOEtqEtA7WPRGUUr8-xpovOygaaWOx_17vI1WdsZ_u_TZNGJ5xoKWN2MWJt51XWNa2z6B2pOOc-353HChX3N-hCmH46dmWiFS3SzyHi0h7_pKJHEDNTY_1RWMf8gXsP0mq-atjGtX2P4SZFsxXyIfFA",
-          "thumbnail_path": "channels/drtel/media/b3985b697a32e2048815fddb.jpg",
-          "duration_label": "0:54",
-          "aspect_ratio": null
-        },
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/drtel/73237?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/AAKCF1MwVpGYGOw6VpGOiyk_IXCBu7-fCXEUhaJr1lYtKVE-Oj7xmRQGiAzUAM3roBY2Wn2nT1vvlB4P7Lsv1LEjTcSUnTsY1Y-sUZBGPY3SPY2pPZDBFDq9q3YmLc_I9Y0orYieXJjVqsqRAsovIGrOHMFj0iRJEDquT7wy9QgkFegyQVhqUttsNPvmrIfcUKXIfqzYbuVQZwQr5c-TSFHlu_mXu6-HqgDeuimtXv5eXSo52Zg-QSWGyW39yTE3snfvrVyaZApRcsEDfSlYiSpFE9wv0AnYdwfYNyVRMJI3kp-wLK9ePhmYWV2ZypuP-2pFxZ9xrYxPQeG3_rfJgg",
-          "thumbnail_path": "channels/drtel/media/e0714089fe2254467addd22e.jpg",
-          "duration_label": "0:59",
-          "aspect_ratio": null
-        },
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/drtel/73238?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/nNmlra_lF3KszG4j327eN-TDECtsuFQpy_bO0auvJtBu0lwv0vyvKmtTL-p1kPWh00cFkvmPygwI2ojgSnRKXjsD16sS5aWnRV6PrdNinTIWbkmRiPpcnDdauYjzgSKc3RKU2MY9yMizUCVzDJ9Zckxxx7IjxEJ_iSCG7GgEpaMbt3pqDKyTXp79K_aImPYjP-G-VgbP3LMynTKI9R28P-nGRvyWF6gmXLKy-rM3W0I3MU5tVJZNzOQvnD90g3v7zoN-bWHUDFv8ZZ1_DkoyanLIRRb4oh6_41CEgVeNkue0cxkvXhjahejEuhMU0tHZPxdlCMosrufKT63v-feV6A",
-          "thumbnail_path": "channels/drtel/media/ac1153e22b2d7f2bc48ac28b.jpg",
-          "duration_label": "0:25",
-          "aspect_ratio": null
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "6.31K"
-        },
-        {
-          "emoji": "🤣",
-          "count": "2.02K"
-        },
-        {
-          "emoji": "🖕",
-          "count": "1.38K"
-        },
-        {
-          "emoji": "🤬",
-          "count": "425"
-        },
-        {
-          "emoji": "💔",
-          "count": "181"
-        },
-        {
-          "emoji": "👍",
-          "count": "45"
-        },
-        {
-          "emoji": "🗿",
-          "count": "26"
-        },
-        {
-          "emoji": "🤯",
-          "count": "17"
-        },
-        {
-          "emoji": "😁",
-          "count": "12"
-        },
-        {
-          "emoji": "👎",
-          "count": "9"
-        },
-        {
-          "emoji": "👏",
-          "count": "3"
-        }
-      ],
-      "views_label": "161K",
-      "posted_at": "2026-11-27T08:42:20+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73236"
-    },
-    {
-      "id": "drtel/73235",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> <b>تصورت از سال 2075 رو بگو، 20,000 دلار جایزه بگیر؛</b><br><br>این سایت : <br><br><a href=\"https://work.crowdplat.com/challenge/life-2075\" target=\"_blank\" rel=\"noopener\">https://work.crowdplat.com/challenge/life-2075</a><br><br> یه مسابقهٔ ایده‌پردازی برای ناساست که از مردم عادی دعوت کرده ایده بدن:<br><br><b>موضوعش اینه که فکر کنن زندگی </b><b><tg-emoji emoji-id=\"5399898266265475100\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8C8D.png')\"><b>🌍</b></i></tg-emoji></b><b> تو سال 2075 چطور میتونه باشه، مخصوصاً با نقش هواپیماها</b><b><tg-emoji emoji-id=\"5237795059369257857\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9BAC.png')\"><b>🛬</b></i></tg-emoji></b><b>، فضاپیماها و سیستم‌های هوافضا.</b><br><blockquote>ناسا میخواد بدونه مردم چی تو سرشون دارن دربارهٔ آینده، نه اینکه یه مهندس متخصص نقشهٔ فنی بکشه. ایده‌ها باید بیشتر مفهومی و آینده‌نگرانه باشن.<br></blockquote><blockquote>جایزه‌ش جمعا 20 هزار دلاره، ورودش هم کاملا رایگانه.</blockquote><br><blockquote>مهلت ارسال هم تا 18 ژانویه 2027 (۲۸دی۱۴۰۵) هست.</blockquote><br>اگه ایده‌ت خوب دربیاد، هم ممکنه پول بگیری هم اینکه ناسا ایده‌ت رو ببینه و شاید ازش استفاده کنن..<br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a>",
-      "plain_text": "🔴 تصورت از سال 2075 رو بگو، 20,000 دلار جایزه بگیر؛ این سایت : https://work.crowdplat.com/challenge/life-2075 یه مسابقهٔ ایده‌پردازی برای ناساست که از مردم عادی دعوت کرده ایده بدن: موضوعش اینه که فکر کنن زندگی 🌍 تو سال 2075 چطور میتونه باشه، مخصوصاً با نقش هواپیماها🛬، فضاپیماها و سیستم‌های هوافضا. ناسا میخواد بدونه مردم چی تو سرشون دارن دربارهٔ آینده، نه اینکه یه مهندس متخصص نقشهٔ فنی بکشه. ایده‌ها باید بیشتر مفهومی و آینده‌نگرانه باشن. جایزه‌ش جمعا 20 هزار دلاره، ورودش هم کاملا رایگانه. مهلت ارسال هم تا 18 ژانویه 2027 (۲۸دی۱۴۰۵) هست. اگه ایده‌ت خوب دربیاد، هم ممکنه پول بگیری هم اینکه ناسا ایده‌ت رو ببینه و شاید ازش استفاده کنن.. @DrTeL",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/drtel/73235",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/IFUjt82XeKVquc6jDoLzEqC2ca-C_R3dNy0l1B-FHILC4A5ovYgEMXEilrpSnpPLq67xhYUepIJQxBcnm7H2ZiktGbram7N9qbK00bR9jRz5G6wgRalW65JuxJmPedUqqjTtxzm4dYSZcjQEw41-SpPzHFdPi6PGnXsLFBTfW9uKF_Hu5gHBBrLTVNFtPEMerfb4MPyysAdnjXeCt8abYY-AcL-ntkU21TxtdehibFO5kQijWFYr5-i1AbcnQc5tz8ADqlr568rIlHe_24lrQrCyX5LnjqSD0m-XR9goqalFWcbzx_m9arhEO4kyklTJtf13h5fdiNM-cZhZDlGyfw.jpg",
-          "thumbnail_path": "channels/drtel/media/69bb9f652d7bf0f127c08b91.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.5009380863039399
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "⭐",
-          "count": "1"
-        },
-        {
-          "emoji": "❤",
-          "count": "3.52K"
-        },
-        {
-          "emoji": "🤣",
-          "count": "600"
-        },
-        {
-          "emoji": "🔥",
-          "count": "59"
-        },
-        {
-          "emoji": "👍",
-          "count": "51"
-        },
-        {
-          "emoji": "🖕",
-          "count": "39"
-        },
-        {
-          "emoji": "💔",
-          "count": "30"
-        },
-        {
-          "emoji": "😁",
-          "count": "13"
-        },
-        {
-          "emoji": "🗿",
-          "count": "12"
-        },
-        {
-          "emoji": "👏",
-          "count": "8"
-        },
-        {
-          "emoji": "😈",
-          "count": "6"
-        },
-        {
-          "emoji": "👾",
-          "count": "6"
-        }
-      ],
-      "views_label": "189K",
-      "posted_at": "2026-11-26T22:50:55+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73235"
-    },
-    {
-      "id": "drtel/73234",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5785176958933408991\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B5.png')\"><b>🔵</b></i></tg-emoji><b> « نبرد سرخ‌پوشان با گربه‌سیاه لیگ؛ پرسپولیس در آزمون سخت اراک!! »</b> <tg-emoji emoji-id=\"5469785308386041323\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A5.png')\"><b>💥</b></i></tg-emoji><tg-emoji emoji-id=\"5431449001532594346\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA1.png')\"><b>⚡️</b></i></tg-emoji><br><br><b>[</b> <a href=\"http://Sportn5b2.com/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><b>آلومینیوم</b></a> <tg-emoji emoji-id=\"5807786796355952531\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9FA2.png')\"><b>🟢</b></i></tg-emoji> <tg-emoji emoji-id=\"5881739793821344050\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F869A.png')\"><b>🆚</b></i></tg-emoji> <tg-emoji emoji-id=\"5807435476621080052\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji> <a href=\"http://Sportn5b2.com/\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><b>پرسپولیس</b></a><b> ]</b><br><br><tg-emoji emoji-id=\"5780755238562570238\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29ABD.png')\"><b>⚽️</b></i></tg-emoji> پرسپولیس در این دیدار برای کسب سه امتیاز به میدان می‌رود، اما بازی در اراک می‌تواند برای سرخ‌پوشان دشوار باشد. آلومینیوم معمولاً مقابل تیم‌های بزرگ با تمرکز دفاعی و پرس در میانه زمین ظاهر می‌شود. پرسپولیس برای شکستن خط دفاع میزبان به گردش سریع توپ و استفاده از کناره‌ها نیاز دارد. اگر آلومینیوم بتواند فضاهای پشت مدافعان را هدف بگیرد، شانس خلق موقعیت خواهد داشت. در مجموع، پرسپولیس روی کاغذ برتری دارد، اما نباید انتظار بازی یک‌طرفه‌ای داشت.<br><br><blockquote><tg-emoji emoji-id=\"5787541587537960743\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B5.png')\"><b>🔵</b></i></tg-emoji> &nbsp;&nbsp; بونوس ویژه ثبت‌نام برای کاربران سایت، با شارژ حساب از طریق کریپتو ۴٪ بیشتر از مبلغ شارژ حساب دریافت کنید.<br></blockquote><tg-emoji emoji-id=\"5787272602326147993\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9497.png')\"><b>🔗</b></i></tg-emoji> <b>برای پیش‌بینی این دیدار همین حالا وارد ربات رسمی اسپورت‌نود شو و پیش‌بینی خودتو با بونوس ویژه ثبت کن: </b><tg-emoji emoji-id=\"5231102735817918643\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"5785389950656586295\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B5.png')\"><b>🔵</b></i></tg-emoji> <a href=\"https://t.me/Sportnavad_bot\" target=\"_blank\">@Sportnavad_bot</a><br><tg-emoji emoji-id=\"5785389950656586295\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B5.png')\"><b>🔵</b></i></tg-emoji> <a href=\"https://t.me/Sportnavad_bot\" target=\"_blank\">@Sportnavad_bot</a><br><br><tg-emoji emoji-id=\"5787272602326147993\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9497.png')\"><b>🔗</b></i></tg-emoji> <b>کانال رسمی اسپورت نود:</b><tg-emoji emoji-id=\"5231102735817918643\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"5785385999286673311\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B5.png')\"><b>🔵</b></i></tg-emoji> <a href=\"https://t.me/Sportnavad\" target=\"_blank\">@Sportnavad</a>",
-      "plain_text": "🔵 « نبرد سرخ‌پوشان با گربه‌سیاه لیگ؛ پرسپولیس در آزمون سخت اراک!! » 💥⚡️ [ آلومینیوم 🟢 🆚 🔴 پرسپولیس ] ⚽️ پرسپولیس در این دیدار برای کسب سه امتیاز به میدان می‌رود، اما بازی در اراک می‌تواند برای سرخ‌پوشان دشوار باشد. آلومینیوم معمولاً مقابل تیم‌های بزرگ با تمرکز دفاعی و پرس در میانه زمین ظاهر می‌شود. پرسپولیس برای شکستن خط دفاع میزبان به گردش سریع توپ و استفاده از کناره‌ها نیاز دارد. اگر آلومینیوم بتواند فضاهای پشت مدافعان را هدف بگیرد، شانس خلق موقعیت خواهد داشت. در مجموع، پرسپولیس روی کاغذ برتری دارد، اما نباید انتظار بازی یک‌طرفه‌ای داشت. 🔵 بونوس ویژه ثبت‌نام برای کاربران سایت، با شارژ حساب از طریق کریپتو ۴٪ بیشتر از مبلغ شارژ حساب دریافت کنید. 🔗 برای پیش‌بینی این دیدار همین حالا وارد ربات رسمی اسپورت‌نود شو و پیش‌بینی خودتو با بونوس ویژه ثبت کن: 👇 🔵 @Sportnavad_bot 🔵 @Sportnavad_bot 🔗 کانال رسمی اسپورت نود:👇 🔵 @Sportnavad",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/drtel/73234",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/Co9wn40HZoeA0a4EMmyBqAUXpDdKM3RlACnkihdhnzL234BgR4GWuQQaXpUuQS5u3fZXyEPAwfz8LRAuz6rjQr7mh66ONd9r4d-RCUSMQKMB9jOmumhiHi4FNpXPaWWretlGrXQtY_1zz5HNaSB9OF7Um6TuIYv-eKd6dosUwS1SZpYvGEDTFIriDaYT6n1ojW6uJ29Fp149mCbCtBfVkvuKGGogD411qdXSuik2qn58CtP4kkH9ktrYRHToNh9aOxxAr7phYSQ3zT8h8aovN_97IoW-PKNmO-qJWBOVLbkh-SXXiHY-L-bHmaSc18Qs1REH9h8QSZweAcuT_X3Huw.jpg",
-          "thumbnail_path": "channels/drtel/media/cbb28b654dab7f86a4a5ba38.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "1.7K"
-        },
-        {
-          "emoji": "🖕",
-          "count": "64"
-        },
-        {
-          "emoji": "🤣",
-          "count": "22"
-        },
-        {
-          "emoji": "👎",
-          "count": "12"
-        },
-        {
-          "emoji": "👍",
-          "count": "5"
-        },
-        {
-          "emoji": "☃",
-          "count": "3"
-        },
-        {
-          "emoji": "🤬",
-          "count": "2"
-        },
-        {
-          "emoji": "🤝",
-          "count": "1"
-        }
-      ],
-      "views_label": "182K",
-      "posted_at": "2026-11-26T22:50:53+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73234"
-    },
-    {
-      "id": "drtel/73233",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> <b>به کره‌شمالی<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F87B0F09F87B5.png')\"><b>🇰🇵</b></i> خوش آمدید؛<br></b><br>مصوبه‌های جدید مجلس:<br><b><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AB.png')\"><b>▫️</b></i>2 تا 5 سال زندان برای برگزاری بدون مجوز دوره ها، کلاس‌ها، کارگاه‌ها یا همایش‌های حضوری و مجازی در ایران و خارج.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AB.png')\"><b>▫️</b></i>تولید اثر در فضای مجازی در صورتی که احکام دینی رو زیر سوال ببره یا تصویری ناروا از جامعه و دستاوردهای انقلاب نشون بده، موجب محرومیت دائم از حقوق اجتماعی میشه.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AB.png')\"><b>▫️</b></i>هر کس با تحلیل‌های خلاف واقع و پیشنهادهای سیاستی، موجب لطمه به مصالح و منافع نظام بشه یا موجب کاهش مشارکت در انتخابات بشه مجرمه و به بیش از 25 سال زندان محکوم میشه.</b><br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a> | هم‌میهن",
-      "plain_text": "🔴 به کره‌شمالی🇰🇵 خوش آمدید؛ مصوبه‌های جدید مجلس: ▫️2 تا 5 سال زندان برای برگزاری بدون مجوز دوره ها، کلاس‌ها، کارگاه‌ها یا همایش‌های حضوری و مجازی در ایران و خارج. ▫️تولید اثر در فضای مجازی در صورتی که احکام دینی رو زیر سوال ببره یا تصویری ناروا از جامعه و دستاوردهای انقلاب نشون بده، موجب محرومیت دائم از حقوق اجتماعی میشه. ▫️هر کس با تحلیل‌های خلاف واقع و پیشنهادهای سیاستی، موجب لطمه به مصالح و منافع نظام بشه یا موجب کاهش مشارکت در انتخابات بشه مجرمه و به بیش از 25 سال زندان محکوم میشه. @DrTeL | هم‌میهن",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/drtel/73233",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/uebdIF0tKI_8E5otRPWmgi5MEN0Ysdd1nFgHDvuXVJ_XaotI7TuXJXXjp5pAN61MMAcD_sRB5GY4dCMsdbAGRBaRND1UcLhyyfyDE-UZdZ84pcxg-I9XG-NFwfTvnytlJv-RjsMF96hRKQRY4L8TXVyiB9mM2aBXPWlV0DaDLqbFgexe7xYIV_SJyCE26ZJ2-i6pGj_br6DCRyLH2VbWJ9xn3bv-eD_C3F0yaoVG1-KRKDto9TvdGdo2MiUMX_nO1fVSkD8QgH-M1FFMHf-Ol7Ym-NmswciiUewKzDrX2c1q8690i4H_cA8kQ-EcH68cOpGGqKC8JW3jvp7Od2f_7Q.jpg",
-          "thumbnail_path": "channels/drtel/media/438e5179e3bf97824a2ff1f7.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.550387596899225
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "⭐",
-          "count": "1"
-        },
-        {
-          "emoji": "🖕",
-          "count": "10.8K"
-        },
-        {
-          "emoji": "❤",
-          "count": "2.62K"
-        },
-        {
-          "emoji": "🤣",
-          "count": "457"
-        },
-        {
-          "emoji": "🤬",
-          "count": "164"
-        },
-        {
-          "emoji": "😐",
-          "count": "135"
-        },
-        {
-          "emoji": "👏",
-          "count": "65"
-        },
-        {
-          "emoji": "👍",
-          "count": "61"
-        },
-        {
-          "emoji": "💔",
-          "count": "18"
-        },
-        {
-          "emoji": "🤯",
-          "count": "10"
-        },
-        {
-          "emoji": "🗿",
-          "count": "7"
-        },
-        {
-          "emoji": "👎",
-          "count": "6"
-        }
-      ],
-      "views_label": "194K",
-      "posted_at": "2026-11-26T21:50:18+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73233"
-    },
-    {
-      "id": "drtel/73232",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>آموزش‌وپرورش درباره این وحشی‌گری:  همه دانش‌آموزها تو سلامت کامل هستن و هیچکدوم دچار جراحت یا آسیب جدی نشدن<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9890.png')\"><b>😐</b></i>  @DrTeL",
-      "plain_text": "🔴آموزش‌وپرورش درباره این وحشی‌گری: همه دانش‌آموزها تو سلامت کامل هستن و هیچکدوم دچار جراحت یا آسیب جدی نشدن😐 @DrTeL",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/drtel/73232",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/nGO6NLmiKcgcSR3nuZxVvQLZhwNZmVOpbv-ILRDLA876XG4Cl9arXaF7Jg9fpChGgPCriRVg6nWbxarsE8saGCUwJQJ0BM0x5AIXjDuWkPuN9Z6HAGr0ZEjAhb-qu47wyDqqsT83FqVLZDqbGoCQ-HxFkUN6RyKVTvpv65MLMOgxuDOxj5UuEusPxxGmewcMk4WQXs3L4giKtXEfVuk7d4fi1DkTBUsiLhwZcNPPEPaMgKJD91uTdRvwJhuRfbnhdO6HAkZpCFoPspyA2zR6FPu3l8WWzg61KgYqNzdqA4BzXoT4FeuwjWsmTTziZNtGXXQBEAg5nEOq6V-w893MVQ.jpg",
-          "thumbnail_path": "channels/drtel/media/ece2e9e264b81ad48ce1abcc.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "8.93K"
-        },
-        {
-          "emoji": "💔",
-          "count": "1.15K"
-        },
-        {
-          "emoji": "👍",
-          "count": "232"
-        },
-        {
-          "emoji": "🖕",
-          "count": "76"
-        },
-        {
-          "emoji": "🤣",
-          "count": "59"
-        },
-        {
-          "emoji": "👎",
-          "count": "21"
-        },
-        {
-          "emoji": "🫡",
-          "count": "18"
-        },
-        {
-          "emoji": "🤬",
-          "count": "15"
-        },
-        {
-          "emoji": "😁",
-          "count": "11"
-        },
-        {
-          "emoji": "🗿",
-          "count": "6"
-        },
-        {
-          "emoji": "😈",
-          "count": "5"
-        }
-      ],
-      "views_label": "190K",
-      "posted_at": "2026-11-26T21:32:08+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73232"
-    },
-    {
-      "id": "drtel/73231",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> هشدار -  ویدئو بالا حاوی صحنه‌های به شدت دلخراش<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F949E.png')\"><b>🔞</b></i> و مقدار زیادی حرومزادگیه؛  <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>دیروز تو دزفول - خوزستان، پدر یکی از دانش‌آموزها بخاطر اینکه پسرش تو مدرسه دعوا کرده و کتک خورده بود؛   اينجوری وحشیانه به مدرسه حمله کرد و 2 دانش‌آموز رو به شدید‌ترین شکل ممکن…",
-      "plain_text": "⚠️ هشدار - ویدئو بالا حاوی صحنه‌های به شدت دلخراش🔞 و مقدار زیادی حرومزادگیه؛ 🔴دیروز تو دزفول - خوزستان، پدر یکی از دانش‌آموزها بخاطر اینکه پسرش تو مدرسه دعوا کرده و کتک خورده بود؛ اينجوری وحشیانه به مدرسه حمله کرد و 2 دانش‌آموز رو به شدید‌ترین شکل ممکن…",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/drtel/73231",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/L0Tq0SsgHIgOSpcPXQlhiKwGYcN4LjaqQQMwH-jR0W7YqTYzkRJvfxSMHalyFc76s0p2jSwrfJzseh_hSFMJgYyZ5Xaec44PTcIXfetwQgo50mWVu7oi7ZfyNroLpp6koawi73MQuf7KyulQtkYy4wzt4yP6uAJfWGQ9ZuJdgcufy236THb-n_iaqhEkWsO9GSPXiIlec3Dhv-mVbuzCUNb4e_Rc-Bpj69FQarRYRk-1-dOdiqDFA3JQQGDTvTEb0Ll3qGMZtj9JjhuhV-QWP8azQ8npbqwTT7NotWwnB07thwLI9cmByn40EvWvGpZxluAgGc6nkwccMkzaOyIiFw.jpg",
-          "thumbnail_path": "channels/drtel/media/5682ba479aa6eff060ce8a7c.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.4285714285714286
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "😐",
-          "count": "6.88K"
-        },
-        {
-          "emoji": "❤",
-          "count": "2.49K"
-        },
-        {
-          "emoji": "🖕",
-          "count": "838"
-        },
-        {
-          "emoji": "🤣",
-          "count": "425"
-        },
-        {
-          "emoji": "🤬",
-          "count": "143"
-        },
-        {
-          "emoji": "💔",
-          "count": "58"
-        },
-        {
-          "emoji": "👍",
-          "count": "22"
-        },
-        {
-          "emoji": "🔥",
-          "count": "11"
-        },
-        {
-          "emoji": "😁",
-          "count": "11"
-        },
-        {
-          "emoji": "🗿",
-          "count": "8"
-        },
-        {
-          "emoji": "👎",
-          "count": "4"
-        }
-      ],
-      "views_label": "178K",
-      "posted_at": "2026-11-26T21:17:30+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73231"
-    },
-    {
-      "id": "drtel/73230",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "تا یماه تو ذهنم سناریو میسازم من اونجا بودم چطوری میزدم مادر یارو میگاییدم",
-      "plain_text": "تا یماه تو ذهنم سناریو میسازم من اونجا بودم چطوری میزدم مادر یارو میگاییدم",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "5.09K"
-        },
-        {
-          "emoji": "👍",
-          "count": "3.39K"
-        },
-        {
-          "emoji": "🤣",
-          "count": "521"
-        },
-        {
-          "emoji": "🖕",
-          "count": "64"
-        },
-        {
-          "emoji": "🔥",
-          "count": "45"
-        },
-        {
-          "emoji": "👌",
-          "count": "27"
-        },
-        {
-          "emoji": "👎",
-          "count": "23"
-        },
-        {
-          "emoji": "💔",
-          "count": "13"
-        },
-        {
-          "emoji": "🦄",
-          "count": "11"
-        },
-        {
-          "emoji": "🕊",
-          "count": "4"
-        },
-        {
-          "emoji": "🤝",
-          "count": "4"
-        }
-      ],
-      "views_label": "177K",
-      "posted_at": "2026-11-26T21:08:32+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73230"
-    },
-    {
-      "id": "drtel/73229",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "انقدری که از فیلم بر دار اعصابم خورد شد از کسی که داره میزنه نشد",
-      "plain_text": "انقدری که از فیلم بر دار اعصابم خورد شد از کسی که داره میزنه نشد",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "⭐",
-          "count": "2"
-        },
-        {
-          "emoji": "❤",
-          "count": "4.68K"
-        },
-        {
-          "emoji": "👍",
-          "count": "4.53K"
-        },
-        {
-          "emoji": "🤣",
-          "count": "388"
-        },
-        {
-          "emoji": "👎",
-          "count": "243"
-        },
-        {
-          "emoji": "🤬",
-          "count": "65"
-        },
-        {
-          "emoji": "💔",
-          "count": "35"
-        },
-        {
-          "emoji": "🖕",
-          "count": "30"
-        },
-        {
-          "emoji": "😐",
-          "count": "20"
-        },
-        {
-          "emoji": "🤝",
-          "count": "11"
-        },
-        {
-          "emoji": "🤔",
-          "count": "7"
-        },
-        {
-          "emoji": "👾",
-          "count": "6"
-        }
-      ],
-      "views_label": "182K",
-      "posted_at": "2026-11-26T20:50:48+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73229"
-    },
-    {
-      "id": "drtel/73228",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> هشدار -  ویدئو بالا حاوی صحنه‌های به شدت دلخراش<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F949E.png')\"><b>🔞</b></i> و مقدار زیادی حرومزادگیه؛<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>دیروز تو دزفول - خوزستان، پدر یکی از دانش‌آموزها بخاطر اینکه پسرش تو مدرسه دعوا کرده و کتک خورده بود؛<br><br> اينجوری وحشیانه به مدرسه حمله کرد و 2 دانش‌آموز رو به شدید‌ترین شکل ممکن و تا حد مرگ کتک زد!<br><br>+ ماموران پاسگاه انتظامی شهیون این فرد رو دستگیر کردن.<br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a>",
-      "plain_text": "⚠️ هشدار - ویدئو بالا حاوی صحنه‌های به شدت دلخراش🔞 و مقدار زیادی حرومزادگیه؛ 🔴دیروز تو دزفول - خوزستان، پدر یکی از دانش‌آموزها بخاطر اینکه پسرش تو مدرسه دعوا کرده و کتک خورده بود؛ اينجوری وحشیانه به مدرسه حمله کرد و 2 دانش‌آموز رو به شدید‌ترین شکل ممکن و تا حد مرگ کتک زد! + ماموران پاسگاه انتظامی شهیون این فرد رو دستگیر کردن. @DrTeL",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/drtel/73228",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/KFd_yg0amwwI0D8Cr9lYvTbSCIhXjKc9GwZJ0-nWVLeodddVvj8Yf5sQNbXdl8Ct8VfgH2NWayVpVCqJ4xQxiF6COH7CYA4y3zjHPfeVGZfLRCz4Sz-ZGc1flRU8CSVXIGpqX1J3GFsGhb9O6-IxJHK5V6A5lMOYRTDTCvgp4ne5wY6CqUIl0fjgHtmriCxeZSB6lGBxpuk9XJQg8sDaAoFTojTPSLy1juenng4iTbfwOzj_BhhBCXJPlh000x9aRdNF0HE1XJCfjDUQflRDBq4fcJFgCoK3S4xUnORieHT4JoWdQ6tSj7XD8euvWqvQkxXaRIm1E1cm8kbfrG36LA",
-          "thumbnail_path": "channels/drtel/media/7711a2f9b38fdd88d5380377.jpg",
-          "duration_label": "0:26",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "⭐",
-          "count": "2"
-        },
-        {
-          "emoji": "🤬",
-          "count": "10.8K"
-        },
-        {
-          "emoji": "❤",
-          "count": "2.32K"
-        },
-        {
-          "emoji": "💔",
-          "count": "848"
-        },
-        {
-          "emoji": "🤣",
-          "count": "587"
-        },
-        {
-          "emoji": "😐",
-          "count": "427"
-        },
-        {
-          "emoji": "🖕",
-          "count": "220"
-        },
-        {
-          "emoji": "🔥",
-          "count": "64"
-        },
-        {
-          "emoji": "👍",
-          "count": "55"
-        },
-        {
-          "emoji": "🤯",
-          "count": "45"
-        },
-        {
-          "emoji": "😭",
-          "count": "28"
-        },
-        {
-          "emoji": "🐳",
-          "count": "8"
-        }
-      ],
-      "views_label": "203K",
-      "posted_at": "2026-11-26T20:36:47+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73228"
-    },
-    {
-      "id": "drtel/73227",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>دومین مرزِ ایران<tg-emoji emoji-id=\"5881842877331411753\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F87AEF09F87B7.png')\"><b>🇮🇷</b></i></tg-emoji> و عراق<tg-emoji emoji-id=\"5229059314932528805\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F87AEF09F87B6.png')\"><b>🇮🇶</b></i></tg-emoji> هم بسته شد!  گذرگاه مرزیِ \"مندلی\" که یکی از مهمترین مرزهای ایران و عراق توی تجارت به حساب میومد، به دستور مستقیم عراق بسته شد.  @DrTeL | ایرنا",
-      "plain_text": "🔴دومین مرزِ ایران🇮🇷 و عراق🇮🇶 هم بسته شد! گذرگاه مرزیِ \"مندلی\" که یکی از مهمترین مرزهای ایران و عراق توی تجارت به حساب میومد، به دستور مستقیم عراق بسته شد. @DrTeL | ایرنا",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/drtel/73227",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/daXhR3Xmn0qUmf6btyRd8Nu5Liwi4Bzy9ihZTtry87czjcFquQyoqsI5_NyImvymLfei4Xlv6doOycJHqzRi1-80-XGlRnsL-5PlakvHgI5Q0zQo-RDM4OxLc_wL1b_plGQPYDPVupTfayvhF4lIWCWnDufRT1-rvZ4mSnaieVc4KlXNU-wcr_inkzD9sG0mNptM84WObOWqPlD7jb52ueH3NFtQLkFc8IwWams809tJF3ZPcnx9e8eceUc3tXtvuEDjGCeV2TiS9rGghGWuG3hiq-hHwTQEeUSOEQfug_oJ1ultXLxISUEA8rFe-qvGNjC19KpeKXRa3r8UMO1xBQ",
-          "thumbnail_path": "channels/drtel/media/4bd3be05c53dc5a40065043b.jpg",
-          "duration_label": "0:41",
-          "aspect_ratio": 1.7931034482758546
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "4.22K"
-        },
-        {
-          "emoji": "🤣",
-          "count": "1.27K"
-        },
-        {
-          "emoji": "🖕",
-          "count": "397"
-        },
-        {
-          "emoji": "🔥",
-          "count": "296"
-        },
-        {
-          "emoji": "🤬",
-          "count": "88"
-        },
-        {
-          "emoji": "💔",
-          "count": "79"
-        },
-        {
-          "emoji": "👍",
-          "count": "45"
-        },
-        {
-          "emoji": "👏",
-          "count": "38"
-        },
-        {
-          "emoji": "😐",
-          "count": "31"
-        },
-        {
-          "emoji": "👨‍💻",
-          "count": "5"
-        },
-        {
-          "emoji": "👎",
-          "count": "2"
-        }
-      ],
-      "views_label": "184K",
-      "posted_at": "2026-11-26T20:05:58+00:00",
-      "edited": true,
-      "permalink": "https://t.me/drtel/73227"
-    },
-    {
-      "id": "drtel/73226",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>واکنش‌های بین‌المللی به حمله پهپادی ایران به کویت<tg-emoji emoji-id=\"5429154466794317724\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F87B0F09F87BC.png')\"><b>🇰🇼</b></i></tg-emoji> و کشته شدن 2 شهروند ایتالیایی:  <tg-emoji emoji-id=\"5305510643334426013\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F87AEF09F87B9.png')\"><b>🇮🇹</b></i></tg-emoji> ایتالیا:  اعتراض رسمی خودمون رو به سفارت جمهوری اسلامی ابلاغ می‌کنیم؛ هیچ دلیلی واسه حمله به کشورهای عربی که تو جنگ دخالتی ندارن، وجود نداره. <tg-emoji emoji-id=\"5305709916932056781\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F87B8F09F87A6.png')\"><b>🇸🇦</b></i></tg-emoji> عربستان: ایران مسئول پیامدهای…",
-      "plain_text": "🔴واکنش‌های بین‌المللی به حمله پهپادی ایران به کویت🇰🇼 و کشته شدن 2 شهروند ایتالیایی: 🇮🇹 ایتالیا: اعتراض رسمی خودمون رو به سفارت جمهوری اسلامی ابلاغ می‌کنیم؛ هیچ دلیلی واسه حمله به کشورهای عربی که تو جنگ دخالتی ندارن، وجود نداره. 🇸🇦 عربستان: ایران مسئول پیامدهای…",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/drtel/73226",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/YVSDprgEDUgVCvMMEExAHGwEiHzH-CH6yS7k1mvlXpizu4EsvbUfYFjNf2SQfTqsE0srIyBiFdtkrD7HXl0xcy6o-Y-ul_CziSBXur_BoqORVrfx-T1DwkksLl-quEl3FlkudF2BkA4uGUCL9Ewe12x1qeAHWQzJiwupK4lBr7x9MWBGP0EB2G7LyA2nzBfFAG8QvN3OOF6Kf8vYetLNfKjhDvUQLTFL_A8XUp5hyV0rZrjr6p-xXRzIF0ny9bIUq_nxBvecWNsF0pwPkRBz48S1Dfl4q5VdFHAWw4FDH3ToR-j1Rfh7AbhMLzwAXfksUvOfBSKA5QB8t4rglf7ZBA.jpg",
-          "thumbnail_path": "channels/drtel/media/cc2afd07374faeb39d20d071.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.7777777777777777
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "5.43K"
-        },
-        {
-          "emoji": "❤",
-          "count": "2.12K"
-        },
-        {
-          "emoji": "👍",
-          "count": "127"
-        },
-        {
-          "emoji": "🖕",
-          "count": "115"
-        },
-        {
-          "emoji": "😐",
-          "count": "35"
-        },
-        {
-          "emoji": "😁",
-          "count": "34"
-        },
-        {
-          "emoji": "🗿",
-          "count": "18"
-        },
-        {
-          "emoji": "👨‍💻",
-          "count": "11"
-        },
-        {
-          "emoji": "🤔",
-          "count": "8"
-        },
-        {
-          "emoji": "👎",
-          "count": "7"
-        },
-        {
-          "emoji": "🐳",
-          "count": "3"
-        }
-      ],
-      "views_label": "184K",
-      "posted_at": "2026-11-26T19:24:55+00:00",
-      "edited": true,
-      "permalink": "https://t.me/drtel/73226"
-    },
-    {
-      "id": "drtel/73225",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/h2E_rXGzz_u7cMk3lV399emifpkTXbCSMrMNSmAadDDupePIIPirT1kfBXO4e2zA2xEwfJxNo3UCkydjHj98xsevsSlzG4wsGwgSua7G--2cn8CAbl6JzCph0qwHdkX8YEy2pGcE91PqKbpwLFH7A5korC7RX-wDVQ74pbLZ5R-0ibW-tOZvFUj01Pc58eWdyI3pgvdBLAdGzd-DIpDDOgcYBc_TrFvxUbE2Nu5FWPgchC4mjXUw1SR7-BNJnno9VBkQFqwH_2ToDCsRz6bScC6JYjepOIFkfi6cUqd5p5TxxKKzHJqH7iveOQgCEXAPJjXIFUylgnvLSusNHN0KbQ.jpg",
-      "author_photo_path": "channels/drtel/media/d2ea008ad4ddd07b933dce07.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>بیانیه نیروهای مسلح کویت : امروز طی حمله پهپادی ایران به یکی از مراکز حیاتی کویت، بر اثر اصابت ترکش‌ها، 4 نفر کشته و زخمی شدن!  <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AA.png')\"><b>▪</b></i>︎ 1 شهروند کویتی<tg-emoji emoji-id=\"5429154466794317724\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F87B0F09F87BC.png')\"><b>🇰🇼</b></i></tg-emoji> (زخمی) <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AA.png')\"><b>▪</b></i>︎ 2 شهروند ایتالیایی<tg-emoji emoji-id=\"5884466694327375543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F87AEF09F87B9.png')\"><b>🇮🇹</b></i></tg-emoji> (کشته) <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AA.png')\"><b>▪</b></i>︎ 1شهروند پاکستانی<tg-emoji emoji-id=\"5269660289321679111\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F87B5F09F87B0.png')\"><b>🇵🇰</b></i></tg-emoji> (زخمی)   این حمله خسارت‌های مادی هم به همراه داشته.…",
-      "plain_text": "🔴بیانیه نیروهای مسلح کویت : امروز طی حمله پهپادی ایران به یکی از مراکز حیاتی کویت، بر اثر اصابت ترکش‌ها، 4 نفر کشته و زخمی شدن! ▪︎ 1 شهروند کویتی🇰🇼 (زخمی) ▪︎ 2 شهروند ایتالیایی🇮🇹 (کشته) ▪︎ 1شهروند پاکستانی🇵🇰 (زخمی) این حمله خسارت‌های مادی هم به همراه داشته.…",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/drtel/73225",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/OjQZbEmdiwsVs_YRAWPKnXbSC9mEw_3WzSC1hm1LiWYMimczAra_GeIA1yZixX6XEES0jPceeU_CgmGfpI56YTN5pRMsVmRc9RdEaWoJl1UIDco9aZLwjZro4c3Cj8K27HXxUeir9WZA79zBYPEJIj7y0z-0SdwO68R-SwLBR2Joa37OaRyEF2S272wnzZ5IaZiUHM4P2ZZftqjal76nXnbXB7TMn0n-HkyEgve18dCJTwibM2IlQA4psHpIYSjhdqb6KWgbr1GrM8QrdCszqq8sZ5ZZdX-tr8Zy6RlW2bG9YJwFyXQwd0pDqVj3tCOFtL0_kxa8sSjlRSyvEW-LQg.jpg",
-          "thumbnail_path": "channels/drtel/media/75b9847fd829f396ce5a76d5.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.5009380863039399
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "3.81K"
-        },
-        {
-          "emoji": "🤣",
-          "count": "2.55K"
-        },
-        {
-          "emoji": "🖕",
-          "count": "780"
-        },
-        {
-          "emoji": "🔥",
-          "count": "82"
-        },
-        {
-          "emoji": "👍",
-          "count": "77"
-        },
-        {
-          "emoji": "🐳",
-          "count": "17"
-        },
-        {
-          "emoji": "👎",
-          "count": "14"
-        },
-        {
-          "emoji": "☃",
-          "count": "13"
-        },
-        {
-          "emoji": "😁",
-          "count": "12"
-        },
-        {
-          "emoji": "😭",
-          "count": "7"
-        },
-        {
-          "emoji": "😢",
-          "count": "2"
-        }
-      ],
-      "views_label": "185K",
-      "posted_at": "2026-11-26T18:54:56+00:00",
-      "edited": true,
-      "permalink": "https://t.me/drtel/73225"
-    },
-    {
-      "id": "drtel/73224",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/fHLWtK1UOdeE0KwhkHeIzXFlkAWjl_UI4f-d_1TPIZMbSX-aqwlm0IucD1gsnVkpPwPopOB_GuXEHJZGdLGLsncMFRBL_-ULu-7gwc_NuXLbgF1ssy4l0FQB7gipSjYEUgkhlDRa9iWV73WGPhYKMIVPv69NctmC_ckShPX895RqCaPTCW0jBZ35r28VLt42Cf54zaOVhH1IgyfGTOYC7dYU04aUeADQF3vHTp-2DDBfDF-x2Pe2vhRjGeWeNEGNgshqycBH30o1FE3_l2yEB5i0-ufKJxwvgfSgfqOghFfGnNlbQxHMbQkI0-2qQ-rmqFPfLZqPD0IF82UibZMBXQ.jpg",
-      "author_photo_path": "channels/drtel/media/b8b1688a13e6bdd608ea5cb9.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> <b>آلکس جونز، مجری آمریکایی</b><b><tg-emoji emoji-id=\"5461172923999987290\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F87BAF09F87B8.png')\"><b>🇺🇸</b></i></tg-emoji></b><b>: پنتاگون داره آماده میشه نیروی زمینی آمریکا رو از شرق عراق</b><b><tg-emoji emoji-id=\"5229059314932528805\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F87AEF09F87B6.png')\"><b>🇮🇶</b></i></tg-emoji></b><b> بفرسته داخل ایران</b><b><tg-emoji emoji-id=\"5881842877331411753\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F87AEF09F87B7.png')\"><b>🇮🇷</b></i></tg-emoji></b><b> تا «قیام مردم» رو راه بندازه! ولی این یه تله‌ست!</b><br><br><blockquote>پنتاگون میخواد یه تعدادی نیرو بفرسته داخل ایران از شرق عراق، به بهانه اینکه مردم ایران قیام کنن و بهشون بپیوندن ولی این کار عملاً یه تله‌ست که نتانیاهو برای ترامپ پهن کرده.  <br></blockquote><blockquote>وقتی این نیروها برن تو خاک ایران، محاصره میشن و کلی تلفات میدن.  </blockquote><br><blockquote>بعدش آمریکا میتونه بگه «ایران جنگ زمینی رو شروع کرد» و مردم آمریکا رو متحد کنه برای یه جنگ بزرگ و حتی ممکنه کار به استفاده از سلاح هسته‌ای تاکتیکی بکشه.<br></blockquote><b>این نقشه 100% تله‌ست و اگه نیروها کشته بشن، دیگه راه برگشتی نیست و جنگ تمام‌عیار شروع میشه.</b><br><br><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a>",
-      "plain_text": "🔴 آلکس جونز، مجری آمریکایی🇺🇸: پنتاگون داره آماده میشه نیروی زمینی آمریکا رو از شرق عراق🇮🇶 بفرسته داخل ایران🇮🇷 تا «قیام مردم» رو راه بندازه! ولی این یه تله‌ست! پنتاگون میخواد یه تعدادی نیرو بفرسته داخل ایران از شرق عراق، به بهانه اینکه مردم ایران قیام کنن و بهشون بپیوندن ولی این کار عملاً یه تله‌ست که نتانیاهو برای ترامپ پهن کرده. وقتی این نیروها برن تو خاک ایران، محاصره میشن و کلی تلفات میدن. بعدش آمریکا میتونه بگه «ایران جنگ زمینی رو شروع کرد» و مردم آمریکا رو متحد کنه برای یه جنگ بزرگ و حتی ممکنه کار به استفاده از سلاح هسته‌ای تاکتیکی بکشه. این نقشه 100% تله‌ست و اگه نیروها کشته بشن، دیگه راه برگشتی نیست و جنگ تمام‌عیار شروع میشه. @DrTeL",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/drtel/73224",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/a0eb9gSoKcUHO_ZrOz5U1Nx-7wNmFbKzW37Qi4BlQm-3nJMDJN981e9l1q-IlS0GE0JhJL67VgBWZuaNk1BMTsnpskoPCxJYL5RPUAhIlgmBD6EJusaHcMhSroCIGxUKJDXdFx-eglEUU5-VJ_k8aT77ka3XFKVoAjjGeqLO-nRTEa0ePEGdpd0zjaqvXc-Qsr94SX8rMcJ3FmsS7gF8fqsINKUOfQ9a8-qkMMAkzPGTQzAbEUyqjjy7KuxUQj_Dl-BFuNOvKQ2ClaWjVqBM78IjxKauV4Qa3h0ZmSYqiA8Vw6sv7IDA9P31NMTaaPppyZqbWQ2F5pGyub_GRs26Aw.jpg",
-          "thumbnail_path": "channels/drtel/media/65637bfdedfcf313b350212a.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "4.34K"
-        },
-        {
-          "emoji": "🤣",
-          "count": "1.28K"
-        },
-        {
-          "emoji": "🖕",
-          "count": "429"
-        },
-        {
-          "emoji": "🔥",
-          "count": "131"
-        },
-        {
-          "emoji": "👍",
-          "count": "80"
-        },
-        {
-          "emoji": "😐",
-          "count": "57"
-        },
-        {
-          "emoji": "💔",
-          "count": "33"
-        },
-        {
-          "emoji": "👎",
-          "count": "25"
-        },
-        {
-          "emoji": "🤔",
-          "count": "16"
-        },
-        {
-          "emoji": "👨‍💻",
-          "count": "15"
-        },
-        {
-          "emoji": "🤯",
-          "count": "14"
-        }
-      ],
-      "views_label": "162K",
-      "posted_at": "2026-11-26T17:54:33+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73224"
-    },
-    {
-      "id": "drtel/73223",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/fHLWtK1UOdeE0KwhkHeIzXFlkAWjl_UI4f-d_1TPIZMbSX-aqwlm0IucD1gsnVkpPwPopOB_GuXEHJZGdLGLsncMFRBL_-ULu-7gwc_NuXLbgF1ssy4l0FQB7gipSjYEUgkhlDRa9iWV73WGPhYKMIVPv69NctmC_ckShPX895RqCaPTCW0jBZ35r28VLt42Cf54zaOVhH1IgyfGTOYC7dYU04aUeADQF3vHTp-2DDBfDF-x2Pe2vhRjGeWeNEGNgshqycBH30o1FE3_l2yEB5i0-ufKJxwvgfSgfqOghFfGnNlbQxHMbQkI0-2qQ-rmqFPfLZqPD0IF82UibZMBXQ.jpg",
-      "author_photo_path": "channels/drtel/media/b8b1688a13e6bdd608ea5cb9.jpg",
-      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>ایلان ماسک یکی از بزرگترین هدیه‌های تاریخ رو داد؛<br><br>ایلان ماسک - پولدارترین فرد جهان اعلام کرده که قصد داره به هر کودک زیر 18 سال تو آمریکا</b><b><tg-emoji emoji-id=\"5202021044105257611\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F87BAF09F87B8.png')\"><b>🇺🇸</b></i></tg-emoji></b><b>، 2 سهم از شرکت اسپیس‌ایکس</b><b><tg-emoji emoji-id=\"5895512220636288496\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F96A4.png')\"><b>🖤</b></i></tg-emoji></b><b> رو هدیه بده!</b><br><br><b>- سهم اول:<br>از طرف شرکت اسپیس‌ایکس (ماه بعد داده میشه)<br><br>- سهم دوم: <br>از دارایی شخصی ایلان ماسک (7 ماه دیگه میده)</b><br><blockquote>ارزش فعلی هر سهم: 127.44 دلار</blockquote><br><blockquote>ارزش هدیه هر بچه: حدود 255 دلار</blockquote><br><tg-emoji emoji-id=\"5974120159491657171\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29780.png')\"><b>◀️</b></i></tg-emoji><b>ارزش کل این طرح: حدود 18 میلیارد دلار!<br><br></b><b><tg-emoji emoji-id=\"5420233570612432384\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9986E2808DE29982.png')\"><b>🙆‍♂️</b></i></tg-emoji></b><b>ماسک خطاب به بچه‌ها:<br>توصیه می‌کنم سهامتون رو نگه دارید و نفروشید!</b><br><blockquote>اگه اسپیس‌ایکس موفق بشه زندگی بشر رو به سیاره‌های دیگه گسترش بده و حتی یک‌میلیونیم انرژی خورشید رو مهار کنه، ارزش این شرکت به حدود یک میلیون برابر کل اقتصاد فعلی جهان می‌رسه.<br></blockquote><a href=\"https://t.me/DrTeL\" target=\"_blank\">@DrTeL</a>",
-      "plain_text": "🔴ایلان ماسک یکی از بزرگترین هدیه‌های تاریخ رو داد؛ ایلان ماسک - پولدارترین فرد جهان اعلام کرده که قصد داره به هر کودک زیر 18 سال تو آمریکا🇺🇸، 2 سهم از شرکت اسپیس‌ایکس🖤 رو هدیه بده! - سهم اول: از طرف شرکت اسپیس‌ایکس (ماه بعد داده میشه) - سهم دوم: از دارایی شخصی ایلان ماسک (7 ماه دیگه میده) ارزش فعلی هر سهم: 127.44 دلار ارزش هدیه هر بچه: حدود 255 دلار ◀️ارزش کل این طرح: حدود 18 میلیارد دلار! 🙆‍♂️ماسک خطاب به بچه‌ها: توصیه می‌کنم سهامتون رو نگه دارید و نفروشید! اگه اسپیس‌ایکس موفق بشه زندگی بشر رو به سیاره‌های دیگه گسترش بده و حتی یک‌میلیونیم انرژی خورشید رو مهار کنه، ارزش این شرکت به حدود یک میلیون برابر کل اقتصاد فعلی جهان می‌رسه. @DrTeL",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/drtel/73223",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/m4Q8jf3AUTmjUhlBEFj_F3cXE6LuOuKklv0UuoUVaCRMbKE3V8UbKnLlrqQnHkZ3f1Nl3a_7YZmxSyKcsY4nWc-zMjzeKtSox-86NvMchub9DdgQnaPz3gN3DJC5m5Ms4l3MjetbEyHtEHV-rR_Ln_SD5u25-slXZQe9XmP92ya6CuV1FajQQHM3xSvuz3nzOoTPgybrCe4X10mPP0xpJpcf7HjFvZRr8mSIl2gu4uGZiCrwY6Hp_I9_aW7YySwKqKLZwR-HirT0-U7HMg84rG75rSOxmuTekVg06SgdOagtLxbM4z1lIC5IAw6A31fwul12U1BLoTnggFQofyXk9Q.jpg",
-          "thumbnail_path": "channels/drtel/media/524a88e038fefd7da860e0bb.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.094391244870041
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "⭐",
-          "count": "4"
-        },
-        {
-          "emoji": "❤",
-          "count": "5.06K"
-        },
-        {
-          "emoji": "💔",
-          "count": "914"
-        },
-        {
-          "emoji": "🤯",
-          "count": "349"
-        },
-        {
-          "emoji": "🤣",
-          "count": "90"
-        },
-        {
-          "emoji": "👍",
-          "count": "67"
-        },
-        {
-          "emoji": "🔥",
-          "count": "51"
-        },
-        {
-          "emoji": "👏",
-          "count": "40"
-        },
-        {
-          "emoji": "👎",
-          "count": "30"
-        },
-        {
-          "emoji": "🐳",
-          "count": "11"
-        },
-        {
-          "emoji": "🦄",
-          "count": "9"
-        },
-        {
-          "emoji": "🤝",
-          "count": "6"
-        }
-      ],
-      "views_label": "166K",
-      "posted_at": "2026-11-26T17:01:00+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73223"
-    },
-    {
-      "id": "drtel/73222",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/fHLWtK1UOdeE0KwhkHeIzXFlkAWjl_UI4f-d_1TPIZMbSX-aqwlm0IucD1gsnVkpPwPopOB_GuXEHJZGdLGLsncMFRBL_-ULu-7gwc_NuXLbgF1ssy4l0FQB7gipSjYEUgkhlDRa9iWV73WGPhYKMIVPv69NctmC_ckShPX895RqCaPTCW0jBZ35r28VLt42Cf54zaOVhH1IgyfGTOYC7dYU04aUeADQF3vHTp-2DDBfDF-x2Pe2vhRjGeWeNEGNgshqycBH30o1FE3_l2yEB5i0-ufKJxwvgfSgfqOghFfGnNlbQxHMbQkI0-2qQ-rmqFPfLZqPD0IF82UibZMBXQ.jpg",
-      "author_photo_path": "channels/drtel/media/b8b1688a13e6bdd608ea5cb9.jpg",
-      "body_html": "ایرج میرزا خشن تره",
-      "plain_text": "ایرج میرزا خشن تره",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/drtel/73222",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/RcjMMfLBEKv7e_sCx8Boka40-ORIlJIG90MQlPok3GsKfkyq6A3HZeFdDW0K2oRHyr6cOjSQqf5CkQwPMdP8ILqkLGi5Im6mpoQGyamZBeLdZhf4CMIY-WSsq9bYzB9haZ2qldbPehIvYlqcCKlXlN8oX9xoz6WNS8XDaJWRtf78Jl9BHjOgl_geV9dn-Fn_VH-_WzcS8e4594BJ18m4r0QVBK6Tipdh3w4AjQ8lZ1T-YdXr4XdXwPdfLYm8hP3f0wReo8PEgzOspsqjnX35VMXySuIsgd2ueUSsiveedozg_hKvn4ofYToquz-nAU6JYn-SZEsVFbrLSWxwc9dRxQ.jpg",
-          "thumbnail_path": "channels/drtel/media/c523a355432ebdeae99ed8ec.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "4.47K"
-        },
-        {
-          "emoji": "🖕",
-          "count": "1.07K"
-        },
-        {
-          "emoji": "🤬",
-          "count": "625"
-        },
-        {
-          "emoji": "😐",
-          "count": "73"
-        },
-        {
-          "emoji": "❤",
-          "count": "68"
-        },
-        {
-          "emoji": "🔥",
-          "count": "30"
-        },
-        {
-          "emoji": "👍",
-          "count": "27"
-        },
-        {
-          "emoji": "😁",
-          "count": "11"
-        },
-        {
-          "emoji": "🗿",
-          "count": "6"
-        },
-        {
-          "emoji": "👎",
-          "count": "4"
-        },
-        {
-          "emoji": "👏",
-          "count": "2"
-        }
-      ],
-      "views_label": "168K",
-      "posted_at": "2026-11-26T16:48:27+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73222"
-    },
-    {
-      "id": "drtel/73221",
-      "author_name": "𝐃𝐫 𝐓𝐞𝐥",
-      "author_photo_url": "https://cdn4.telesco.pe/file/fHLWtK1UOdeE0KwhkHeIzXFlkAWjl_UI4f-d_1TPIZMbSX-aqwlm0IucD1gsnVkpPwPopOB_GuXEHJZGdLGLsncMFRBL_-ULu-7gwc_NuXLbgF1ssy4l0FQB7gipSjYEUgkhlDRa9iWV73WGPhYKMIVPv69NctmC_ckShPX895RqCaPTCW0jBZ35r28VLt42Cf54zaOVhH1IgyfGTOYC7dYU04aUeADQF3vHTp-2DDBfDF-x2Pe2vhRjGeWeNEGNgshqycBH30o1FE3_l2yEB5i0-ufKJxwvgfSgfqOghFfGnNlbQxHMbQkI0-2qQ-rmqFPfLZqPD0IF82UibZMBXQ.jpg",
-      "author_photo_path": "channels/drtel/media/b8b1688a13e6bdd608ea5cb9.jpg",
-      "body_html": "بیت اول مصرع دوم منظور شاعر راز نیاز با خداست",
-      "plain_text": "بیت اول مصرع دوم منظور شاعر راز نیاز با خداست",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "3.76K"
-        },
-        {
-          "emoji": "❤",
-          "count": "2.77K"
-        },
-        {
-          "emoji": "🖕",
-          "count": "201"
-        },
-        {
-          "emoji": "👍",
-          "count": "56"
-        },
-        {
-          "emoji": "🤬",
-          "count": "29"
-        },
-        {
-          "emoji": "👎",
-          "count": "18"
-        },
-        {
-          "emoji": "😡",
-          "count": "11"
-        },
-        {
-          "emoji": "🦄",
-          "count": "7"
-        },
-        {
-          "emoji": "🤯",
-          "count": "6"
-        },
-        {
-          "emoji": "👾",
-          "count": "5"
-        },
-        {
-          "emoji": "💔",
-          "count": "2"
-        }
-      ],
-      "views_label": "166K",
-      "posted_at": "2026-11-26T16:11:53+00:00",
-      "edited": false,
-      "permalink": "https://t.me/drtel/73221"
     }
   ]
 }
