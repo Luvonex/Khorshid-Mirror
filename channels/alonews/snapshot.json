@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-04T07:13:28.254Z",
+  "fetched_at": "2026-12-04T07:20:15.047Z",
   "channel": {
     "username": "alonews",
     "title": "اخبار جنگ الونیوز AloNews",
@@ -10,6 +10,55 @@
     "subscriber_count": "940K"
   },
   "posts": [
+    {
+      "id": "alonews/161115",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
+      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>وزیر خزانه‌داری آمریکا: خاموشی (۲ ساعته) برق در تهران به کل کشور سرایت خواهد کرد<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈وزیر خزانه‌داری آمریکا: خاموشی (۲ ساعته) برق در تهران به کل کشور سرایت خواهد کرد ✅ @AloNews",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/alonews/161115",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/Csr2pAVVBX8RQZp3N1J--kzB1_tieagRGnyzstxWAi7LPJ2LX-eOlkZcd0SV2OTXfL8FAKqYc6_X36KPkvtbRgv7feazQtTkPNUwFIsbgwfkC77U2pnBwdba2GqO9VQ8WcU2F0kRYXd7O5e5GXADvTJQbdCmGUD0RFSKkITLWLgeH-GwWLarxRZS-hsF5XeZMw2yCO4A6tkNYL2Rvtk7lUkuWtV4M6qc-RTbGN3nn2pmNpEOP9R8fx9Y_sU0hhNcxNB_AuvoFTj0Pr948dUg1WgMHBkKz0jg_0NWQkImjTHMp2NYWvwiOInnvoRYRwNKb1-edSnWReLRUgMMwtyhSA",
+          "thumbnail_path": "channels/alonews/media/74b470fdb7600ef6f236a925.jpg",
+          "duration_label": "0:58",
+          "aspect_ratio": 1.7777777777777777
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "👍",
+          "count": "101"
+        },
+        {
+          "emoji": "🖕",
+          "count": "42"
+        },
+        {
+          "emoji": "❤",
+          "count": "6"
+        },
+        {
+          "emoji": "🤬",
+          "count": "4"
+        },
+        {
+          "emoji": "🗿",
+          "count": "4"
+        },
+        {
+          "emoji": "💔",
+          "count": "1"
+        }
+      ],
+      "views_label": "5.1K",
+      "posted_at": "2026-12-04T07:12:56+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161115"
+    },
     {
       "id": "alonews/161114",
       "author_name": "اخبار جنگ الونیوز AloNews",
@@ -21,34 +70,38 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "316"
+          "count": "412"
         },
         {
           "emoji": "❤",
-          "count": "34"
+          "count": "43"
         },
         {
           "emoji": "🖕",
-          "count": "23"
+          "count": "24"
         },
         {
           "emoji": "💩",
-          "count": "9"
+          "count": "14"
         },
         {
           "emoji": "🔥",
-          "count": "6"
+          "count": "8"
+        },
+        {
+          "emoji": "🫡",
+          "count": "3"
         },
         {
           "emoji": "🤷‍♂",
-          "count": "1"
+          "count": "2"
         },
         {
           "emoji": "😎",
           "count": "1"
         }
       ],
-      "views_label": "7.15K",
+      "views_label": "11.2K",
       "posted_at": "2026-12-04T06:59:55+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161114"
@@ -64,23 +117,19 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "297"
+          "count": "332"
         },
         {
           "emoji": "💩",
-          "count": "62"
+          "count": "72"
         },
         {
           "emoji": "🖕",
-          "count": "24"
+          "count": "30"
         },
         {
           "emoji": "❤",
           "count": "20"
-        },
-        {
-          "emoji": "🤷‍♂",
-          "count": "3"
         },
         {
           "emoji": "🤬",
@@ -91,7 +140,15 @@
           "count": "3"
         },
         {
+          "emoji": "🤷‍♂",
+          "count": "2"
+        },
+        {
           "emoji": "👎",
+          "count": "2"
+        },
+        {
+          "emoji": "🍌",
           "count": "2"
         },
         {
@@ -99,7 +156,7 @@
           "count": "1"
         }
       ],
-      "views_label": "14.3K",
+      "views_label": "17.3K",
       "posted_at": "2026-12-04T06:42:11+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161113"
@@ -115,26 +172,26 @@
       "reactions": [
         {
           "emoji": "🖕",
-          "count": "53"
+          "count": "60"
         },
         {
           "emoji": "❤",
-          "count": "16"
+          "count": "18"
         },
         {
           "emoji": "🔥",
-          "count": "6"
+          "count": "7"
         },
         {
           "emoji": "👍",
-          "count": "3"
+          "count": "4"
         },
         {
           "emoji": "💩",
           "count": "1"
         }
       ],
-      "views_label": "18.4K",
+      "views_label": "21.4K",
       "posted_at": "2026-12-04T06:30:40+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161112"
@@ -150,15 +207,15 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "238"
+          "count": "256"
         },
         {
           "emoji": "🍌",
-          "count": "50"
+          "count": "52"
         },
         {
           "emoji": "👍",
-          "count": "31"
+          "count": "39"
         },
         {
           "emoji": "❤",
@@ -173,7 +230,7 @@
           "count": "5"
         }
       ],
-      "views_label": "21.4K",
+      "views_label": "24.5K",
       "posted_at": "2026-12-04T06:20:01+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161111"
@@ -199,19 +256,19 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "207"
+          "count": "229"
         },
         {
           "emoji": "👍",
-          "count": "152"
+          "count": "162"
         },
         {
           "emoji": "❤",
-          "count": "45"
+          "count": "46"
         },
         {
           "emoji": "🤬",
-          "count": "16"
+          "count": "20"
         },
         {
           "emoji": "🔥",
@@ -222,7 +279,7 @@
           "count": "4"
         }
       ],
-      "views_label": "23.5K",
+      "views_label": "25.5K",
       "posted_at": "2026-12-04T06:15:06+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161110"
@@ -238,15 +295,15 @@
       "reactions": [
         {
           "emoji": "💩",
-          "count": "158"
+          "count": "169"
         },
         {
           "emoji": "🤣",
-          "count": "57"
+          "count": "59"
         },
         {
           "emoji": "🖕",
-          "count": "20"
+          "count": "22"
         },
         {
           "emoji": "👍",
@@ -257,7 +314,7 @@
           "count": "3"
         }
       ],
-      "views_label": "24.5K",
+      "views_label": "26.5K",
       "posted_at": "2026-12-04T06:07:01+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161109"
@@ -273,18 +330,18 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "39"
+          "count": "43"
         },
         {
           "emoji": "❤",
-          "count": "10"
+          "count": "11"
         },
         {
           "emoji": "🤬",
-          "count": "2"
+          "count": "4"
         }
       ],
-      "views_label": "24.9K",
+      "views_label": "26.9K",
       "posted_at": "2026-12-04T06:03:01+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161108"
@@ -300,7 +357,7 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "59"
+          "count": "65"
         },
         {
           "emoji": "👍",
@@ -311,15 +368,15 @@
           "count": "9"
         },
         {
-          "emoji": "🤬",
-          "count": "2"
+          "emoji": "🤣",
+          "count": "3"
         },
         {
-          "emoji": "🤣",
+          "emoji": "🤬",
           "count": "2"
         }
       ],
-      "views_label": "26.3K",
+      "views_label": "28.4K",
       "posted_at": "2026-12-04T05:58:01+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161107"
@@ -345,15 +402,15 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "60"
+          "count": "63"
         },
         {
           "emoji": "👍",
-          "count": "43"
+          "count": "45"
         },
         {
           "emoji": "❤",
-          "count": "15"
+          "count": "16"
         },
         {
           "emoji": "👎",
@@ -364,7 +421,7 @@
           "count": "2"
         }
       ],
-      "views_label": "26.8K",
+      "views_label": "28.9K",
       "posted_at": "2026-12-04T05:54:20+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161106"
@@ -390,7 +447,7 @@
       "reactions": [
         {
           "emoji": "🤬",
-          "count": "263"
+          "count": "275"
         },
         {
           "emoji": "🖕",
@@ -398,7 +455,7 @@
         },
         {
           "emoji": "❤",
-          "count": "25"
+          "count": "26"
         },
         {
           "emoji": "💩",
@@ -409,15 +466,15 @@
           "count": "12"
         },
         {
-          "emoji": "👍",
-          "count": "4"
+          "emoji": "💔",
+          "count": "5"
         },
         {
-          "emoji": "💔",
+          "emoji": "👍",
           "count": "4"
         }
       ],
-      "views_label": "36.4K",
+      "views_label": "37.5K",
       "posted_at": "2026-12-04T04:33:29+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161105"
@@ -443,19 +500,19 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "947"
+          "count": "968"
         },
         {
           "emoji": "🖕",
-          "count": "320"
+          "count": "326"
         },
         {
           "emoji": "🤣",
-          "count": "182"
+          "count": "185"
         },
         {
           "emoji": "❤",
-          "count": "37"
+          "count": "38"
         },
         {
           "emoji": "💩",
@@ -480,9 +537,13 @@
         {
           "emoji": "🤷‍♂",
           "count": "3"
+        },
+        {
+          "emoji": "🍌",
+          "count": "1"
         }
       ],
-      "views_label": "55.8K",
+      "views_label": "56.8K",
       "posted_at": "2026-12-03T23:26:59+00:00",
       "edited": true,
       "permalink": "https://t.me/alonews/161104"
@@ -498,11 +559,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "581"
+          "count": "594"
         },
         {
           "emoji": "💔",
-          "count": "107"
+          "count": "110"
         },
         {
           "emoji": "🖕",
@@ -510,7 +571,7 @@
         },
         {
           "emoji": "❤",
-          "count": "16"
+          "count": "18"
         },
         {
           "emoji": "🤷‍♂",
@@ -522,7 +583,7 @@
         },
         {
           "emoji": "💩",
-          "count": "3"
+          "count": "4"
         },
         {
           "emoji": "👍",
@@ -533,7 +594,7 @@
           "count": "1"
         }
       ],
-      "views_label": "56.7K",
+      "views_label": "57.7K",
       "posted_at": "2026-12-03T23:12:18+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161103"
@@ -563,15 +624,15 @@
         },
         {
           "emoji": "🤣",
-          "count": "1.09K"
+          "count": "1.12K"
         },
         {
           "emoji": "💩",
-          "count": "153"
+          "count": "158"
         },
         {
           "emoji": "❤",
-          "count": "42"
+          "count": "43"
         },
         {
           "emoji": "🖕",
@@ -590,7 +651,7 @@
           "count": "1"
         }
       ],
-      "views_label": "55.4K",
+      "views_label": "56.4K",
       "posted_at": "2026-12-03T23:00:30+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161102"
@@ -610,7 +671,7 @@
         },
         {
           "emoji": "❤",
-          "count": "11"
+          "count": "12"
         },
         {
           "emoji": "💩",
@@ -633,7 +694,7 @@
           "count": "1"
         }
       ],
-      "views_label": "58.6K",
+      "views_label": "59.7K",
       "posted_at": "2026-12-03T22:44:42+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161101"
@@ -659,23 +720,23 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "590"
+          "count": "597"
         },
         {
           "emoji": "❤",
-          "count": "151"
+          "count": "154"
         },
         {
           "emoji": "🖕",
-          "count": "130"
+          "count": "132"
         },
         {
           "emoji": "🤬",
-          "count": "41"
+          "count": "42"
         },
         {
           "emoji": "👍",
-          "count": "23"
+          "count": "24"
         },
         {
           "emoji": "🔥",
@@ -683,7 +744,7 @@
         },
         {
           "emoji": "👎",
-          "count": "6"
+          "count": "7"
         },
         {
           "emoji": "🤯",
@@ -698,7 +759,7 @@
           "count": "1"
         }
       ],
-      "views_label": "59.6K",
+      "views_label": "60.6K",
       "posted_at": "2026-12-03T22:41:43+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161099"
@@ -714,7 +775,7 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "721"
+          "count": "736"
         },
         {
           "emoji": "🔥",
@@ -722,7 +783,7 @@
         },
         {
           "emoji": "🖕",
-          "count": "53"
+          "count": "54"
         },
         {
           "emoji": "🤣",
@@ -730,7 +791,7 @@
         },
         {
           "emoji": "❤",
-          "count": "30"
+          "count": "31"
         },
         {
           "emoji": "🤬",
@@ -747,9 +808,13 @@
         {
           "emoji": "🤷‍♂",
           "count": "2"
+        },
+        {
+          "emoji": "👎",
+          "count": "1"
         }
       ],
-      "views_label": "57.1K",
+      "views_label": "58.1K",
       "posted_at": "2026-12-03T22:39:28+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161098"
@@ -765,15 +830,15 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "565"
+          "count": "575"
         },
         {
           "emoji": "🖕",
-          "count": "81"
+          "count": "82"
         },
         {
           "emoji": "👍",
-          "count": "28"
+          "count": "29"
         },
         {
           "emoji": "❤",
@@ -788,7 +853,7 @@
           "count": "6"
         }
       ],
-      "views_label": "57.2K",
+      "views_label": "58.2K",
       "posted_at": "2026-12-03T22:38:05+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161097"
@@ -814,15 +879,15 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "1.03K"
+          "count": "1.05K"
         },
         {
           "emoji": "🖕",
-          "count": "61"
+          "count": "62"
         },
         {
           "emoji": "❤",
-          "count": "20"
+          "count": "23"
         },
         {
           "emoji": "💩",
@@ -845,7 +910,7 @@
           "count": "3"
         }
       ],
-      "views_label": "58.5K",
+      "views_label": "59.5K",
       "posted_at": "2026-12-03T22:32:18+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161096"
@@ -861,7 +926,7 @@
       "reactions": [
         {
           "emoji": "🖕",
-          "count": "70"
+          "count": "71"
         },
         {
           "emoji": "🔥",
@@ -892,7 +957,7 @@
           "count": "1"
         }
       ],
-      "views_label": "59.2K",
+      "views_label": "60.2K",
       "posted_at": "2026-12-03T22:24:49+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161095"
@@ -4647,75 +4712,6 @@
       "posted_at": "2026-11-30T20:18:51+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/160605"
-    },
-    {
-      "id": "alonews/160604",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/gvm6SxgTGsilBJWurOvH2ljO_W9IWghiLQPnSBLAWwt6t4zEsYSVlKUWDSC9625XSTY90J6UIxKGPvje0oSYIibHI4WVR8IdHpC4Q7JQ_uAZKAVfJP_RPe4cyKu0H3IW8HmmMJ4oOVSdtIMjcQUCkc4Zh8jy64LL3E4l90nvp_N2s0xbqLV_0ak1LD7EuSySlVwp90ynxSilz-6LcyuhhTHtYMU6DCl7xYv8OEV2QpUQxyYaAYnvCi3QQVfzHCYcs1Mvfu0VzWjOGpF4MxllkeflwurcIVp15BkHk9fOTnMvWwcKU9hLk3LMLbgWHr5nUvJ4Ylkj7zU3wBBdt0UN8g.jpg",
-      "author_photo_path": "channels/alonews/media/dd1eec9697bde51dbc251743.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F918D.png')\"><b>👍</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F918E.png')\"><b>👎</b></i><br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👍👎 ✅ @AloNews",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/alonews/160604",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/YgYLeK5hNt-st9MpcIFGOyajqESvY-LtxCEclMQ0SnaDHK6c0lQuzYsj3cu1bjlhnV4k69xK7q71nqSTV-oY-fTrds3TpMYQJJVX3M5I68KJ8TCjMhiq20MdTA1f0VnfKTt-Hv4yAO5qvIp_gcDLruLYWFqfSDcWWs21doIHWkeeczivQSX9tnu_kymTo1dMuqjpx-Em2WxW1tZ57BQ6vfoOMDPILDfsG_7b7f_HzQ5zL0-9knWOEDAX4Bq09E-8EV4oEdQ0JhOL6qz3wYuSN7NRHNqkbLU4Jn91nwambLJknrhJ8Y9VNEGo7raUJiweGGrzhoGfGz2j1iMG2coDnQ.jpg",
-          "thumbnail_path": "channels/alonews/media/0515b280bc82baff2b490c2d.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8724999999999947
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "👍",
-          "count": "1.74K"
-        },
-        {
-          "emoji": "🤣",
-          "count": "684"
-        },
-        {
-          "emoji": "❤",
-          "count": "286"
-        },
-        {
-          "emoji": "🔥",
-          "count": "228"
-        },
-        {
-          "emoji": "🫡",
-          "count": "213"
-        },
-        {
-          "emoji": "🙏",
-          "count": "203"
-        },
-        {
-          "emoji": "😎",
-          "count": "193"
-        },
-        {
-          "emoji": "👎",
-          "count": "152"
-        },
-        {
-          "emoji": "💩",
-          "count": "129"
-        },
-        {
-          "emoji": "🖕",
-          "count": "56"
-        },
-        {
-          "emoji": "😐",
-          "count": "5"
-        }
-      ],
-      "views_label": "55.1K",
-      "posted_at": "2026-11-30T20:13:09+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/160604"
     }
   ]
 }
