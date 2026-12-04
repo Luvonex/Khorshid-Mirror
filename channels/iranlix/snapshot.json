@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-04T16:05:28.082Z",
+  "fetched_at": "2026-12-04T22:52:33.805Z",
   "channel": {
     "username": "iranlix",
     "title": "ایرانلیکس",
@@ -10,6 +10,438 @@
     "subscriber_count": "13.3K"
   },
   "posts": [
+    {
+      "id": "iranlix/17693",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E299A6.png')\"><b>♦️</b></i><b>چند روز پیش، گروهی از زنان بسیجی و موسوم به «جان‌فدا» با لباس کفن در حرم امام رضا حاضر شدند و با سر دادن شعارهایی علیه مذاکرات و توافق، به این روند اعتراض کردند. در ادامه، خادمان حرم برای خارج کردن آن‌ها از محل مداخله کردند.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "♦️چند روز پیش، گروهی از زنان بسیجی و موسوم به «جان‌فدا» با لباس کفن در حرم امام رضا حاضر شدند و با سر دادن شعارهایی علیه مذاکرات و توافق، به این روند اعتراض کردند. در ادامه، خادمان حرم برای خارج کردن آن‌ها از محل مداخله کردند. @iranlix",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/iranlix/17693",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/r_2yBW2PVuVOXLJjCr4h8iOPNi-dxk3W3Ni6KBN-gADKPrRMYLImfMGEH8O3zGLA4d5HwfjUuEkC0ndvTh6p27GC9v_ZTqzUnClQi2s_3Fx_ndb7kvDe5Az1HjKik0GfDE2-1lPRlGRL4cm8PH3arZ2X27ifY3sqpxF9MNVWpN7nT6M8dDrJSBF-7sPRwWXszzpl_h4sL81lU_nSHWWY9TNwtUd7XUDdHwoQURfiH0qCW_CFzcP7S_Klmwj0eYK0ksIFZ_ZWkkCsZEmagWKK6tiM6gZbC4lKYtVTxABkxPLy6XI8SriaByZiB6SHbrzEi72LK5KHQaVdKQdieQLuCQ",
+          "thumbnail_path": "channels/iranlix/media/4ad50fcb3aead9ded747463f.jpg",
+          "duration_label": "0:09",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [],
+      "views_label": "239",
+      "posted_at": "2026-12-04T21:42:51+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17693"
+    },
+    {
+      "id": "iranlix/17692",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i><b>روزنامه نیویورک‌تایمز گزارش داد هکرهای مرتبط با چین با استفاده از ابزار هوش مصنوعی «آرتکس» به چندین سامانه دولتی آمریکا، از جمله شبکه‌های مرتبط با سیا، اف‌بی‌آی و وزارت کشاورزی نفوذ کرده‌اند. این ابزار با خودکارسازی مراحل حملات سایبری، شناسایی نقاط ضعف و نفوذ به شبکه‌ها را برای هکرها سریع‌تر و گسترده‌تر می‌کند. مایکروسافت نیز استفاده گروه‌های وابسته به دولت چین از این ابزار را تأیید کرده است.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "🔸روزنامه نیویورک‌تایمز گزارش داد هکرهای مرتبط با چین با استفاده از ابزار هوش مصنوعی «آرتکس» به چندین سامانه دولتی آمریکا، از جمله شبکه‌های مرتبط با سیا، اف‌بی‌آی و وزارت کشاورزی نفوذ کرده‌اند. این ابزار با خودکارسازی مراحل حملات سایبری، شناسایی نقاط ضعف و نفوذ به شبکه‌ها را برای هکرها سریع‌تر و گسترده‌تر می‌کند. مایکروسافت نیز استفاده گروه‌های وابسته به دولت چین از این ابزار را تأیید کرده است. @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17692",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/Qsy2vuK4rg-1EJuZbiuXifCWvpmNiQQ2sq7U9t5jtPm3DGfmp4LH87LjIQJVmPQ77UZ_FjYMokLGk7VlRIRLyq-YZLOMPAs1eN_mD8hM8YlcgqupU2KYgecB9SOrbkwOo1OoCizycRNMKo6j9bj0MTMyX1vpQsydp_M7Qf4T9AMoU8f-N4SvU1lrs3s0h8DK5sFEM6CgNNfgj89jIUhQuwjuLGWbUVgjasbZjaHQKPqJ5yWsyMGGJx2CZVNbEtm__lPlLq26PTbwVuiY_M2WMLwkakUlxsUDf3m5vNk241WezVwtz0S08ctUSioWaWsXpdlrEgaMH8dsmd8pU-Z8bw.jpg",
+          "thumbnail_path": "channels/iranlix/media/979218455c736425ab904235.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.9466145833333408
+        }
+      ],
+      "reactions": [],
+      "views_label": "301",
+      "posted_at": "2026-12-04T21:32:01+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17692"
+    },
+    {
+      "id": "iranlix/17691",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A2.png')\"><b>💢</b></i><b>روزنامه آلمانی «برلینر تسایتونگ» گزارش داد دولت آلمان در ۹ ماه نخست سال ۲۰۲۶ مجوز صادرات تسلیحات به ارزش حدود ۹۰۳ میلیون یورو به اسرائیل صادر کرده است. بر اساس این گزارش، با توجه به باقی‌ماندن سه ماه پایانی سال، مجموع این مجوزها تا پایان سال احتمالاً از یک میلیارد یورو فراتر خواهد رفت.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "💢روزنامه آلمانی «برلینر تسایتونگ» گزارش داد دولت آلمان در ۹ ماه نخست سال ۲۰۲۶ مجوز صادرات تسلیحات به ارزش حدود ۹۰۳ میلیون یورو به اسرائیل صادر کرده است. بر اساس این گزارش، با توجه به باقی‌ماندن سه ماه پایانی سال، مجموع این مجوزها تا پایان سال احتمالاً از یک میلیارد یورو فراتر خواهد رفت. @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17691",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/ZPe6-gS1anoyOR9okHfVyv23Jm-wIVM8hEWfiRA07CaflpDNpCqFmM5F0sumn2DBQ7HQ-FJHJZyAQb8dmep8lHzSC4FyHvvzizMh4R5VJZymxgyyo5-Opn-xVVGx8zqfIaFrqU_nvY1Gw84FjTHJmt3V4iEL8HbtaJobaYpmsgbQGHOu6yZw9cEyxke9cv365NMImcT3okCymWaGk_cMb_oLsJKZBnv9Tg2PmGmxCazEMrYzseRZvG1LXI3mPpOw4Emj0Or_AoWh0PaUb2JFqfNtwGkCdjfsUHbg9EpoABmIBmOnLTSwgki4Yu3Bvr6mGEkJJbpnoJMeh1UwtjwsCQ.jpg",
+          "thumbnail_path": "channels/iranlix/media/475311b224860f3f9b5af81b.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.092896174863388
+        }
+      ],
+      "reactions": [],
+      "views_label": "394",
+      "posted_at": "2026-12-04T20:59:17+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17691"
+    },
+    {
+      "id": "iranlix/17690",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E299A6.png')\"><b>♦️</b></i><b>شبکه اسکای نیوز: «سازمان اطلاعات لبنان یک محموله جدید از موشک‌های حزب‌الله را که از سوریه از طریق گذرگاه مرزی الشیبیه وارد لبنان شده است، شناسایی و توقیف کرده است.</b>»<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "♦️شبکه اسکای نیوز: «سازمان اطلاعات لبنان یک محموله جدید از موشک‌های حزب‌الله را که از سوریه از طریق گذرگاه مرزی الشیبیه وارد لبنان شده است، شناسایی و توقیف کرده است.» @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17690",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/RbYr6s3mQMkiIKTTa03GSvopJ3R4pfGJ1FSCrXRyPJpQlwvQakA7sBfuKuGWpCZhKtcevTQCAJg0uej7fHYHZZvmdAe2zxFTfJ8xVtbRex0cEBURjryP95aDvJp_UtXmVVSdDvBj4Qofat08HDihd4z7TCWJ0tpeqYOX4bP0pkwc6SbjI_YvQnzAUxe1NR0wWnkfsMEeze30uhFXffhoguToToOovqR03O-oOdck3328riPK0BkYsijGTYW6LZgE7SKUdXmjClWSolMf1bKogohc5XytHliXGhom175R02U0CBn-kmaNhvcrb4PI-Zn9N9dg0KW4Ul2cHE4Ll2Xf0g.jpg",
+          "thumbnail_path": "channels/iranlix/media/4ff79ae7e0c67df737f50c6e.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.782608695652166
+        }
+      ],
+      "reactions": [],
+      "views_label": "441",
+      "posted_at": "2026-12-04T20:48:36+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17690"
+    },
+    {
+      "id": "iranlix/17689",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>چهارمین روز ناآرامی در لبنان؛ درگیری هواداران تروریستی حزب الله و مأموران امنیتی لبنان</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "🔻چهارمین روز ناآرامی در لبنان؛ درگیری هواداران تروریستی حزب الله و مأموران امنیتی لبنان @iranlix",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/iranlix/17689",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/RVIgwO0o3ok6DSVdJBuiMU5xjFvcj6WdnDDVQnY0BhjOjeck8QYkhIsqD5xGkzKPJsunwwNw8lfGMrB4w7oPpVgrCJrKyM61T5xa93DKf0p7GZ4JOarr-vp2H73eKA96kR7PnxX31OcHmGck_kspoQN4d1s-YqkrmCUpYL81O3rf50Vz4dVIAFMUbywZJ2dqm98qQXZp6a4aNLpOcWIdOpOMTa7GQP5p_MFNvs5RrcYe_EtqmA5oWrZa6u1-iGaGdLnQvVv9z5tCDpaqD5PRI35Druoqw-hGJyzvXSU1-oIiRzRxzzXGeB1BA_RUquMsTQwIjlPxxlPp6Z-QRTd_dw",
+          "thumbnail_path": "channels/iranlix/media/9e62d1b4062c03792c366f19.jpg",
+          "duration_label": "0:08",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [],
+      "views_label": "510",
+      "posted_at": "2026-12-04T20:26:06+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17689"
+    },
+    {
+      "id": "iranlix/17688",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>وال‌استریت ژورنال: سرکوب اعتراضات ایران مرگبارتر از کشتار میدان تیان‌آن‌من چین بود</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AA.png')\"><b>▪️</b></i>روزنامه وال‌استریت ژورنال در گزارشی تحقیقی، سرکوب اعتراضات دی‌ماه ۱۴۰۴ در ایران را مرگبارترین کشتار معترضان به دست یک حکومت در جهان طی چند دهه اخیر توصیف کرد.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AA.png')\"><b>▪️</b></i>این گزارش که بر اساس اسناد پزشکی، مدارک و گفت‌وگو با بیش از ۳۰ شاهد تهیه شده، می‌نویسد ابعاد کشتار معترضان در ایران حتی از سرکوب خونین میدان تیان‌آن‌من چین در سال ۱۹۸۹ نیز فراتر رفته است. وال‌استریت ژورنال در این تحقیق، به ابعاد خشونت نیروهای امنیتی ج.ا، شمار بالای قربانیان و برخورد با مجروحان در بیمارستان‌ها پرداخته است.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "🔻وال‌استریت ژورنال: سرکوب اعتراضات ایران مرگبارتر از کشتار میدان تیان‌آن‌من چین بود ▪️روزنامه وال‌استریت ژورنال در گزارشی تحقیقی، سرکوب اعتراضات دی‌ماه ۱۴۰۴ در ایران را مرگبارترین کشتار معترضان به دست یک حکومت در جهان طی چند دهه اخیر توصیف کرد. ▪️این گزارش که بر اساس اسناد پزشکی، مدارک و گفت‌وگو با بیش از ۳۰ شاهد تهیه شده، می‌نویسد ابعاد کشتار معترضان در ایران حتی از سرکوب خونین میدان تیان‌آن‌من چین در سال ۱۹۸۹ نیز فراتر رفته است. وال‌استریت ژورنال در این تحقیق، به ابعاد خشونت نیروهای امنیتی ج.ا، شمار بالای قربانیان و برخورد با مجروحان در بیمارستان‌ها پرداخته است. @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17688",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/vVDwFQOgdh_yRpcoNVga2USk2rCuDEJYXv62aUn6p_0CZjqjNihmHt1LUZQKBV6gjfXlJ8qfa1dfH9VYTFNbsDirrKbAicLySCOaTOUF2b3p-488-UCPiAeS3s1P83q3zCmBdHodYuLF0LWhQKOIIAj0a_zGjBGC-2EGXFFY0i_LdlgvNukLmAxCZxFYkVcVBuoCLWtMZctvP8xeyZ0oibSbqy3XuQV52RnKTYnjgA76PS3bsWb0F1Rx65uhoDJCTIc2DNf4utdwjysMRVnhjtlJJkce-QhCXmg67EfEDnWRKXI90-QH0p7IPJjlMQAd2J1dDmnl59dkyD_9gnLtEw.jpg",
+          "thumbnail_path": "channels/iranlix/media/ce6cae9e6d7ec21799d4e376.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.0430247718383312
+        }
+      ],
+      "reactions": [],
+      "views_label": "624",
+      "posted_at": "2026-12-04T19:52:01+00:00",
+      "edited": true,
+      "permalink": "https://t.me/iranlix/17688"
+    },
+    {
+      "id": "iranlix/17687",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>طبق گزارش شبکه «ای‌بی‌سی نیوز» پنتاگون در حال آماده‌سازی توافق‌های نظامی جدید با ونزوئلا است تا حضور نظامی ایالات متحده را در این کشور گسترش داده و آن را عادی‌سازی کند. این توافق‌ها شامل آموزش نیروها، تبادل اطلاعات، عملیات مشترک و کمک‌های نظامی است</b>.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "🔻طبق گزارش شبکه «ای‌بی‌سی نیوز» پنتاگون در حال آماده‌سازی توافق‌های نظامی جدید با ونزوئلا است تا حضور نظامی ایالات متحده را در این کشور گسترش داده و آن را عادی‌سازی کند. این توافق‌ها شامل آموزش نیروها، تبادل اطلاعات، عملیات مشترک و کمک‌های نظامی است. @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17687",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/ZrBNnEC6yghGRVCoaX6WaECHXa7VueJyl_hiiknyEqBHr-nk5M2KAip7wlEylPQJhebSKhflr4Zkm8vNtVW8hOJ-RtqqUqLbhajZYtd73T8j_qSpzeWg_xTe2lRSwvH6lOOIsTEJGnJj5IPq1t63IokKiwwyJOkIV7q2AFkRju33iCgR8mis58J9IDG3nErf3yQl5_g7us_wt-TWSBfkuQUskswIG3bBT_N1fPWTmyjle0ZLUPae132FtLEX_9KlMORwYwDu8t8WiJ44N8Rxo4EcStGs8-4GLlQnk-dIhBxM_Ev2om4y-c97CyF1FUiHWjRDs0F-rEr6CNvUf2boXg.jpg",
+          "thumbnail_path": "channels/iranlix/media/57152128f37205b2b26bfa0f.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.1904761904761905
+        }
+      ],
+      "reactions": [],
+      "views_label": "668",
+      "posted_at": "2026-12-04T19:30:20+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17687"
+    },
+    {
+      "id": "iranlix/17686",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E299A6.png')\"><b>♦️</b></i><b>تایمز اسرائیل گزارش داد گادی آیزنکوت، رهبر حزب «یاشار»، در نشستی با حضور وزیر دفاع، رئیس موساد، رئیس ستاد کل ارتش و رئیس اطلاعات نظامی این کشور، آخرین تحولات مربوط به ایران را بررسی کرده است.این دیدار روز جمعه ۱۳ آذر در مقر وزارت دفاع اسرائیل برگزار شد.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "♦️تایمز اسرائیل گزارش داد گادی آیزنکوت، رهبر حزب «یاشار»، در نشستی با حضور وزیر دفاع، رئیس موساد، رئیس ستاد کل ارتش و رئیس اطلاعات نظامی این کشور، آخرین تحولات مربوط به ایران را بررسی کرده است.این دیدار روز جمعه ۱۳ آذر در مقر وزارت دفاع اسرائیل برگزار شد. @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17686",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/kw6Xensp-SwFOyVwMGx-G3qR8pT9_iocoXhbG_3NbTcmS7C45_8mK0ef_8FSmSKBUiePIUDKHxxbAvw1ZREgCwWfo1-Fx7JuOxKm-jem6I3e4O8IVHyIvBNO_b32aWs18GCwAGXXJNzSDLAudEY3QzULZ_ZALt42Yjs-1MFG5bhMZH6ip267mCE1Pw_HNdWOHm-6H1vKuP7Cri3BJhdQNsLdQQdscdJyAkIlK7tKzQLPjVZC510h4QEIP-NvGLCb7TDVU5HRTrmxZcY5bL5JUQJ-ZFKIg3xbO5rIJg-L9IPFKu9NU7KPvk8nABbH_E7kK6ZE5CBkXnXyiuTuavBrbA.jpg",
+          "thumbnail_path": "channels/iranlix/media/cc271529f30ca6844d8b6a39.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.556420233463035
+        }
+      ],
+      "reactions": [],
+      "views_label": "723",
+      "posted_at": "2026-12-04T19:09:28+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17686"
+    },
+    {
+      "id": "iranlix/17685",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>قیمت بیت کوین برای اولین بار از سال ۲۰۲۴ به زیر ۵۰,۰۰۰ دلار سقوط کرد.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "🔻قیمت بیت کوین برای اولین بار از سال ۲۰۲۴ به زیر ۵۰,۰۰۰ دلار سقوط کرد. @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17685",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/JQe9hsM5-0dBPQ5d7Esc1apUXEEmey4jNtQ2JarT-y2Y3x9VhoHC07XXu-hh6DXAaGP1V3Rohx50DHuuvSzbk2Qdl89n_fBTrPQpSwVPtL6RJ_xArWL7Jm5ISHQYDhtoDZ7H7ofcgOi_a6B4GCGJVF9VJUl3FTdgBkdzWY5I7GBjhViAb7x4BjGMO6i3Mn77jC6RGXfwDGfDlfzlOLPs7eJm9R5wm608w_h3ZK4RIuQbESpYuURxRkMl4wvcGdtjF7GYqS_OnY21X9_Oso1S9nIiHSACVagJmdSDtAsRN1jgVUXEWuOz7UpqM9B1Z8tiJcK9iak9JBMgTjuYeMN7yw.jpg",
+          "thumbnail_path": "channels/iranlix/media/e92a68d8c73a7effedf95a78.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.9062499999999745
+        }
+      ],
+      "reactions": [],
+      "views_label": "786",
+      "posted_at": "2026-12-04T18:33:16+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17685"
+    },
+    {
+      "id": "iranlix/17684",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i><b>فرماندهی مرکزی ارتش آمریکا، سنتکام، اعلام کرد نیروهای آمریکایی برای دومین بار در هفته جاری، یک شناور بدون سرنشین سپاه پاسداران را که در تلاش برای مین‌گذاری در تنگه هرمز بود، منهدم کردند.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i>سنتکام جمعه ۱۳ آذر با انتشار ویدیویی در شبکه اجتماعی ایکس اعلام کرد که یک هواپیمای نظامی آمریکا پنج‌شنبه ۱۲ آذر این شناور را پس از به آب انداختن آن از سوی سپاه پاسداران در مناطق ساحلی مرکزی ایران، هدف قرار داد و منهدم کرد.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "🔹فرماندهی مرکزی ارتش آمریکا، سنتکام، اعلام کرد نیروهای آمریکایی برای دومین بار در هفته جاری، یک شناور بدون سرنشین سپاه پاسداران را که در تلاش برای مین‌گذاری در تنگه هرمز بود، منهدم کردند. 🔹سنتکام جمعه ۱۳ آذر با انتشار ویدیویی در شبکه اجتماعی ایکس اعلام کرد که یک هواپیمای نظامی آمریکا پنج‌شنبه ۱۲ آذر این شناور را پس از به آب انداختن آن از سوی سپاه پاسداران در مناطق ساحلی مرکزی ایران، هدف قرار داد و منهدم کرد. @iranlix",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/iranlix/17684",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/uf8qsk5IlqdlW2ze6s4Zsa6urNu5eA6SptNY_vAMcCs_Njb0NqaHhmDQ3FWPE5-cljWUWq5N_K5pKl_S2kctjhomBrEAsynDXK-Aoc_kFNm2r8aHVjTYLsWWQzaFJfPk46PymmdJpEC8YoqAlPhHPQtABI8QqV7NoDA3gmy0bD6T1U676eP6koe7_mxKCLzYsmFcSU0D68Hti_eyjtwCv-fnQM0Zis1H2ZTPUcvifoXgmus9WffsiAUglwFaofncs8xIQgGgDEdMXYCsTYR_fcTSTP7cnc1HIQmzThh3dElysiLXFqy0WvAzf_dJZdL6XIGM5RbrFNum3lmwo5e2hA",
+          "thumbnail_path": "channels/iranlix/media/33d79bd8c373dd0191e1e3cc.jpg",
+          "duration_label": "0:16",
+          "aspect_ratio": 1.7750000000000026
+        }
+      ],
+      "reactions": [],
+      "views_label": "779",
+      "posted_at": "2026-12-04T18:28:57+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17684"
+    },
+    {
+      "id": "iranlix/17683",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>روسیه اروپا را به چالش کشید؛ لندن و پاریس: مکالمه منتسب به رهبرانمان جعلی است</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i>بریتانیا و فرانسه انتشار متن یک مکالمه تلفنی منتسب به رهبران دو کشور درباره ادامه جنگ اوکراین تا سال ۲۰۲۹ و تصرف بخشی از خاک روسیه را تکذیب کردند.در متن جنجالی منتشرشده، ادعا شده بود که رهبران دو کشور درباره تصرف منطقه کالینینگراد روسیه و عقب راندن نیروهای این کشور نیز گفت‌وگو کرده‌اند.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i>وزیران خارجه فرانسه و بریتانیا این ادعاها را کاملاً ساختگی و مضحک خواندند و تأکید کردند که جعلی بودن متن به‌سادگی قابل تشخیص است.در مقابل، روسیه با احضار سفیران فرانسه و بریتانیا به انتشار این متن واکنش نشان داد و با استناد به آن، صلاحیت و نقش کشورهای اروپایی در مذاکرات صلح اوکراین را زیر سؤال برد.این ماجرا به تنش تازه‌ای میان مسکو و دو قدرت اروپایی بر سر جنگ اوکراین تبدیل شده است.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "🔻روسیه اروپا را به چالش کشید؛ لندن و پاریس: مکالمه منتسب به رهبرانمان جعلی است 🔹بریتانیا و فرانسه انتشار متن یک مکالمه تلفنی منتسب به رهبران دو کشور درباره ادامه جنگ اوکراین تا سال ۲۰۲۹ و تصرف بخشی از خاک روسیه را تکذیب کردند.در متن جنجالی منتشرشده، ادعا شده بود که رهبران دو کشور درباره تصرف منطقه کالینینگراد روسیه و عقب راندن نیروهای این کشور نیز گفت‌وگو کرده‌اند. 🔹وزیران خارجه فرانسه و بریتانیا این ادعاها را کاملاً ساختگی و مضحک خواندند و تأکید کردند که جعلی بودن متن به‌سادگی قابل تشخیص است.در مقابل، روسیه با احضار سفیران فرانسه و بریتانیا به انتشار این متن واکنش نشان داد و با استناد به آن، صلاحیت و نقش کشورهای اروپایی در مذاکرات صلح اوکراین را زیر سؤال برد.این ماجرا به تنش تازه‌ای میان مسکو و دو قدرت اروپایی بر سر جنگ اوکراین تبدیل شده است. @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17683",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/WWzahKAslx8fH1VUu1Wz7rlBefuOPT0U-6Ta4pxe6LZ641P5jpl_G96lRg0yXE8VBusngA5v4SdD0DLfB18JHJv7RktFGY1_vL0Kz_nXWX_PGNIrM0NasB_61rcH44stI65TTzADH4CaFxEAzjqGtND-y1yjmZn2G_TFTkG_usqmvmBV9Ps3WP03RaVI1z-PJ2-7Kt5eCQyqngOe_qBnvydHTxFo38WK0q7ms0Smr4Ax3vBDNY5xlzovY2-fq0vDSG3ghMjvJ7XNUdK1n8c6LmlXmxCr9m7j4Vbm56b3S0ft5cbUIdXn1C5M-qnVPs5VnnRkx1ASt72WlMHstWvdGA.jpg",
+          "thumbnail_path": "channels/iranlix/media/57797c4dcc9263b4407b5cfa.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.7777777777777777
+        }
+      ],
+      "reactions": [],
+      "views_label": "756",
+      "posted_at": "2026-12-04T18:12:53+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17683"
+    },
+    {
+      "id": "iranlix/17682",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>اعتراض مردم کاریان به تخریب دشت گبر؛ طبیعت منطقه را قربانی سودجویی نکنید!<br></b><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>مردم منطقه کاریان در جنوب فارس با تجمع اعتراضی، مخالفت خود را با ورود ماشین‌آلات سنگ‌شکن و خاک‌برداری در دشت تاریخی گبر اعلام کردند و نسبت به تخریب طبیعت و نابودی میراث منطقه هشدار دادند.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "🔻اعتراض مردم کاریان به تخریب دشت گبر؛ طبیعت منطقه را قربانی سودجویی نکنید! 🔸مردم منطقه کاریان در جنوب فارس با تجمع اعتراضی، مخالفت خود را با ورود ماشین‌آلات سنگ‌شکن و خاک‌برداری در دشت تاریخی گبر اعلام کردند و نسبت به تخریب طبیعت و نابودی میراث منطقه هشدار دادند. @iranlix",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/iranlix/17682",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/I6hnRxPFrF8oNJibkATlnlUZUQpAn6YxBdX98D1avH3eygpeWaacdgfh3UsfiU9YL_UZhyO3mph4OKJJLtp_3m0JUhgLpSbMBnB_PR3vlAXfh5YwfRt-L2VcMRHzfrdeHpcloNSTQW70UsVSmHJ5LJ8fwjFgiscSR8xpjOaW3WlURUj0ivMES6H-VXipvCPe1zVb1YXTrSPOecHOCmkgAp-TK3qRQS17tXRM9uGMvsqZIw0ePCtHdBdzaDTtfDqdy-q2NkYNjCFc6YYz3WdKBWi5-1wle1IFsuhVToLLfq29jvKaysJX3nkZ6dRzbM1VhEvIn90lER-Bqwd3IhdsGg",
+          "thumbnail_path": "channels/iranlix/media/473a0536f1bf27b87a38de7a.jpg",
+          "duration_label": "0:32",
+          "aspect_ratio": 0.9090909090909091
+        }
+      ],
+      "reactions": [],
+      "views_label": "735",
+      "posted_at": "2026-12-04T18:02:16+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17682"
+    },
+    {
+      "id": "iranlix/17681",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i><b>سازمان عملیات تجارت دریایی بریتانیا (UKMTO) جمعه 13 آذر اعلام کرد گزارشی درباره وقوع حادثه برای یک نفتکش در فاصله 9 مایل دریایی شرق امارت فجیره کشور امارات عربی متحده دریافت کرده است که در نتیجه آن چند نفر از خدمه نفتکش زخمی شده‌اند.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "🔹سازمان عملیات تجارت دریایی بریتانیا (UKMTO) جمعه 13 آذر اعلام کرد گزارشی درباره وقوع حادثه برای یک نفتکش در فاصله 9 مایل دریایی شرق امارت فجیره کشور امارات عربی متحده دریافت کرده است که در نتیجه آن چند نفر از خدمه نفتکش زخمی شده‌اند. @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17681",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/EWNgNz5dqDRG2DZARMqVPHGj5LwLg-6mrNYshKZzOYEWhFv8NPak0TNc-IDdgzFHHVYZUXUZkvlZ8j_noBqufU9VgozP5utKvSQM12IFX9s_PNGQfzvG_comns_TEAaw7Hr2rIrZrhX2yWGcnvHSze-XKdhwcW9iQm8nYpy9ifVayg3VRt1sy_WhGz0GPmrC82HJO8ccUzTYxcmfxYiM5WOIC1qaj2rsJNbYbrVYw568H3IRvwtDWp4tVTtoO5Q5GAzzJ0Q-aXJEB1kN27RtFKzNUXSmKYpvQc2kciqdzYx5sN_lPeXHG4abYD1Re5hAXxOSLTEvjDy2FVtotPe_ZA.jpg",
+          "thumbnail_path": "channels/iranlix/media/52d5efb894723031d7ddf92f.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [],
+      "views_label": "742",
+      "posted_at": "2026-12-04T17:43:35+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17681"
+    },
+    {
+      "id": "iranlix/17680",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>شبکه ۱۳ اسرائیل گزارش داد اسحاق هرتزوگ، رئیس‌جمهور اسرائیل و گادی آیزنکوت، رهبر حزب «یَشار»، در دیداری درباره مقررات مربوط به درخواست تمدید مهلت تشکیل دولت گفت‌وگو کردند.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "🔻شبکه ۱۳ اسرائیل گزارش داد اسحاق هرتزوگ، رئیس‌جمهور اسرائیل و گادی آیزنکوت، رهبر حزب «یَشار»، در دیداری درباره مقررات مربوط به درخواست تمدید مهلت تشکیل دولت گفت‌وگو کردند. @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17680",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/ZMqbR9EIyW178lPk1GYYNUZZxfDChCrwR0_QkwliPgfMyB39hTZoKqVDeTtuarEPnjVdXjU2YXAEujI2CZmE2OuV1n_AhlG-ffwCXUW_xnKCJXw5OGNzQ-aBmam0lDVs_1OFFDetQPyUPFQhwajwSDsJKAd8oxG4Ifu9YxfKqExxFENojtZXODUTZ1idUYiiYI07EX9j7ZwYRb30jcpbbcvbYw7WOD3XlGBebkJ1TxH9cm21YRlUSgCABA1S30v6Ad8fVzQX00PNeGxyQtmJ5a1_lxZ0LrIa_AEfVU3cyyVepU1tcebiGraZQiOi9kh2MklFQaQ__gsJn0Pp3oTECg.jpg",
+          "thumbnail_path": "channels/iranlix/media/f23a4a02a5d0a2ba284c7536.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.9099999999999991
+        }
+      ],
+      "reactions": [],
+      "views_label": "782",
+      "posted_at": "2026-12-04T17:23:43+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17680"
+    },
+    {
+      "id": "iranlix/17679",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BA.png')\"><b>🔺</b></i> <b>شهروند ایرانی‌ـ‌بریتانیایی به همکاری با دستگاه اطلاعاتی ج.ا متهم شد</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AA.png')\"><b>▪️</b></i>وحید آبری، شهروند ۳۹ ساله ایرانی‌ـ‌بریتانیایی ساکن لیورپول، به اتهام تلاش برای کمک به سرویس اطلاعاتی ج.ا در بریتانیا تحت پیگرد قضایی قرار گرفت.دادستان‌های بریتانیا مدعی‌اند او در جریان یک عملیات مخفی، برای نگهداری و تحویل وسیله‌ای که به گفته مأمور مخفی یک پهپاد بوده، همکاری کرده است. آبری اتهامات مطرح‌شده علیه خود را رد کرده است.محاکمه او قرار است از ۸ مارس ۲۰۲۷ در شهر پرستون آغاز شود.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "🔺 شهروند ایرانی‌ـ‌بریتانیایی به همکاری با دستگاه اطلاعاتی ج.ا متهم شد ▪️وحید آبری، شهروند ۳۹ ساله ایرانی‌ـ‌بریتانیایی ساکن لیورپول، به اتهام تلاش برای کمک به سرویس اطلاعاتی ج.ا در بریتانیا تحت پیگرد قضایی قرار گرفت.دادستان‌های بریتانیا مدعی‌اند او در جریان یک عملیات مخفی، برای نگهداری و تحویل وسیله‌ای که به گفته مأمور مخفی یک پهپاد بوده، همکاری کرده است. آبری اتهامات مطرح‌شده علیه خود را رد کرده است.محاکمه او قرار است از ۸ مارس ۲۰۲۷ در شهر پرستون آغاز شود. @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17679",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/pjkaytMTuWwwp_8_hxH0o1NmFAQvRD8hj6VyrILEnJu2wU5fjiJ30VAfLnIzqeFxSuH86eMplr42CUa_3l6Rhf56_GkLRlvDbnhDo6-N8Ot-yxLPWPd_7mVw-TZZ9GLERFR4eP2A4mHTJW_MGamJOEx7-MAFfIOE-arU9SuY8Wzp_uioXDxKDIRyjpNeI3O2eVLAtWnh6D_ffXum4ZXxMeEH2c8nvBUcsnrPCZDP8z_Nnfb-_Ms7o4QaWXuKW5stzel5CbTsN8GP-B-c1Gj3mGI1_HcLtvfqC_ge25CaDx0CC-vRXOWdaRGlRy_lz1kspiODq_BKOTmpSINPsUckTw.jpg",
+          "thumbnail_path": "channels/iranlix/media/2af8ef90f1c7386fb3bf6fed.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.0767160161507403
+        }
+      ],
+      "reactions": [],
+      "views_label": "788",
+      "posted_at": "2026-12-04T17:03:21+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17679"
+    },
+    {
+      "id": "iranlix/17678",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i>مدارس استان تهران ۲ روز مجازی شد  <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i>با تصمیم کمیته بحران وضعیت مدارس استان تهران و با هدف قطع زنجیره انتقال آنفلوآنزا، مدارس استان تهران در روزهای شنبه و یکشنبه ۱۴ و ۱۵ آذر به‌صورت مجازی برگزار می‌شود.  @iranlix",
+      "plain_text": "🔻مدارس استان تهران ۲ روز مجازی شد 🔹با تصمیم کمیته بحران وضعیت مدارس استان تهران و با هدف قطع زنجیره انتقال آنفلوآنزا، مدارس استان تهران در روزهای شنبه و یکشنبه ۱۴ و ۱۵ آذر به‌صورت مجازی برگزار می‌شود. @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17678",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/d5xRDndLMS_VHfI1UHmblxW6fpm8VTxSZNnZki4zbXaU-jGHXDsxBJfH2DgHx9NPUUoJFqlsyPrI0rC4ieXPPNmTpOG1su2oOY2qApV2_mw2hgFt06vItjbndsu_mRwU1LSbDoxC40AdSjpsqmr6fxAHrGOCAuwTTrSE2a-tmXlzw8dGdFJ2hPsc13gCsEJTbeogJuOIG8YormgxqLtJtSP40H2DJxoszGVaR4vJ5Y-Ta_NchBdQNVIvzjr9wWXcsC5jEDcvfhCQtwDUeCfsJVemua9sljAfxjpnBiMqVFfLan8YifedWouJCWMZW05YsDUIsjJCbYu6RrXN1j8S1g.jpg",
+          "thumbnail_path": "channels/iranlix/media/62ea8bfb29aac0223ae477cc.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8949999999999919
+        }
+      ],
+      "reactions": [],
+      "views_label": "822",
+      "posted_at": "2026-12-04T16:33:28+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17678"
+    },
+    {
+      "id": "iranlix/17676",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A2.png')\"><b>💢</b></i><b>طبق گزارش‌ها، رئیس اداره اطلاعات نظامی ارتش اسرائیل در ساعات آینده یک دیدار ناگهانی و محرمانه با وزیر دفاع اسرائیل در مورد ایران برگزار می‌کند.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "💢طبق گزارش‌ها، رئیس اداره اطلاعات نظامی ارتش اسرائیل در ساعات آینده یک دیدار ناگهانی و محرمانه با وزیر دفاع اسرائیل در مورد ایران برگزار می‌کند. @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17676",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/XOknAB671KSlCbQqioUoj0zUSthml8-iKmQp-5pLVIDI_MsHDdceXVzt7e7iEEovtBvMlecLmx7ItN5HB8DyqDURQj_uBG4xxtHOrXNyyWxvHkdPPM07Ozv1QxGKQ2w-Rv5LGdScPLssOqehrYtpnlJjWlHg-NVvfDuB0Vt3E6O2St9lP6-ViMRfPXbIHLZ1Zmrj1oKnWPEbB4wl231vgUt8kOoGTcrTlJ-QhIOOiE88uoF88sQdqhWqOzgOwUUthq69MWezpv0wwdX5n37HPNii38QDuxyBtSjcJAL2qC1aaJEEuWq1uiARNby0rFPME63iiHiQ6TNyOv7aTk8MxQ.jpg",
+          "thumbnail_path": "channels/iranlix/media/ccf3063631843adaf5ad02f0.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.3136288998357963
+        }
+      ],
+      "reactions": [],
+      "views_label": "812",
+      "posted_at": "2026-12-04T16:21:09+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17676"
+    },
+    {
+      "id": "iranlix/17675",
+      "author_name": "ایرانلیکس",
+      "author_photo_url": "https://cdn4.telesco.pe/file/NHfVVeJvTLsSBU4-80fl7_y3SfO_tW-ruw0qCaPe9WlgmHtiSv5eYS1F_IPzSDGMYujRIOngSD5jpYroLVdO_JaNP03bo3R1i4W6J2m7ZGTxIa0N0vIc3nNgDQ_gVtQS8XfFc_n7apYOaFfk-FtUPMgR9rTHOFHgYTG9XtfUvNSkzzJw5zU_ZzUmW82wuM_9WgxeL1CHGxz3Sgq2bIT0qrOJ214MN2jGHuUwplhr-HseT2AW4RnvNPHK_v-oZFKAtyccfa88sZDXGF4nIuLqHBggd0XzpbaS3SHU3s58JN4Co-vQPUSS53VD_YH6KJ5N9b27rGRSuk1tg0xsmSHRMA.jpg",
+      "author_photo_path": "channels/iranlix/media/8d28a7e00eeab141a36447f5.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E299A6.png')\"><b>♦️</b></i><b>ترامپ در گفت‌وگو با شبکه نیوزنیشن گفت که با روی کار آمدن دولت جدید اسرائیل، ازسرگیری حملات این کشور علیه ج.ا می‌تواند منطقی باشد. او گفت: «باید ببینیم چه اتفاقی می‌افتد. قطعاً چنین اقدامی منطقی به نظر می‌رسد. نتانیاهو و آیزنکوت هر دو مردان خوبی هستند.»</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
+      "plain_text": "♦️ترامپ در گفت‌وگو با شبکه نیوزنیشن گفت که با روی کار آمدن دولت جدید اسرائیل، ازسرگیری حملات این کشور علیه ج.ا می‌تواند منطقی باشد. او گفت: «باید ببینیم چه اتفاقی می‌افتد. قطعاً چنین اقدامی منطقی به نظر می‌رسد. نتانیاهو و آیزنکوت هر دو مردان خوبی هستند.» @iranlix",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/iranlix/17675",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/vAeKB9887KrGIJHmP3RrvUCLmBk4PqrxNDCc9CaF_0a6Aao91uGxTqZFyH73GxBa4EyyQKV3XqtaP-l1peL-_xC5xh8lFtfFoqujILWS3Aw5vl8k9ZKHk3wobyf7lt4dyo3EJiLBI_28Z7g5Iynd6-Brlhjf-ED63cabbk1LlOrGKQxO6JoRO2LiQF1g5wQUlLDrv5TrIRU0ETWasQBwnQ_zHbPyz_GxjOj70BykkGp9fSO2q7Qgt_Ozq-0fRTaVjcHPB3ePbZ7J8mengf3VRFXpIyhNS5SMAuItf6759KCQUGjGKeUaSUeq2ycyTJgojyW1dNX8-EXWuAQ2YgF89w.jpg",
+          "thumbnail_path": "channels/iranlix/media/faba0894d368e091a8319ff6.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.7777777777777777
+        }
+      ],
+      "reactions": [],
+      "views_label": "835",
+      "posted_at": "2026-12-04T16:05:52+00:00",
+      "edited": false,
+      "permalink": "https://t.me/iranlix/17675"
+    },
     {
       "id": "iranlix/17674",
       "author_name": "ایرانلیکس",
@@ -29,7 +461,7 @@
         }
       ],
       "reactions": [],
-      "views_label": "157",
+      "views_label": "855",
       "posted_at": "2026-12-04T15:44:27+00:00",
       "edited": false,
       "permalink": "https://t.me/iranlix/17674"
@@ -53,7 +485,7 @@
         }
       ],
       "reactions": [],
-      "views_label": "188",
+      "views_label": "810",
       "posted_at": "2026-12-04T15:40:59+00:00",
       "edited": false,
       "permalink": "https://t.me/iranlix/17673"
@@ -1995,438 +2427,6 @@
       "posted_at": "2026-12-01T10:10:34+00:00",
       "edited": false,
       "permalink": "https://t.me/iranlix/17484"
-    },
-    {
-      "id": "iranlix/17483",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i>ارتش اسرائیل روز سه‌شنبه اول دسامبر اعلام کرد یکی از فرماندهان واحد دریایی حماس که در حملات تروریستی هفتم اکتبر ۲۰۲۳ علیه اسرائیل مشارکت داشت، در حمله‌ای در جنوب نوار غزه به هلاکت رسید.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "🔻ارتش اسرائیل روز سه‌شنبه اول دسامبر اعلام کرد یکی از فرماندهان واحد دریایی حماس که در حملات تروریستی هفتم اکتبر ۲۰۲۳ علیه اسرائیل مشارکت داشت، در حمله‌ای در جنوب نوار غزه به هلاکت رسید. @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17483",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/NpUbHDeQUdpltTq4Bogs-MyFYWzZInzg6viI_Xdx92i1YbS5ABDs-FztUHrwM9FsBUgxYNx83uWAK8cRrVVKirwwF_xgV86etLAD5RuI1MJUEkSDYOFk7sZjsQsYcP4Ju0uYdm2WqsgCrG-T3dqLWXz0fIsXtEV7aOxrnJ-YCneYSRP_r3tNXYAs926BT3KFduHJP8c2r4rD_0zDYN52vsDkNQYZ8GI1JhU7X21QngoHTJ1ROsvezudl1sfG_7FddsqqjtWFeuOwZPAH0br4llx3Bpc95PDN5McDhCTbv5Hkwj6kYj12nIP7acmbXjoLbq4fAcuUenw2gpx6fodygw.jpg",
-          "thumbnail_path": "channels/iranlix/media/dbebb7676468f190f9635262.jpg",
-          "duration_label": null,
-          "aspect_ratio": 2.0671834625322996
-        }
-      ],
-      "reactions": [],
-      "views_label": "318",
-      "posted_at": "2026-12-01T10:04:34+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17483"
-    },
-    {
-      "id": "iranlix/17482",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E299A6.png')\"><b>♦️</b></i><b>منصور عباس به‌دلیل ناتوانی در تشکیل دولت ایزنکوت عصبانی شد و با اسرائیلی‌های احزاب راست  وارد مشاجره شد</b>.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "♦️منصور عباس به‌دلیل ناتوانی در تشکیل دولت ایزنکوت عصبانی شد و با اسرائیلی‌های احزاب راست وارد مشاجره شد. @iranlix",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/iranlix/17482",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/tVglpwkdkG3K9G-8LmiYUnk-YWCz8ER3YMBwLR4pB4MvBFlSW-Etcy7vcNgHeGTehGg3f22sOAtGtBw94jmy6r2S_Ks5Ayfj3oashspqF2spZPOD2IW7DblPL188EgXvkhoYi9PrxIfN8MchJK6LES1as2ANmORKfOIRRA2nS8V_vaiS9umXDvVToe3I7yATTTJunfYzLJ-x5R2bNps7KHrxgN1Q7V84jBptvZ5ddN1JyFGIzkveId4skq6aDEdWXQ0rdNOkIjkEQ5mJGp_TGE9H2K_TEk7s5jbYL3ILfZsAIQ_VE-idMHOb2-YPeAGKBwcd54FQ3s23cNgztvfYiQ",
-          "thumbnail_path": "channels/iranlix/media/3488a5e90e9c71838d7bd4f2.jpg",
-          "duration_label": "0:47",
-          "aspect_ratio": 2.166666666666674
-        }
-      ],
-      "reactions": [],
-      "views_label": "447",
-      "posted_at": "2026-12-01T09:35:49+00:00",
-      "edited": true,
-      "permalink": "https://t.me/iranlix/17482"
-    },
-    {
-      "id": "iranlix/17481",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E299A6.png')\"><b>♦️</b></i><b>هشدار وزارت بهداشت؛ گردش ویروس آنفلوانزا بیش از ۳ برابر حد هشدار</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A2.png')\"><b>💢</b></i>مرکز مدیریت بیماری‌های واگیر وزارت بهداشت اعلام کرد ۲۸ استان در ایران، بالاتر از آستانه هشدار بالای آنفلوانزا قرار دارند و با توجه به تداوم روند افزایشی و بالا بودن قابل توجه گردش ویروس آنفلوانزا که بیش از سه برابر آستانه هشدار بالا است، تشدید اقدامات پیشگیرانه و مراقبتی ضروری است. <br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A2.png')\"><b>💢</b></i>وزارت بهداشت همچنین گزارش داد که استان‌های خراسان جنوبی، کهگیلویه و بویراحمد، خوزستان، بوشهر، کردستان، چهارمحال و بختیاری، فارس، هرمزگان، کرمان، یزد، گیلان، خراسان رضوی، کرمانشاه، لرستان، آذربایجان شرقی، مازندران، همدان، اصفهان، سمنان، مرکزی، آذربایجان غربی، سیستان و بلوچستان، تهران، قم، البرز، قزوین، گلستان و زنجان با موارد مثبت آنفلوانزا، بالاتر از آستانه هشدار بالا قرار دارند.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "♦️هشدار وزارت بهداشت؛ گردش ویروس آنفلوانزا بیش از ۳ برابر حد هشدار 💢مرکز مدیریت بیماری‌های واگیر وزارت بهداشت اعلام کرد ۲۸ استان در ایران، بالاتر از آستانه هشدار بالای آنفلوانزا قرار دارند و با توجه به تداوم روند افزایشی و بالا بودن قابل توجه گردش ویروس آنفلوانزا که بیش از سه برابر آستانه هشدار بالا است، تشدید اقدامات پیشگیرانه و مراقبتی ضروری است. 💢وزارت بهداشت همچنین گزارش داد که استان‌های خراسان جنوبی، کهگیلویه و بویراحمد، خوزستان، بوشهر، کردستان، چهارمحال و بختیاری، فارس، هرمزگان، کرمان، یزد، گیلان، خراسان رضوی، کرمانشاه، لرستان، آذربایجان شرقی، مازندران، همدان، اصفهان، سمنان، مرکزی، آذربایجان غربی، سیستان و بلوچستان، تهران، قم، البرز، قزوین، گلستان و زنجان با موارد مثبت آنفلوانزا، بالاتر از آستانه هشدار بالا قرار دارند. @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17481",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/C4r3u-PqvkKXG7cuOUDEGZ1TMBluJVppxssgh7cS1MAy8lnNDbmLSCmoBhoFHyZzDuqRpg7B7VHhWh-xTTp4E2b92VkrvW89PVpBUkvpfLpZXUXB9voamZfjf4cLFH7ZH3t8xNGZYmbkLYonrGFxzzkU0rC89QDdYvvZa1JV_qmCzJFjodktc8kcFGMP6VkrKqVf-3KdIDx8d_cNUFlr2-1gzIoUArZKwfhXH32RBz1CRhKS7sZyLrEDiE8eyYKtvrlwNQjHngmMF5tKpvwJwvLKVDj6hvsmJngOkKMg8G63KuRKaVcCtSI7IsOU6T0fLExQxW31cx1IXsrMjTD15A.jpg",
-          "thumbnail_path": "channels/iranlix/media/ef10f0373918aba580a322fe.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.5009380863039399
-        }
-      ],
-      "reactions": [],
-      "views_label": "533",
-      "posted_at": "2026-12-01T09:04:28+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17481"
-    },
-    {
-      "id": "iranlix/17480",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E299A6.png')\"><b>♦️</b></i><b>آب‌گرفتگی معابر اهواز با بارندگی؛ اختلال در تردد شهروندان</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i> بارش باران در اهواز موجب آب‌گرفتگی خیابان‌ها و معابر شهری و اختلال در رفت‌وآمد شهروندان شد. تکرار این وضعیت بار دیگر ضعف زیرساخت‌های دفع آب‌های سطحی و مشکلات شبکه فاضلاب این شهر را مورد توجه قرار داده است.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "♦️آب‌گرفتگی معابر اهواز با بارندگی؛ اختلال در تردد شهروندان 🔹 بارش باران در اهواز موجب آب‌گرفتگی خیابان‌ها و معابر شهری و اختلال در رفت‌وآمد شهروندان شد. تکرار این وضعیت بار دیگر ضعف زیرساخت‌های دفع آب‌های سطحی و مشکلات شبکه فاضلاب این شهر را مورد توجه قرار داده است. @iranlix",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/iranlix/17480",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/ZY2Bo_s4Xg9urtwjYjUPNpznnMXph6gBpq4KJTtYsJsMbxOY6x_EMDHb_BdCe6mgaw5K0fZYWikRoyh2-wKyH-K9tUzjy23EBAcMfBGP8zH-X1lgSOvMEWBNfTFl8V_iMwC40cdlJRBujTwETs1KHkFZ0vGGJwN5_X1NTo83yKsQ7aDqpGln2byjQDS0yoOqYmFnxtNL_FD4xJXrINqiGtqKfSO8ln8KL4dWQp7d8MQM9jPk_eoLAVg0GZRIj3X9Xe0ZnvTqzO_-nJFRXNfuvL3EGcKLHFwt8rxc2I9c6J8Hgy29V9OZyuE2ZAnRIDK9yZXPcc1ihgKxujCwoPEiow",
-          "thumbnail_path": "channels/iranlix/media/52d5938f7ce18a0cf47bddbf.jpg",
-          "duration_label": "0:10",
-          "aspect_ratio": 0.8372093023256126
-        }
-      ],
-      "reactions": [],
-      "views_label": "529",
-      "posted_at": "2026-12-01T08:47:32+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17480"
-    },
-    {
-      "id": "iranlix/17479",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>کانادا ۴۲ شخص و نهاد مرتبط با برنامه موشکی روسیه را تحریم کرد</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>کانادا از اعمال تحریم‌های جدید علیه ۴۱ نهاد و یک فرد مرتبط با برنامه موشکی و صنایع دفاعی روسیه خبر داد. این تحریم‌ها با هدف محدود کردن زنجیره تأمین قطعات و مواد اولیه مورد نیاز صنایع موشکی روسیه اعمال شده است. وزیر خارجه کانادا نیز تأکید کرد این کشور به افزایش فشار بر صنایع نظامی روسیه و حمایت از اوکراین ادامه می‌دهد.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i>کانادا طی یک ماه گذشته در مجموع ۱۰۴ شخص و نهاد مرتبط با صنایع دفاعی و تأمین مالی جنگ روسیه را تحریم کرده است.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "🔻کانادا ۴۲ شخص و نهاد مرتبط با برنامه موشکی روسیه را تحریم کرد 🔸کانادا از اعمال تحریم‌های جدید علیه ۴۱ نهاد و یک فرد مرتبط با برنامه موشکی و صنایع دفاعی روسیه خبر داد. این تحریم‌ها با هدف محدود کردن زنجیره تأمین قطعات و مواد اولیه مورد نیاز صنایع موشکی روسیه اعمال شده است. وزیر خارجه کانادا نیز تأکید کرد این کشور به افزایش فشار بر صنایع نظامی روسیه و حمایت از اوکراین ادامه می‌دهد. 🔹کانادا طی یک ماه گذشته در مجموع ۱۰۴ شخص و نهاد مرتبط با صنایع دفاعی و تأمین مالی جنگ روسیه را تحریم کرده است. @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17479",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/intDnRwUFzLn2DoPSyB2ZCQ9f1I2fIZT9Pkc6LVNAKwXohHUPQIn7nQZHm6du-CHvdXY8jT5hQ8-LUcw_40mO1X7UtvsNBsjlYNJup5OauCAVv68RlJVgIDfhOxayvOZO4yF27-AKrpGRWnPHbp1VcpBV57FcQc87ATOJ-koJ7lq6hugNlb9uPJ9ZtKV6AxS9bsQdijFLzHzuo4WjPr2q_ORJ_3WAFCjWJgN4AkQLKr0NsJRPZA2Ihow6Kr29Q4ljQaje2pao-mm1E_Uu7gvSNnSSoyxljz6NM3i6d6kAGGgPHyXDJSrTnrRjwVKBElSMakGZXp5JdGdcA-pBca_hw.jpg",
-          "thumbnail_path": "channels/iranlix/media/42ee7ba96f4da1cc0ceb1b18.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.7777777777777777
-        }
-      ],
-      "reactions": [],
-      "views_label": "512",
-      "posted_at": "2026-12-01T08:35:32+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17479"
-    },
-    {
-      "id": "iranlix/17478",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>مدارس شهر تهران فردا غیرحضوری است</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E299A6.png')\"><b>♦️</b></i>رئیس اداره اطلاع‌رسانی و روابط عمومی آموزش و پرورش شهر تهران اعلام کرد به دلیل برگزاری اجلاس سران سازمان همکاری اقتصادی (اکو) در تهران، فعالیت مدارس شهر تهران فردا چهارشنبه به‌صورت غیرحضوری خواهد بود.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>همچنین مدارس شهرستان‌های استان تهران طبق روال معمول به صورت حضوری فعالیت می‌کنند.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "🔻مدارس شهر تهران فردا غیرحضوری است ♦️رئیس اداره اطلاع‌رسانی و روابط عمومی آموزش و پرورش شهر تهران اعلام کرد به دلیل برگزاری اجلاس سران سازمان همکاری اقتصادی (اکو) در تهران، فعالیت مدارس شهر تهران فردا چهارشنبه به‌صورت غیرحضوری خواهد بود. 🔸همچنین مدارس شهرستان‌های استان تهران طبق روال معمول به صورت حضوری فعالیت می‌کنند. @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17478",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/Wq4rwQw9G5XFOLsOVpKnasnUUIExqUT33XOSPKTkkcUWAg8NqZbHLK9KHwoX3seHbi-1vNB_TlPLoB0VvBVg2HaQ-HlVzVBFTpI67yKwxZ9FV16eEA0GWSJKxzqyBRLPNpFBSc9_u554y3mktbgHGuJTKF8QtXUb-Q5n2S5QSs9RLkwQRWBvpD9LvsLxScbDRn7MIappxHhZkaiQhqO9YlJcFxb5jJnWkMAgcI_Vt7eromR2p53OxB-uZwSsnJiovUqYdsr-MHsHzanxKFu_4P0tVySALt7V7pCSdYBC_3W0d0pCV96qpkbkROTBWBkzcBhrIxhWc3iws6Twv0CXGQ.jpg",
-          "thumbnail_path": "channels/iranlix/media/16cc7caa0baa79280d875d10.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.78173719376392
-        }
-      ],
-      "reactions": [],
-      "views_label": "500",
-      "posted_at": "2026-12-01T08:29:27+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17478"
-    },
-    {
-      "id": "iranlix/17477",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>سفر نفتالی بنت به امارات برای رایزنی درباره تشکیل دولت وحدت ملی</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AA.png')\"><b>▪️</b></i>نفتالی بنت، هفته گذشته به امارات متحده عربی سفر کرده است.گزارش‌ها حاکی از آن است که بنت برای گفت‌وگو درباره تشکیل دولت وحدت ملی با نتانیاهو به این کشور سفر کرده است.گفته می‌شود بنت، ابوظبی را با این تصور ترک کرده که امارات از چنین توافقی حمایت خواهد کرد؛ هرچند مقام‌های اماراتی تاکنون درباره این گزارش‌ها اظهارنظری نکرده‌اند.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296AA.png')\"><b>▪️</b></i>در همین حال، گادی آیزنکوت تا ۶ دسامبر فرصت دارد تا دولت تشکیل دهد.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "🔻سفر نفتالی بنت به امارات برای رایزنی درباره تشکیل دولت وحدت ملی ▪️نفتالی بنت، هفته گذشته به امارات متحده عربی سفر کرده است.گزارش‌ها حاکی از آن است که بنت برای گفت‌وگو درباره تشکیل دولت وحدت ملی با نتانیاهو به این کشور سفر کرده است.گفته می‌شود بنت، ابوظبی را با این تصور ترک کرده که امارات از چنین توافقی حمایت خواهد کرد؛ هرچند مقام‌های اماراتی تاکنون درباره این گزارش‌ها اظهارنظری نکرده‌اند. ▪️در همین حال، گادی آیزنکوت تا ۶ دسامبر فرصت دارد تا دولت تشکیل دهد. @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17477",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/bEmwpxGnuwKF3dJJkT2f8cRmsdvd5gQAwZsu3gbynyou2QhVsb78JvUT9sLTHGYm6FISkqdH9xspDToX-_23KuxZckt0IrbK91mdNpyU7KMPR1kLQdjFF6Fls6Vh0_H74H560OZ75GkSSk7kSswIqHOjypIUearBymh0dbEUlZeQSMz191k2He8OosQ-z-tioLHSmUt8JT3YdsnHB3gqk8RHNzMg_VSaLKKtKwKpE9cRHs_8B6jnNQYebDCkQPeMftZRm6zaJ5cseh8kWPp7o5qHCDp7Q96dpgmog8ttRrSI-pnQyiGXHUoYVzJwuBS9trGDHDjqEDuUv8s9Mxi1BQ.jpg",
-          "thumbnail_path": "channels/iranlix/media/b547c1db4f5d74c17ca10d2f.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.7777777777777777
-        }
-      ],
-      "reactions": [],
-      "views_label": "490",
-      "posted_at": "2026-12-01T08:27:19+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17477"
-    },
-    {
-      "id": "iranlix/17476",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E299A6.png')\"><b>♦️</b></i> <b>انفجار در کارخانه فولاد دزفول جان ۲ کارگر را گرفت<br></b><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i> فرماندار ویژه دزفول از فوت ۲ نفر و مصدومیت یک نفر دیگر در پی انفجار خط لوله گاز در کارخانه فولاد روهینا جنوب خبر داد. علت وقوع انفجار در دست بررسی کارشناسان است.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "♦️ انفجار در کارخانه فولاد دزفول جان ۲ کارگر را گرفت 🔹 فرماندار ویژه دزفول از فوت ۲ نفر و مصدومیت یک نفر دیگر در پی انفجار خط لوله گاز در کارخانه فولاد روهینا جنوب خبر داد. علت وقوع انفجار در دست بررسی کارشناسان است. @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17476",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/iIoQzIJp03Bs13uJCRDu_rpftNh_DsNC3JZWi1C4-7JbUrkE73wqALkDUzubDwIx5hxGFN-yIsKJKAr1z34E-2lQBUJRaKM9yB8O8ObWO-sF-mwg413W9iXAyP28q8qh6cfMJ9ZD9ZnWvzOpNsE5-SgnD07TGzrB1C4_IYV_WGicFDmswaUBJCV2OCqyx7q9T3NdALDX8N7OlJ4vpwjeO9Yqa-Tb0iaJotQYEcW3XsfpsjoNAD9sNQIwaxy7CF7sEbNdo-RF-WdUGBAAw8B1cqbdVbJyn1TddxavJuem-f0ZiT0uvJUr1ofv-L8aSjg98oY0OiH1MNvlB-MKCBzygw.jpg",
-          "thumbnail_path": "channels/iranlix/media/2b378f01a13865754c70c5ac.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.6624999999999897
-        }
-      ],
-      "reactions": [],
-      "views_label": "521",
-      "posted_at": "2026-12-01T08:12:44+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17476"
-    },
-    {
-      "id": "iranlix/17475",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>رئیس جمهور آرژانتین، خاویر میله‌ای:<br><br>«ما نمی‌خواهیم با ج.ا، کوبا، کره شمالی یا هیچ کشوری که به \"بخش بد\" کره زمین تعلق دارد، همراه باشیم.ما تصمیم گرفته‌ایم که با غرب همسو شویم.دو رکن اصلی غرب، ایالات متحده و اسرائیل هستند</b>.»<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "🔻رئیس جمهور آرژانتین، خاویر میله‌ای: «ما نمی‌خواهیم با ج.ا، کوبا، کره شمالی یا هیچ کشوری که به \"بخش بد\" کره زمین تعلق دارد، همراه باشیم.ما تصمیم گرفته‌ایم که با غرب همسو شویم.دو رکن اصلی غرب، ایالات متحده و اسرائیل هستند.» @iranlix",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/iranlix/17475",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/IKPpaAxvAsStLiQ1ZqJJ3U2PM9512LThUB_dm-Cb42s3Kwoc3vEYWu22lfrYUq_6KBeRq_750XSqrLUD0Ck4xZR8hAahbzmERcTEGzvVyf2U00B710URDA1rMg-hAKOmPuTxoZsvqnp0PYjPJ-_vOQp07AqtxdW1zxhP9P04-kavnw8PmmCffyQ9k-uydZattu4etjoKKMxSSzH874jNPRgtjrGxBGB0SnqZypI0IMZZ-f7qytlqajed0VB0BSYNTZ6iGgzIGk8jJa1X30mINfKzWHNCE_C7eBHewdhlt5dgNSUjaHv4OjFhnkcHjyVaxepqn89N9OHnAAqjLFrYMg",
-          "thumbnail_path": "channels/iranlix/media/067bcd07714a46fd5850d816.jpg",
-          "duration_label": "0:24",
-          "aspect_ratio": 1.7750000000000026
-        }
-      ],
-      "reactions": [],
-      "views_label": "537",
-      "posted_at": "2026-12-01T08:05:03+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17475"
-    },
-    {
-      "id": "iranlix/17474",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>نتانیاهو، خطاب به اسرائیلی ها:<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A2.png')\"><b>💢</b></i>امروز، احمد تیبی و منصور عباس، مسئولان در کنست (پارلمان اسرائیل) هستند. فردا، آن‌ها مسئولان دولت خواهند بود، و پس از آن، در کل کشور نیز نفوذ خواهند داشت. آیا نگران آینده کشور هستید؟ فردا ساعت 19:30 مقابل کنست اعتراض کنید. انتظار دارم شما را آنجا ببینم.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "🔻نتانیاهو، خطاب به اسرائیلی ها: 💢امروز، احمد تیبی و منصور عباس، مسئولان در کنست (پارلمان اسرائیل) هستند. فردا، آن‌ها مسئولان دولت خواهند بود، و پس از آن، در کل کشور نیز نفوذ خواهند داشت. آیا نگران آینده کشور هستید؟ فردا ساعت 19:30 مقابل کنست اعتراض کنید. انتظار دارم شما را آنجا ببینم. @iranlix",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/iranlix/17474",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/Ky_H77wIGukf0yo-a9S2xyJBeCVdO4mvdiS0GiQFaZLLHw7eLwqLTTatHv8n-G4Of1oFMbJsr0DBwzGmoFm0aP0lMy8MbOJwUcAQAEC0IW6Od62sxunanQwTk8bpoIfcZ9h9p2_SVbeOmjGRwsJd6GUvPhTQCkGkyt7ZWAolY-uJ7C82YzgoUzLblZn8KK8-FU5cJmQjmZ1dld48Cn7OPkASNsRhtzpHvdN7lOKuUdF3YR-T6mDpJF23TmAmO8qv2tD_PXnAW06FDjGIXTj4YK38WCC40ZsHa66uBW-zAA6-r5QCWHoPYb7zRBGg3AGls3qgZtmnPUGa0RBZjWwSRw",
-          "thumbnail_path": "channels/iranlix/media/60f23fd4499df6bb324bf19f.jpg",
-          "duration_label": "2:16",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [],
-      "views_label": "542",
-      "posted_at": "2026-12-01T08:03:00+00:00",
-      "edited": true,
-      "permalink": "https://t.me/iranlix/17474"
-    },
-    {
-      "id": "iranlix/17473",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>حزب یشار:<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E299A6.png')\"><b>♦️</b></i>آیزنکوت دیشب برای نخستین بار با ترامپ تماس تلفنی برقرار کرد.</b> <b>در تماس تلفنی با ترامپ درباره مقابله با تهدید ج.ا، خلع سلاح حماس و گسترش توافق ابراهیم گفت‌وگو شد.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "🔻حزب یشار: ♦️آیزنکوت دیشب برای نخستین بار با ترامپ تماس تلفنی برقرار کرد. در تماس تلفنی با ترامپ درباره مقابله با تهدید ج.ا، خلع سلاح حماس و گسترش توافق ابراهیم گفت‌وگو شد. @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17473",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/rphX6ZNNtPaq2iGGACSOVfpsjFAjIGhdPEdhV4zEue2HIa11OPuYjX0ZA7PBidBdM_esma8Zl5britCib3XcSCBIdmU7zTtd8wIAaDBKIYGnNHDdA-WUBoDXgkJbBED6jsHtfEZaxZ7AtE-u5eSQoGMCSrPVi7ANDHoQ7L1Euo7xupITEKhjXg4D62YG-1bcWrtcsxWOEKSZI92Vo_4uqnTwL3DcdSntNzo891uAJdmTgHvVeRT3L2WCzfArvb_UPc_IZcLowZw5qpIOcXAhqRyBoyeMqArpJNR2O9zCdRSHmnsi9KT_l2vmk62RIlKO28zxQaIfDUWgBRmOJLGBUA.jpg",
-          "thumbnail_path": "channels/iranlix/media/2e844325c192016eae90f752.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.4999999999999925
-        }
-      ],
-      "reactions": [],
-      "views_label": "599",
-      "posted_at": "2026-12-01T07:33:15+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17473"
-    },
-    {
-      "id": "iranlix/17472",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A2.png')\"><b>💢</b></i><b>صفحه فارسی وزارت خارجه آمریکا، سه‌شنبه ۱۰ آذر در شبکه اجتماعی ایکس نوشت: «۲۱ سال پیش، تهران در سند چشم‌انداز سال ۱۴۰۴ وعده داده بود آغازگر عصر رهبری منطقه‌ای، اقتدار اقتصادی و رفاه فزاینده باشد، اما مردم به‌جای پیشرفت با تورم سرسام‌آور، فقر رو به گسترش و مهاجرت گسترده نخبگان روبه‌رو شده‌اند.» <br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A2.png')\"><b>💢</b></i>وزارت خارجه آمریکا در ادامه نوشت که طرح‌های بزرگ و رویایی نمی‌توانند واقعیت یک حکومت ناکارآمد را پنهان کنند. اقتدار واقعی یک ملت از حاکمیت خوب، پاسخگویی و سرمایه‌گذاری روی پتانسیل‌های انسانی سرچشمه می‌گیرد، نه از وعده‌های تحقق‌نیافته.این نهاد اضافه کرد: «مردم ایران شایسته آینده‌ای با فرصت‌های واقعی هستند، نه سوءمدیریت فاحش و افول روزافزون.»</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "💢صفحه فارسی وزارت خارجه آمریکا، سه‌شنبه ۱۰ آذر در شبکه اجتماعی ایکس نوشت: «۲۱ سال پیش، تهران در سند چشم‌انداز سال ۱۴۰۴ وعده داده بود آغازگر عصر رهبری منطقه‌ای، اقتدار اقتصادی و رفاه فزاینده باشد، اما مردم به‌جای پیشرفت با تورم سرسام‌آور، فقر رو به گسترش و مهاجرت گسترده نخبگان روبه‌رو شده‌اند.» 💢وزارت خارجه آمریکا در ادامه نوشت که طرح‌های بزرگ و رویایی نمی‌توانند واقعیت یک حکومت ناکارآمد را پنهان کنند. اقتدار واقعی یک ملت از حاکمیت خوب، پاسخگویی و سرمایه‌گذاری روی پتانسیل‌های انسانی سرچشمه می‌گیرد، نه از وعده‌های تحقق‌نیافته.این نهاد اضافه کرد: «مردم ایران شایسته آینده‌ای با فرصت‌های واقعی هستند، نه سوءمدیریت فاحش و افول روزافزون.» @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17472",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/h4TqtLRiP4GbcTAe0RCXVm-5XZ7-5VBvUTyKDwWejDR70erN-cAddZGZw9IbN9II17BWGCzPGXBcJx3WHLb8vgQ69RY0lgKotcNGgIC-c_-HynO3961b9eYIJMGjp2cisQn-ajdevVyThb5V-b0_1p--qwXaR6V9cH6erpPOWP1I5tc9xsaYBJavanGO7LymISfw9afKG7Q0Muy5lrmItmfmoJlxIeLrYbn1i_804jiDm9ugyNprID9Qem_YU1f-fA2gPzHNMn7fBKR-fPX_ktIivbwnlDUl65whJNtaSWorqymdsBMK8gQfjrdqeDZRNlnSCLZySPNo6nFL7EDkhw.jpg",
-          "thumbnail_path": "channels/iranlix/media/7989de72e81c54ec029f1518.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        }
-      ],
-      "reactions": [],
-      "views_label": "745",
-      "posted_at": "2026-12-01T05:52:33+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17472"
-    },
-    {
-      "id": "iranlix/17471",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>هاآرتص: ترامپ نگران است حمله دوباره اسرائیل به ج.ا، آمریکا را وارد جنگ کند.</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>روزنامه اسرائیلی هاآرتص در گزارشی تحلیلی نوشت ترامپ با حمله دوباره اسرائیل به ج.ا مخالف است، زیرا می‌داند چنین اقدامی می‌تواند آمریکا را نیز وارد جنگ کند.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>به نوشته این روزنامه، نتانیاهو در شرایطی به‌دنبال آغاز جنگی تازه با ج.ا است که تهدید فوری برای توجیه حمله وجود ندارد و انگیزه اصلی او از این اقدام، حفظ قدرت و ماندن در نخست‌وزیری است. هاآرتص معتقد است ترامپ اکنون ناچار شده نتانیاهو را مهار کند، زیرا اهداف سیاسی او لزوماً با منافع آمریکا هم‌خوانی ندارد.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "🔻هاآرتص: ترامپ نگران است حمله دوباره اسرائیل به ج.ا، آمریکا را وارد جنگ کند. 🔸روزنامه اسرائیلی هاآرتص در گزارشی تحلیلی نوشت ترامپ با حمله دوباره اسرائیل به ج.ا مخالف است، زیرا می‌داند چنین اقدامی می‌تواند آمریکا را نیز وارد جنگ کند. 🔸به نوشته این روزنامه، نتانیاهو در شرایطی به‌دنبال آغاز جنگی تازه با ج.ا است که تهدید فوری برای توجیه حمله وجود ندارد و انگیزه اصلی او از این اقدام، حفظ قدرت و ماندن در نخست‌وزیری است. هاآرتص معتقد است ترامپ اکنون ناچار شده نتانیاهو را مهار کند، زیرا اهداف سیاسی او لزوماً با منافع آمریکا هم‌خوانی ندارد. @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17471",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/IopY3oiCQfO_5lkdrkWDuUM3k8kcAoKzMBvoV4-hl-E6-j3Bas2jiuBrMnrUDwAQwv2DYgZDqgdvqHFBsQOT2mJCL2jRiiKcmq1fGKwbV0FendzjklfIvE8_Yz9EZrOYzX7iaJuPBw2m_MfepZtbhHVJKNatM4rEjIkQIkZQThEbOBOCMb8XvTzSvJHKecOtYf5166i3G3TYF1ua-3wpB3FBUmicMw-gEaUAlcNl3FrmQRgDZs-NGPfQ9by2br09b71CWBP_22zPwcr3LQ9gUXv8SN_mrD-aVTmW25CQR8vTMtkN487_Ij2Qa-QlAZ9qsnU502hqhvobRgsAWCk5kg.jpg",
-          "thumbnail_path": "channels/iranlix/media/89d1065c17fadd6da1b4b077.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.7777777777777777
-        }
-      ],
-      "reactions": [],
-      "views_label": "775",
-      "posted_at": "2026-12-01T05:32:47+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17471"
-    },
-    {
-      "id": "iranlix/17470",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>وال‌استریت ژورنال: کاهش ۱۵ درصدی یدک‌کش‌ها در تنگه هرمز</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i>وال‌استریت ژورنال گزارش داد ج‌.ا حملات به شناورهای پشتیبانی کشتیرانی در تنگه هرمز را گسترش داده است. بر اساس این گزارش، تعداد یدک‌کش‌های فعال در منطقه در ماه نوامبر ۱۵ درصد کاهش یافته و نرخ خدمات یدک‌کشی از روزانه ۱۸ هزار دلار به ۱۲۰ هزار دلار رسیده است. یدک‌کش‌ها نقش مهمی در جابه‌جایی نفتکش‌ها، نجات کشتی‌های آسیب‌دیده و مهار آتش‌سوزی در دریا دارند.<br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "🔻وال‌استریت ژورنال: کاهش ۱۵ درصدی یدک‌کش‌ها در تنگه هرمز 🔹وال‌استریت ژورنال گزارش داد ج‌.ا حملات به شناورهای پشتیبانی کشتیرانی در تنگه هرمز را گسترش داده است. بر اساس این گزارش، تعداد یدک‌کش‌های فعال در منطقه در ماه نوامبر ۱۵ درصد کاهش یافته و نرخ خدمات یدک‌کشی از روزانه ۱۸ هزار دلار به ۱۲۰ هزار دلار رسیده است. یدک‌کش‌ها نقش مهمی در جابه‌جایی نفتکش‌ها، نجات کشتی‌های آسیب‌دیده و مهار آتش‌سوزی در دریا دارند. @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17470",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/viPccAX79qrIhXjXm-TVF5QoaqkVPR1CnqrFNx25qGYxzj-bdWGEDa8uSFA4wIKF05vrzEuvd-iMqwSNogc61CI288IslzdcC6Y7P5qiAyJKrP8B2zt0mL2lWcrvb1wnH3FvqPWqLZtA8yeTREdPc0vjiqtbUoFEQrGIOZP41bdzCia-KAchfVvOhRwCp6euCF0fVCKXNIQlvoTmar5EEr1cA5uPefV1cEZdnGqb7gWKbjV0ZW7xbEgygMtpXTuVJDosArxZpa5MvxrALmDjJ8AVlyDbMkwS6JXA3_i8OMsKfpG7rEjIq9i1zdyECsYVEuHSB84TcyyHplPCxtsOfg.jpg",
-          "thumbnail_path": "channels/iranlix/media/b4a55e61f6562c700fb5cbfd.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.2924071082390953
-        }
-      ],
-      "reactions": [],
-      "views_label": "744",
-      "posted_at": "2026-12-01T05:31:58+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17470"
-    },
-    {
-      "id": "iranlix/17469",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><b>صنعا زیر بمباران شدید سعودی‌ها</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BA.png')\"><b>🔺</b></i><b>العربیه: صنعا، پایتخت حوثی های یمن در حال حاضر به شدت زیر آتش بمباران جنگنده های سعودی است.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "🔻صنعا زیر بمباران شدید سعودی‌ها 🔺العربیه: صنعا، پایتخت حوثی های یمن در حال حاضر به شدت زیر آتش بمباران جنگنده های سعودی است. @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17469",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/egJDlPvzLCmJ33mrTn_ILhy7xVKwIywl_8AgE7m1p54IleqFEXWKgQo3qa0WwuWslTX3RSiyyV0EwZ554GTxJtjzAB3EA519kNRQG5cqqsIqH0zgyHBrxS2TRolXZD4O5fV6hz5fJ9NKpqXZJq0dpZMDA9WSwIJ0lro_aVb4Izcd_31wabmXM0ECDy0gx3EkMan-ZXeUhetvslwWn9GZ_fDZgScO6YoSm0CUFfmGZNE_1x7iXFMZYp5w0MUELVUALqLGVYfk0eqqPEDYaENL9tN2QydpTEgtNCz2KoQL31zhUkbzJy399WSqYlxWxc24f_EqAqmpZ_pQMCodmsIH0w.jpg",
-          "thumbnail_path": "channels/iranlix/media/2e95170026793c47372ab7f2.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.7777777777777777
-        }
-      ],
-      "reactions": [],
-      "views_label": "1.01K",
-      "posted_at": "2026-11-30T22:09:04+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17469"
-    },
-    {
-      "id": "iranlix/17468",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i><b>اسکات بسنت، وزیر خزانه‌داری آمریکا، در شبکه اجتماعی ایکس اعلام کرد بانک سپه، بانک دولتی ج.ا که به نیروهای مسلح ج.ا خدمات ارائه می‌دهد، در پی تحریم‌های سازمان ملل متحد و بریتانیا در این کشور فروپاشیده است.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>بسنت از مقام‌های بریتانیایی برای اجرای دقیق و سنجیده تحریم‌ها قدردانی کرد و گفت این اقدامات به شکلی اجرا شده‌اند که از نظر حقوقی پایدار باشند.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>او همچنین با تاکید بر ادامه سیاست فشار حداکثری علیه ج.ا نوشت: «ما و شرکایمان به اعمال فشار حداکثری بر این حکومت شیطانی ادامه خواهیم داد. طی دو هفته آینده، تعطیلی‌ها و توقیف‌های بسیار بیشتری در راه خواهد بود.»</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "🔸اسکات بسنت، وزیر خزانه‌داری آمریکا، در شبکه اجتماعی ایکس اعلام کرد بانک سپه، بانک دولتی ج.ا که به نیروهای مسلح ج.ا خدمات ارائه می‌دهد، در پی تحریم‌های سازمان ملل متحد و بریتانیا در این کشور فروپاشیده است. 🔸بسنت از مقام‌های بریتانیایی برای اجرای دقیق و سنجیده تحریم‌ها قدردانی کرد و گفت این اقدامات به شکلی اجرا شده‌اند که از نظر حقوقی پایدار باشند. 🔸او همچنین با تاکید بر ادامه سیاست فشار حداکثری علیه ج.ا نوشت: «ما و شرکایمان به اعمال فشار حداکثری بر این حکومت شیطانی ادامه خواهیم داد. طی دو هفته آینده، تعطیلی‌ها و توقیف‌های بسیار بیشتری در راه خواهد بود.» @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17468",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/l1b1CBYO-qUV99tDn6mSxryOwBzdAqERZIIZUpsa2FhlSSjR-ZPTpveZOpirqYyZJYtfFlVdXjumkjcGKhflGrfxQA66o2AmQM4Maez-4LN_tAwplGjMO7hG_IYQHKGFfarV47252uG0wOIEmMUozJ1bgUq3APAD9RbxDQwet7smzd6_5ABgKpcHBs6Z0Egim0-Go-qcngaLNGI3AiMxpDF1-D2uBgvxMgTUwRvAZVaD7-axuP4nmsbCGyr-4GYGYtgVw44gs09vM36GE1MseJ2rJX6ZjSYLjcUb_y7wTmfP2cuHkbOpv5tojhHAY3HBmXF0WlSxCtoPfULTUYoeMA.jpg",
-          "thumbnail_path": "channels/iranlix/media/593c7d726ffed4fd193417c9.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.0126582278481013
-        }
-      ],
-      "reactions": [],
-      "views_label": "1.05K",
-      "posted_at": "2026-11-30T22:04:07+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17468"
-    },
-    {
-      "id": "iranlix/17467",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92A2.png')\"><b>💢</b></i><b>اسکات بسنت، وزیر خزانه‌داری آمریکا، دوشنبه ۹ آذر با انتشار تصویری از سیر نزولی ارزش پول ملی ایران از زمان آغاز عملیات طرد اقتصادی علیه ج.ا، نوشت: «سه میلیون ریال در برابر یک دلار. به سپاه پاسداران و سیاستمدارانی که تصمیم‌هایشان ارزش ریال را به پایین‌ترین سطح تاریخ رسانده است، تبریک می‌گویم. چه دستاورد بزرگی!»</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "💢اسکات بسنت، وزیر خزانه‌داری آمریکا، دوشنبه ۹ آذر با انتشار تصویری از سیر نزولی ارزش پول ملی ایران از زمان آغاز عملیات طرد اقتصادی علیه ج.ا، نوشت: «سه میلیون ریال در برابر یک دلار. به سپاه پاسداران و سیاستمدارانی که تصمیم‌هایشان ارزش ریال را به پایین‌ترین سطح تاریخ رسانده است، تبریک می‌گویم. چه دستاورد بزرگی!» @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17467",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/tuuGJoiSLDe0FrJkUZXuvn_E2WhNyv7DDeuGh7i0KqPcOFkTkCm4M0ZN9YlVhWTVkLV8P9cjXRKTyqr2yYA91BwNTHSR5wICavafXZUeUwuDYRcpTl2pHg5L7Vs8ToKqF6dSRhs9hQnIDKT083RSijQv2xKPMsgDNQKuUgcqOBma5av5cmK4QaakjUnn2s_yyDG8bLUWkYbKivIjBXYfCPcuAKrao3F3XyxDizEImYLy3u_OupATABBmKgG8aWLWOYhN6UktOSrP0zlKF8mgcUgGKA3Ve9VxUxEHBIcDfcZ6O2Crje1lERqW8kvR4k2-TKcRRVKNCAnQo-ArErVcXA.jpg",
-          "thumbnail_path": "channels/iranlix/media/2f899be90e2b3f76de844b04.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.0854816824966078
-        }
-      ],
-      "reactions": [],
-      "views_label": "1.04K",
-      "posted_at": "2026-11-30T21:24:07+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17467"
-    },
-    {
-      "id": "iranlix/17466",
-      "author_name": "ایرانلیکس",
-      "author_photo_url": "https://cdn4.telesco.pe/file/no3cXqqneqE0miIjFHeU20QUOasNNyq75Uv5zdRphCkDBj5BmAx1z5FDOW8Y7qNsxgZrxwb0Od8viDcClH26voZBYFmnieUj2UtQMYNhnugAmEaFWCHB5RU22nPjcEBZRt42Ovkkcz51AImbanKUjmvWDN_9zs9g6xsLSSf3jyn-uQr1h2ZgpsJKmC8aIphsFNOJdPDWuNicS_doqytngc1LMH3xa7Oef406o3L5vrWKZro4CL-XA26iOlxpg6JoCK7vyVF_yrFF4mWLHyg5Ez5ldNIBVyp3AbMPhPRpOW8b54lNQj8--uOlRayItlqfQYlrSCDww7psevNsluHU_w.jpg",
-      "author_photo_path": "channels/iranlix/media/075d3e1ee138e6297a18cb31.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i><b>بنیامین نتانیاهو، نخست‌وزیر اسرائیل، روز دوشنبه در جلسه کابینه امنیتی گفت که از نظر او، ادامه تعلل دونالد ترامپ، رئیس‌جمهور آمریکا، در تصمیم‌گیری درباره حمله به ج.ا، عملاً می‌تواند به معنای تصمیم برای عدم حمله باشد.</b><br><br><a href=\"https://t.me/iranlix\" target=\"_blank\">@iranlix</a>",
-      "plain_text": "🔹بنیامین نتانیاهو، نخست‌وزیر اسرائیل، روز دوشنبه در جلسه کابینه امنیتی گفت که از نظر او، ادامه تعلل دونالد ترامپ، رئیس‌جمهور آمریکا، در تصمیم‌گیری درباره حمله به ج.ا، عملاً می‌تواند به معنای تصمیم برای عدم حمله باشد. @iranlix",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/iranlix/17466",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/Fdh4IZ9c8ruRISML1WsVAnVxUVr3C6c5eLBNWzg-zagE8I3J4s1SAV5onwTudHmLr4EDY5SXYPNyCQndCIuJcB9XcTgMM0QYyhObXqJTJbyl7etnz4_Ub8luhQ3ZCmKrfO3jzjvwXEvIP0mAq34w6cHWepxnRmhzQZOxmmkOK62x-Q81IMj4NTS9919VvSOqQ-wWToLMCCO1DQUBNa5frvRNl1kxiWmBBciAZf3fvShGefX76Prleyf5RnHPKH5xCDe5ffWrMXIJRMSTr5zLF46UcQ5_4qerqvTfX-OylxgP5alWrpqyFWE4LBG4VBfssotnWGc-woV1mjCMeMzSlg.jpg",
-          "thumbnail_path": "channels/iranlix/media/711824340669dc293438844c.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.780722891566253
-        }
-      ],
-      "reactions": [],
-      "views_label": "1.14K",
-      "posted_at": "2026-11-30T20:38:23+00:00",
-      "edited": false,
-      "permalink": "https://t.me/iranlix/17466"
     }
   ]
 }
