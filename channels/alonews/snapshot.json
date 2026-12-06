@@ -1,15 +1,933 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-06T02:00:40.176Z",
+  "fetched_at": "2026-12-06T09:45:40.017Z",
   "channel": {
     "username": "alonews",
     "title": "اخبار جنگ الونیوز AloNews",
     "description_html": "با الونیوز از اخبار جنگ و وقایع در چند ثانیه مطلع باش!<br><br>اخبار جنگ بدون سانسور در الونیوز <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F918C.png')\"><b>👌</b></i><br><br>جهت رزرو تبلیغات<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i><br><a href=\"https://t.me/ads_alonews\" target=\"_blank\" rel=\"noopener\">https://t.me/ads_alonews</a><br><br>پشتیبانی کانال <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F95B5.png')\"><b>🕵️</b></i> <br><a href=\"https://t.me/AloNews?direct\" target=\"_blank\" rel=\"noopener\">https://t.me/AloNews?direct</a><br><br>مالک کانال <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8EA9.png')\"><b>🎩</b></i> <br><a href=\"https://t.me/AloNewsBot\" target=\"_blank\">@AloNewsBot</a><br><br>X:<br><a href=\"https://x.com/AloNewsBot\" target=\"_blank\" rel=\"noopener\">https://x.com/AloNewsBot</a>",
     "photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
     "photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
-    "subscriber_count": "933K"
+    "subscriber_count": "932K"
   },
   "posts": [
+    {
+      "id": "alonews/161457",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>ابوالفضل اقبالی از کارشناسان حجاب صداوسیما: از ساعت ۱۲ شب به بعد در کافه‌های تهران، هزینه ورودی پسرها ۵ میلیون تومن و ورودی دخترها رایگان است و در کافه‌ها دارن دختر فروشی می‌کنن!!<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈ابوالفضل اقبالی از کارشناسان حجاب صداوسیما: از ساعت ۱۲ شب به بعد در کافه‌های تهران، هزینه ورودی پسرها ۵ میلیون تومن و ورودی دخترها رایگان است و در کافه‌ها دارن دختر فروشی می‌کنن!! ✅ @AloNews",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/alonews/161457",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/R_T0deLeMBtNAkm-p0a9XrgROG6TFs0C2pGSuYDv_UBGqeQt2Rsg9rbgQegPizBPK8Xj1w1cwJ68UXIHYeHp6mauMRea716Syiuu804kxE7OSqbq5sShcRyTOS5ufuiZyzgKORe0-3UEo74QYZN8mGeO9vE9D7tph99xPQfp8yt29au1aX6JfYq85DYpi5NYAdOwBcXoMskIqTvcmIL6GOHVe25jgyU_UlPnX09ZVtl1DaKpafo3i5sLeYn5tzdXmUmSe9k8FQwM1lvMb4YbT-t_cL3RvrLs66Fa_YXR6id7y8KJnp9iwqbLhD-RI9GVuAS1-wBadvKyh1CCccodPQ",
+          "thumbnail_path": "channels/alonews/media/a468821574b06596252ac88d.jpg",
+          "duration_label": "0:27",
+          "aspect_ratio": 1.7750000000000026
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🖕",
+          "count": "100"
+        },
+        {
+          "emoji": "🤣",
+          "count": "52"
+        },
+        {
+          "emoji": "💩",
+          "count": "35"
+        },
+        {
+          "emoji": "👎",
+          "count": "6"
+        },
+        {
+          "emoji": "👍",
+          "count": "5"
+        },
+        {
+          "emoji": "💔",
+          "count": "3"
+        },
+        {
+          "emoji": "❤",
+          "count": "2"
+        }
+      ],
+      "views_label": "5.14K",
+      "posted_at": "2026-12-06T09:38:45+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161457"
+    },
+    {
+      "id": "alonews/161456",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>مدارس ابتدایی و استثنایی گیلان فردا غیر حضوری شد<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈مدارس ابتدایی و استثنایی گیلان فردا غیر حضوری شد ✅ @AloNews",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "💩",
+          "count": "13"
+        },
+        {
+          "emoji": "❤",
+          "count": "5"
+        }
+      ],
+      "views_label": "6.16K",
+      "posted_at": "2026-12-06T09:37:44+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161456"
+    },
+    {
+      "id": "alonews/161455",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>گوشی ایرانی \"داریا باند 2 پرو\" با قیمت تقریباً 200 میلیون تومنی قراره برای رقابت با اپل و سامسونگ روانه بازار بشه<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈گوشی ایرانی \"داریا باند 2 پرو\" با قیمت تقریباً 200 میلیون تومنی قراره برای رقابت با اپل و سامسونگ روانه بازار بشه ✅ @AloNews",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/alonews/161455",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/ClXgdnjrHedX9pFXRCq0c2G86cIxrDcsEcHO3vUYE9vLipNZq2AOZRI3KY3drLrFXAHPFJUnPFIMrvLoY8qXrDK_DeWIkKWtOprHJN9o98jFFxyysi0xLVqoH5GlPpS-AaEuK8_eXd8Il0cI7s_NJhTwbg38KEif79k_D0jRD68-6WHpTXyYkG14b3zE7QakpIqn7OQ53YmISfASeteXqw3mm2P8at0KYtIrdMkD52CdqKWfmed_2IOod_oPZiln4APzd2UQNBqJWx8N5rAnVgpv6-Egjzh4NlLstXu5I3nbl_xjCdhW7ZgWWTzBBszx8OfoxhzkjqdciBRBU3aOLg",
+          "thumbnail_path": "channels/alonews/media/6ea561a7b50b639b3c73417c.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "391"
+        },
+        {
+          "emoji": "🖕",
+          "count": "42"
+        },
+        {
+          "emoji": "💩",
+          "count": "33"
+        },
+        {
+          "emoji": "❤",
+          "count": "22"
+        },
+        {
+          "emoji": "👍",
+          "count": "10"
+        },
+        {
+          "emoji": "👎",
+          "count": "3"
+        },
+        {
+          "emoji": "🗿",
+          "count": "3"
+        },
+        {
+          "emoji": "🔥",
+          "count": "2"
+        },
+        {
+          "emoji": "🤬",
+          "count": "1"
+        }
+      ],
+      "views_label": "10.2K",
+      "posted_at": "2026-12-06T09:31:53+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161455"
+    },
+    {
+      "id": "alonews/161454",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>رادان: زن‌ها باید رو موتور حجاب داشته باشن و الا تصادف میکنن<br><br><a href=\"http://T.me/AloDownloadBot\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><b>دانلودر پرسرعت</b></a><tg-emoji emoji-id=\"5429277560557019280\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E296B6.png')\"><b>▶️</b></i></tg-emoji><tg-emoji emoji-id=\"5231051793210810793\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8C90.png')\"><b>🌐</b></i></tg-emoji><tg-emoji emoji-id=\"5233475426076073792\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8C90.png')\"><b>🌐</b></i></tg-emoji><tg-emoji emoji-id=\"5193129302161373311\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8C90.png')\"><b>🌐</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈رادان: زن‌ها باید رو موتور حجاب داشته باشن و الا تصادف میکنن دانلودر پرسرعت▶️🌐🌐🌐 ✅ @AloNews",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "332"
+        },
+        {
+          "emoji": "💩",
+          "count": "98"
+        },
+        {
+          "emoji": "🖕",
+          "count": "33"
+        },
+        {
+          "emoji": "👍",
+          "count": "8"
+        },
+        {
+          "emoji": "❤",
+          "count": "6"
+        },
+        {
+          "emoji": "😐",
+          "count": "6"
+        },
+        {
+          "emoji": "🤷‍♂",
+          "count": "1"
+        },
+        {
+          "emoji": "🍾",
+          "count": "1"
+        }
+      ],
+      "views_label": "14.3K",
+      "posted_at": "2026-12-06T09:24:05+00:00",
+      "edited": true,
+      "permalink": "https://t.me/alonews/161454"
+    },
+    {
+      "id": "alonews/161453",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>محمدامین، کودک ۸ ساله سیرجانی صبح امروز بر اثر ابتلا به آنفولانزا در بیمارستان غرضی سیرجان جان باخت<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈محمدامین، کودک ۸ ساله سیرجانی صبح امروز بر اثر ابتلا به آنفولانزا در بیمارستان غرضی سیرجان جان باخت ✅ @AloNews",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/alonews/161453",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/sXHigo_R6XxKFjN58D8g75KJ2RaIZB2RQj0WihjsTg3X6OJRrURzZcwe_tytJhOnGsNCDiE7d6mNDMZQXvOXB65tBMRON3E4Ywy83c1vBdkrcvdQ6Jt9_XJcoVyGQ7vsTZd_1acksly6onB0LwogIyDnIUQH-bNO2yi2DqsQpVPkGd1jnNna2a7EOC3Y63B4RUr_jzVQlq-xpFiRffOwEhRgus4av3CR4DhMeliCnnrcKYvY0qtXD2-f0MY0udT3Ad7v4E7yCj45fAKucBKTtow6hbWxP3cm3ndKvUUINN0J2nDrl03VkT5Y4DnVvczMh-oJRpTIt-VJJxqhpcel9w.jpg",
+          "thumbnail_path": "channels/alonews/media/fb89a1502a2846b05e117e9f.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8800000000000281
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "💔",
+          "count": "571"
+        },
+        {
+          "emoji": "🤬",
+          "count": "31"
+        },
+        {
+          "emoji": "❤",
+          "count": "13"
+        },
+        {
+          "emoji": "🤯",
+          "count": "7"
+        },
+        {
+          "emoji": "😐",
+          "count": "6"
+        },
+        {
+          "emoji": "🤷‍♂",
+          "count": "2"
+        },
+        {
+          "emoji": "👎",
+          "count": "2"
+        }
+      ],
+      "views_label": "16.3K",
+      "posted_at": "2026-12-06T09:21:51+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161453"
+    },
+    {
+      "id": "alonews/161451",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>ایران با صدور اطلاعیه هوانوردی (NOTAM)، درباره احتمال بروز مخاطرات نظامی در بخش‌هایی از آب‌های بین‌المللی خلیج فارس، دریای عمان و شمال دریای عرب هشدار داد.<br><br><tg-emoji emoji-id=\"4926956800005112527\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji>این هشدار که از هم‌اکنون اجرایی شده، فعالیت‌های نظامی از سطح دریا تا ارتفاع حدود ۱۰ هزار پا را شامل می‌شود و به هواپیماهای غیرنظامی درباره احتمال شناسایی اشتباه هشدار می‌دهد<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈ایران با صدور اطلاعیه هوانوردی (NOTAM)، درباره احتمال بروز مخاطرات نظامی در بخش‌هایی از آب‌های بین‌المللی خلیج فارس، دریای عمان و شمال دریای عرب هشدار داد. 🔴این هشدار که از هم‌اکنون اجرایی شده، فعالیت‌های نظامی از سطح دریا تا ارتفاع حدود ۱۰ هزار پا را شامل می‌شود و به هواپیماهای غیرنظامی درباره احتمال شناسایی اشتباه هشدار می‌دهد ✅ @AloNews",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/alonews/161451?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/iQbPkNbk5tBhDdcNJtPNE9R9x5sG5SLt3YAPRTZAeTaHof4zBf5qdEVv9O0RDviZeZW5nsMnm2_w5W2pEfENrUBXzJkO0KjtjmhHcQOcrVXroo1JB4lcaTUz_M8o1jP6nKY64ShAUeAXo9UNjGsS6q5FTSazjfyhs2VVemxiMABB6nZV4tkdgQRFSctLzFGI3eRfiff6IU6RqJrHn8uCQyfXZt3HX2rWTCNk60EEz16__nWUXVsd9sGHPcIe3LiRyM6XPvbpy1WJhq7rIHBEJre5nLBWq_FkWqtG321dX5EXIIsQquGjRkRj0NB_yuac-Wr2LvccmaDKx_4_JFnhpQ.jpg",
+          "thumbnail_path": "channels/alonews/media/ee83b994d41347c25c29635e.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.6359918200409
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/alonews/161452?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/aP5KG7L5_EqvPVsnCtb6rFfybc4p2dBKOAI-EMgCwC_4SgABiFxND2Ls2OckCJ9PDX2B5m7qd9UYYoO8ex5oqGUqRquVsAbaHu5pg737HihWPzaI8KlXc1rbV4vLWElAHMfsKeEYSgLQz6AfCXt9l21W3dFI9XpkLGY1natFwo9eNHVZGphIDnjDfVQhakTeAWL5We46UINmWr0Ao4_y-H22xfS5l13Ukn-oRBgD5EKPsVIQZgUGyons0MueVf2Yrg8fXDCRihP_a84xteTRkiQralyTz7yJ2_6bXu10-TBQKAArndGfEbDQ5h_7XEavZl85_Kt2cE7rNV7OyTUlqw.jpg",
+          "thumbnail_path": "channels/alonews/media/e2959f50e048de0cca2b3e9a.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.3333333333333
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🔥",
+          "count": "69"
+        },
+        {
+          "emoji": "🤣",
+          "count": "29"
+        },
+        {
+          "emoji": "❤",
+          "count": "11"
+        },
+        {
+          "emoji": "👍",
+          "count": "4"
+        },
+        {
+          "emoji": "🤬",
+          "count": "3"
+        },
+        {
+          "emoji": "🖕",
+          "count": "2"
+        }
+      ],
+      "views_label": "19.3K",
+      "posted_at": "2026-12-06T09:14:57+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161451"
+    },
+    {
+      "id": "alonews/161450",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<b><tg-emoji emoji-id=\"5927034445910510814\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A5.png')\"><b>🔥</b></i></tg-emoji></b><b> ۴ میـلــیـون جـایـزه روزانه ؛ بـدون واریـــز!  <br><br></b><br><tg-emoji emoji-id=\"4974595911532413987\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji>  <a href=\"https://t.me/winamit_fa_bot?startapp=src_3856BQv74jqc\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><b>رایـگـــان بـازی کـن</b></a><b> <br><br></b><b><tg-emoji emoji-id=\"5927278344218349139\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AD90.png')\"><b>⭐️</b></i></tg-emoji></b><b> هر روز فرصت داری ۸ تا بازی رایگان انجام بدی و ۴ میلیـون جایزه نقدی رو دریافت کنی<br><br><br></b><tg-emoji emoji-id=\"4974595911532413987\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji> <a href=\"https://t.me/winamit_fa_bot?startapp=src_3856BQv74jqc\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><b>بـازی رو شـروع کـن</b></a>",
+      "plain_text": "🔥 ۴ میـلــیـون جـایـزه روزانه ؛ بـدون واریـــز! 🔴 رایـگـــان بـازی کـن ⭐️ هر روز فرصت داری ۸ تا بازی رایگان انجام بدی و ۴ میلیـون جایزه نقدی رو دریافت کنی 🔴 بـازی رو شـروع کـن",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/alonews/161450",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn5.telesco.pe/file/RBRMt1GkorjqTEAFs4fLJd4tWkHDPvlsoYiv7pLtSeQwAQT_bDpLWpAyntWfZqeCcy8wbQuxKtE0E2h0IOQhxfKxHLUpL7XcENFUGypoZnaq7Fv3YMcjj_M9fFquonDMHcWAjJAebZ6RbIVuBTN9uijj_8qgJ1EqwwjFvsjI1vYPJT49cPBYrr5YWy3izNx9lVo3OpDcKTc9z152tDOyW5oOaUPq8HCC_eI5T8k1YX5fOWkm8nrKZIRbWP-QMv-OxU0TKcOXjakFxqCKTxzcHa5fDmgwe8vA6cPSQVuaKV6fmuhdN59JfTDVEjPHf_ka_c33I1_9nhyhmWEbCU2-Eg.jpg",
+          "thumbnail_path": "channels/alonews/media/49bb193172ab1a927bf6a8d6.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "4"
+        },
+        {
+          "emoji": "💩",
+          "count": "3"
+        },
+        {
+          "emoji": "👎",
+          "count": "1"
+        }
+      ],
+      "views_label": "20.4K",
+      "posted_at": "2026-12-06T09:10:02+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161450"
+    },
+    {
+      "id": "alonews/161449",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>شاهین پلاس اتومات ۴.۵ میلیارد تومن<br><br><tg-emoji emoji-id=\"5319213852456402176\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9299.png')\"><b>💙</b></i></tg-emoji><a href=\"http://T.me/AloDownloadBot\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><b>دانلودر موزیک</b></a><br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈شاهین پلاس اتومات ۴.۵ میلیارد تومن 💙دانلودر موزیک ✅ @AloNews",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "🤬",
+          "count": "192"
+        },
+        {
+          "emoji": "🤣",
+          "count": "37"
+        },
+        {
+          "emoji": "💩",
+          "count": "32"
+        },
+        {
+          "emoji": "💔",
+          "count": "8"
+        },
+        {
+          "emoji": "🖕",
+          "count": "5"
+        },
+        {
+          "emoji": "❤",
+          "count": "3"
+        }
+      ],
+      "views_label": "21.4K",
+      "posted_at": "2026-12-06T09:05:15+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161449"
+    },
+    {
+      "id": "alonews/161448",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>یک پهپاد یمنی منطقه جنوبی عربستان را هدف قرار داد<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈یک پهپاد یمنی منطقه جنوبی عربستان را هدف قرار داد ✅ @AloNews",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/alonews/161448",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/Ov7pgMXQxvsVYjf41uRSRdTGMn3FTUoxbTuB332IiYOLsTeni-sTGy4ReNCmeDN9Wqxvy7hMvFcaqEoQg8pkmCK57aD_TE6s9lOrJ3BNUq7CYP5Dn6TXfzniREHSH-vEGZUhqY9bVHszgin25N5QFARwC9uZFrpBTENt7PzB9801nZaBuZlPCedX4H4pBPgL_-7AfFJyeepSLo0YF2DSXTw4xoNgx2HkExfMZ7Bh506TfTwGmYfJUNLGK7Lfkx5FmdFVRT38Vkiag1WDl6RBIT9D_lXkqd2hJhhfPnC6BPPaxWVBslIYAPVWa-l9UVKEX2eFI7uXfmWFluDUWyz1Xg.jpg",
+          "thumbnail_path": "channels/alonews/media/781ee75364eb8a2bc700e397.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.550387596899225
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "58"
+        },
+        {
+          "emoji": "🖕",
+          "count": "23"
+        },
+        {
+          "emoji": "🔥",
+          "count": "11"
+        },
+        {
+          "emoji": "💩",
+          "count": "3"
+        },
+        {
+          "emoji": "👍",
+          "count": "1"
+        },
+        {
+          "emoji": "😎",
+          "count": "1"
+        }
+      ],
+      "views_label": "23.5K",
+      "posted_at": "2026-12-06T08:58:02+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161448"
+    },
+    {
+      "id": "alonews/161447",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>رئیس دفتر موسیقی دولت سیزدهم: بهروز وثوقی، معین و اندی قرار بود به ایران برگردند <br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈رئیس دفتر موسیقی دولت سیزدهم: بهروز وثوقی، معین و اندی قرار بود به ایران برگردند ✅ @AloNews",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "💩",
+          "count": "316"
+        },
+        {
+          "emoji": "🤣",
+          "count": "82"
+        },
+        {
+          "emoji": "🖕",
+          "count": "28"
+        },
+        {
+          "emoji": "❤",
+          "count": "20"
+        },
+        {
+          "emoji": "👍",
+          "count": "8"
+        },
+        {
+          "emoji": "🤬",
+          "count": "4"
+        },
+        {
+          "emoji": "👎",
+          "count": "2"
+        },
+        {
+          "emoji": "🍌",
+          "count": "2"
+        },
+        {
+          "emoji": "🔥",
+          "count": "1"
+        }
+      ],
+      "views_label": "24.5K",
+      "posted_at": "2026-12-06T08:54:16+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161447"
+    },
+    {
+      "id": "alonews/161446",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "توی روز صدور گواهینامه موتور برای بانوان، جای یه نفر خیلی خالیه؛<br><br>روحت شاد دختر موتور سوار ایران<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F96A4.png')\"><b>🖤</b></i><br><br>[<a href=\"https://t.me/AloTweet\" target=\"_blank\">@AloTweet</a>]",
+      "plain_text": "توی روز صدور گواهینامه موتور برای بانوان، جای یه نفر خیلی خالیه؛ روحت شاد دختر موتور سوار ایران🖤 [@AloTweet]",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/alonews/161446",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn1.telesco.pe/file/bJy4yW1uwxgxStg8-XhPs9PLsj7dxEK5nJBCX1cxpEHasn6mWJIJHq0t9yiZZmxUFWEK7jptBPCsWi6sfuode-LFh-2NElUXb2svCGjHne6w1s7sNs4XTqE0udjXllx66R07289aeepsmSO7Vkzy20aOnDCd_qPL7VSQ93_VZPMUdiGnhUzGGpk3sbGiX_WqQqq8S7MivVhrxXvJd7PkHtr_OAKtbEHtrdrRVelfo3GNK-nTkR45glsZsHB3nU66x4ybinUqgaMRl8qwmlAFFzuxqnNeb7R1dxt-eqb8RS-4IO2GAtYTMaBoJ348w13hzyZ1XsyjlE8WN8-20dkDtg.jpg",
+          "thumbnail_path": "channels/alonews/media/881b4bcfe0f493bb5c149f93.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "⭐",
+          "count": "1"
+        },
+        {
+          "emoji": "💔",
+          "count": "1.45K"
+        },
+        {
+          "emoji": "💩",
+          "count": "68"
+        },
+        {
+          "emoji": "❤",
+          "count": "67"
+        },
+        {
+          "emoji": "👍",
+          "count": "44"
+        },
+        {
+          "emoji": "🖕",
+          "count": "19"
+        },
+        {
+          "emoji": "🤣",
+          "count": "18"
+        },
+        {
+          "emoji": "🍌",
+          "count": "5"
+        },
+        {
+          "emoji": "🫡",
+          "count": "3"
+        },
+        {
+          "emoji": "🔥",
+          "count": "1"
+        }
+      ],
+      "views_label": "27.5K",
+      "posted_at": "2026-12-06T08:45:02+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161446"
+    },
+    {
+      "id": "alonews/161445",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>کانال ۱۲ اسرائیل: آیزنکوت قصد دارد ظهر امروز اعلام کند که موفق به تشکیل دولت شده است<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈کانال ۱۲ اسرائیل: آیزنکوت قصد دارد ظهر امروز اعلام کند که موفق به تشکیل دولت شده است ✅ @AloNews",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "⭐",
+          "count": "1"
+        },
+        {
+          "emoji": "💩",
+          "count": "314"
+        },
+        {
+          "emoji": "👎",
+          "count": "31"
+        },
+        {
+          "emoji": "❤",
+          "count": "27"
+        },
+        {
+          "emoji": "🤣",
+          "count": "21"
+        },
+        {
+          "emoji": "👍",
+          "count": "13"
+        },
+        {
+          "emoji": "🖕",
+          "count": "5"
+        }
+      ],
+      "views_label": "28.6K",
+      "posted_at": "2026-12-06T08:42:01+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161445"
+    },
+    {
+      "id": "alonews/161444",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5825664992862542703\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AD95.png')\"><b>⭕️</b></i></tg-emoji>رئیسCia: میدونیم اورانیوم ایران کجاست  <tg-emoji emoji-id=\"5920170559890527887\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8C8E.png')\"><b>🌎</b></i></tg-emoji> @ForioNews",
+      "plain_text": "⭕️رئیسCia: میدونیم اورانیوم ایران کجاست 🌎 @ForioNews",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "🖕",
+          "count": "182"
+        },
+        {
+          "emoji": "🤣",
+          "count": "64"
+        },
+        {
+          "emoji": "🔥",
+          "count": "28"
+        },
+        {
+          "emoji": "💩",
+          "count": "23"
+        },
+        {
+          "emoji": "❤",
+          "count": "6"
+        },
+        {
+          "emoji": "👍",
+          "count": "3"
+        },
+        {
+          "emoji": "👎",
+          "count": "3"
+        },
+        {
+          "emoji": "😎",
+          "count": "2"
+        },
+        {
+          "emoji": "🤬",
+          "count": "1"
+        }
+      ],
+      "views_label": "30.6K",
+      "posted_at": "2026-12-06T08:38:29+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161444"
+    },
+    {
+      "id": "alonews/161443",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>مدارس خوزستان هم تا پایان هفته غیرحضوری شد<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈مدارس خوزستان هم تا پایان هفته غیرحضوری شد ✅ @AloNews",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "96"
+        },
+        {
+          "emoji": "🔥",
+          "count": "23"
+        },
+        {
+          "emoji": "👍",
+          "count": "6"
+        },
+        {
+          "emoji": "👎",
+          "count": "5"
+        },
+        {
+          "emoji": "🖕",
+          "count": "3"
+        },
+        {
+          "emoji": "🤯",
+          "count": "2"
+        }
+      ],
+      "views_label": "32.6K",
+      "posted_at": "2026-12-06T08:32:05+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161443"
+    },
+    {
+      "id": "alonews/161442",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>ویدئویی از آزمون گواهینامه موتورسیکلت بانوان  <tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> @AloNews",
+      "plain_text": "👈ویدئویی از آزمون گواهینامه موتورسیکلت بانوان ✅ @AloNews",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/alonews/161442",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/CJ3rGKWUSg19VHDtL9Fn6Z_qjWT50O_FnjP-ovsNTeC06Vs5Z6ePCGC3W-XlnYHuStkybVY8qMuzDXWUqpRZLK_RWt1F0TDMkEYtpryutUOY0946fspFASf2XyFHYru9S3iuNHmNKQoYs3IqrZUGcb3AnV6cq4CDo5MyVbxI0ty_uJhjkOuyIylfTodtsC3mvMp8EXDodyOB8JX2aGaAKSwwrbLZl0vzkWWeJnAwAUP4_9KyoijGSOjuS6N0ybA4okyYUvxWNzCwr1gZ-1ZZ5RRv3PUPMYA0Qlrs5CL5fEImk_UCvHkU9HVOVYIU02tpVKQxfg5PoGlNxrzF6rVKUA.jpg",
+          "thumbnail_path": "channels/alonews/media/d860a5de068a6b77687eab23.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.4999999999999925
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "1.08K"
+        },
+        {
+          "emoji": "❤",
+          "count": "170"
+        },
+        {
+          "emoji": "🖕",
+          "count": "89"
+        },
+        {
+          "emoji": "👍",
+          "count": "21"
+        },
+        {
+          "emoji": "💩",
+          "count": "18"
+        },
+        {
+          "emoji": "🤯",
+          "count": "9"
+        },
+        {
+          "emoji": "👎",
+          "count": "8"
+        },
+        {
+          "emoji": "🍌",
+          "count": "5"
+        },
+        {
+          "emoji": "🤬",
+          "count": "4"
+        },
+        {
+          "emoji": "🫡",
+          "count": "2"
+        },
+        {
+          "emoji": "🙏",
+          "count": "1"
+        }
+      ],
+      "views_label": "35.8K",
+      "posted_at": "2026-12-06T08:22:27+00:00",
+      "edited": true,
+      "permalink": "https://t.me/alonews/161442"
+    },
+    {
+      "id": "alonews/161441",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>ویدئویی از آزمون گواهینامه موتورسیکلت بانوان<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈ویدئویی از آزمون گواهینامه موتورسیکلت بانوان ✅ @AloNews",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/alonews/161441",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn1.telesco.pe/file/cfM1-HR3-F8EUoCfY3_kX1o_4qJzQgKa30cWK8aHD6nHGSyOWSJoS4k6o23i0M9hiBj8Mk23PI8VMkRu5BT6QoZBO02Fqr7yKozLkPvUmV2IS1sYMMeumhrNayKOSUDRFuwI5a_BccAAyhYAMkNdAX76OE8TUov-X1YlHAYk2RjPeYzyNQVjBusMaZDLeDGgYafAe2C6Wy3wCLrAN0Gv6afd6S2Ko-PILhNsws81JoeYDpmvk_qrX-avb1CNp4u9am4AmI5O8711TavCV-SNklvIOVw_n1iZ8vUDsLjuirmwv28BEDR3wD9MKtG44FvX8VE8HvJzKEiP_JdgQ5kI_w",
+          "thumbnail_path": "channels/alonews/media/3d87ebf1b329fbfc37abef24.jpg",
+          "duration_label": "0:48",
+          "aspect_ratio": 1.7777777777777777
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "431"
+        },
+        {
+          "emoji": "🤣",
+          "count": "190"
+        },
+        {
+          "emoji": "🖕",
+          "count": "32"
+        },
+        {
+          "emoji": "👍",
+          "count": "14"
+        },
+        {
+          "emoji": "💔",
+          "count": "5"
+        },
+        {
+          "emoji": "👎",
+          "count": "2"
+        },
+        {
+          "emoji": "💩",
+          "count": "2"
+        },
+        {
+          "emoji": "🙏",
+          "count": "2"
+        }
+      ],
+      "views_label": "35.7K",
+      "posted_at": "2026-12-06T08:15:54+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161441"
+    },
+    {
+      "id": "alonews/161440",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>سخنگوی قوه قضائیه: ۱۱ متهم پرونده مشروبات مرگبار دستگیر شدند<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈سخنگوی قوه قضائیه: ۱۱ متهم پرونده مشروبات مرگبار دستگیر شدند ✅ @AloNews",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "👍",
+          "count": "149"
+        },
+        {
+          "emoji": "🖕",
+          "count": "26"
+        },
+        {
+          "emoji": "🤣",
+          "count": "13"
+        },
+        {
+          "emoji": "❤",
+          "count": "5"
+        },
+        {
+          "emoji": "🙏",
+          "count": "3"
+        },
+        {
+          "emoji": "🤬",
+          "count": "1"
+        }
+      ],
+      "views_label": "36.7K",
+      "posted_at": "2026-12-06T08:06:01+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161440"
+    },
+    {
+      "id": "alonews/161439",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>به گزارش شبکه خبری ان‌بی‌سی، به پرسنل پنتاگون دستور داده شده بود که اجرای حکم اعدام سرگرد سابق ارتش آمریکا، نیدال حسن، را در روز شنبه از زوایای مختلف فیلمبرداری کنند و تصاویر را در یک ویدیو واحد جمع‌آوری کنند<br><br><tg-emoji emoji-id=\"4926956800005112527\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji>مسئولان پنتاگون در مورد مستندسازی این اعدام برای اهداف بایگانی بحث کرده بودند<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈به گزارش شبکه خبری ان‌بی‌سی، به پرسنل پنتاگون دستور داده شده بود که اجرای حکم اعدام سرگرد سابق ارتش آمریکا، نیدال حسن، را در روز شنبه از زوایای مختلف فیلمبرداری کنند و تصاویر را در یک ویدیو واحد جمع‌آوری کنند 🔴مسئولان پنتاگون در مورد مستندسازی این اعدام برای اهداف بایگانی بحث کرده بودند ✅ @AloNews",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/alonews/161439",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/mMpkx-wLckii70c2AR_N1oshKdJaKzynY4B-oGfrSvbjyO_0mRttbn6N4VRbjbN4j8YXunu6lOEIytqkE10q66y9-MsNhZ4cTBMNsxuvV557SVN1-enFba_KAcq9iarR5eH4eO63-rg_24HO75Lw8NCTJBsH-7WteTzzRURvQmtuJ3BC-8JDH0Ri3KBTV1aOEzI4Uh8OiaaWVKcJ6955dkchoSHfgoiAdTRnF74v90aqCXdOw_H-UDFwuzS0M16MaQwkrGgMRp5VuEw-LRsautjrkwcgP4bh2diDyURDWO5yWgmbBoSZMoOsd7Ibh_noN_vlURA7L2ZEK444MBlL_g.jpg",
+          "thumbnail_path": "channels/alonews/media/e34e82710e0650e3f65ef3a8.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.9262500000000097
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "😐",
+          "count": "74"
+        },
+        {
+          "emoji": "❤",
+          "count": "39"
+        },
+        {
+          "emoji": "👍",
+          "count": "18"
+        },
+        {
+          "emoji": "🤬",
+          "count": "6"
+        },
+        {
+          "emoji": "🖕",
+          "count": "3"
+        },
+        {
+          "emoji": "👎",
+          "count": "2"
+        }
+      ],
+      "views_label": "37.7K",
+      "posted_at": "2026-12-06T08:01:02+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161439"
+    },
+    {
+      "id": "alonews/161438",
+      "author_name": "اخبار جنگ الونیوز AloNews",
+      "author_photo_url": "https://cdn4.telesco.pe/file/vR5DdLZrGgH2tihgdOqeqGDEmd0JihpBzwxCYK2E9JJC-BcRSAVNL4eLCx-fZE3KT_f5q5JShcETgwXwm1J0DMPqqZh-0spH06Adnm9pS-JDptwavyqE6-9sfhWJYSZ_K_A1fH06TiSatSl8JGUKVNPF-xVPCMal1whOv7h7scz2if-zHdmoFldCtnGjHWVniQgMvR4xaQ7fNe-MCaGsqhs9fnX5F__EPbj0dQLThNHfvAloqWsVu7lgFjKr61GYg4eZBWpDyzwH_bSLPjs5c39ARni0AEQDgIpnFnxvax98qth2Jj17scybQ7P0b6c9ZdY_NIhBG2M0n33QkDy6FQ.jpg",
+      "author_photo_path": "channels/alonews/media/142d7fe95d2caac44f964a74.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>وزیر خزانه‌داری ترکیه: تأثیر مخرب جنگ علیه ایران بر عرضه انرژی، هفت برابر جنگ روسیه و اوکراین و دو برابر شوک‌های بزرگ دهه ۱۹۷۰ است<br><br><tg-emoji emoji-id=\"4926956800005112527\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji> این بحران در مقایسه با شوک‌های گذشته مدت طولانی‌تری ادامه دارد و اقتصاد جهانی را تحت تأثیر منفی قرار می‌دهد<br><br><tg-emoji emoji-id=\"4926956800005112527\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji> شرایط کنونی به دوره منتهی به جنگ جهانی دوم شباهت دارد <br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
+      "plain_text": "👈وزیر خزانه‌داری ترکیه: تأثیر مخرب جنگ علیه ایران بر عرضه انرژی، هفت برابر جنگ روسیه و اوکراین و دو برابر شوک‌های بزرگ دهه ۱۹۷۰ است 🔴 این بحران در مقایسه با شوک‌های گذشته مدت طولانی‌تری ادامه دارد و اقتصاد جهانی را تحت تأثیر منفی قرار می‌دهد 🔴 شرایط کنونی به دوره منتهی به جنگ جهانی دوم شباهت دارد ✅ @AloNews",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "51"
+        },
+        {
+          "emoji": "🖕",
+          "count": "47"
+        },
+        {
+          "emoji": "🔥",
+          "count": "12"
+        },
+        {
+          "emoji": "👍",
+          "count": "8"
+        },
+        {
+          "emoji": "🤣",
+          "count": "2"
+        }
+      ],
+      "views_label": "35.7K",
+      "posted_at": "2026-12-06T08:01:01+00:00",
+      "edited": false,
+      "permalink": "https://t.me/alonews/161438"
+    },
     {
       "id": "alonews/161409",
       "author_name": "اخبار جنگ الونیوز AloNews",
@@ -4141,835 +5059,6 @@
       "posted_at": "2026-12-04T20:51:46+00:00",
       "edited": false,
       "permalink": "https://t.me/alonews/161218"
-    },
-    {
-      "id": "alonews/161217",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>ترامپ : به جون مادرم هیچ ارتباطی با اپستین ندارم <br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈ترامپ : به جون مادرم هیچ ارتباطی با اپستین ندارم ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "527"
-        },
-        {
-          "emoji": "🖕",
-          "count": "168"
-        },
-        {
-          "emoji": "👎",
-          "count": "64"
-        },
-        {
-          "emoji": "❤",
-          "count": "39"
-        },
-        {
-          "emoji": "👍",
-          "count": "5"
-        },
-        {
-          "emoji": "💩",
-          "count": "3"
-        }
-      ],
-      "views_label": "42.9K",
-      "posted_at": "2026-12-04T20:42:03+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161217"
-    },
-    {
-      "id": "alonews/161216",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>دیوان امیری قطر اعلام کرد: تماس تلفنی ترامپ و امیر قطر درباره تحولات منطقه‌ای و کاهش تنش‌ها<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈دیوان امیری قطر اعلام کرد: تماس تلفنی ترامپ و امیر قطر درباره تحولات منطقه‌ای و کاهش تنش‌ها ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🖕",
-          "count": "181"
-        },
-        {
-          "emoji": "💩",
-          "count": "72"
-        },
-        {
-          "emoji": "❤",
-          "count": "24"
-        },
-        {
-          "emoji": "🤬",
-          "count": "9"
-        },
-        {
-          "emoji": "🔥",
-          "count": "5"
-        },
-        {
-          "emoji": "👍",
-          "count": "3"
-        },
-        {
-          "emoji": "🤣",
-          "count": "2"
-        },
-        {
-          "emoji": "🫡",
-          "count": "2"
-        }
-      ],
-      "views_label": "45.8K",
-      "posted_at": "2026-12-04T20:34:21+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161216"
-    },
-    {
-      "id": "alonews/161215",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>دبیرکل اکو امروز به دیدار ظریف رفت<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈دبیرکل اکو امروز به دیدار ظریف رفت ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "💩",
-          "count": "397"
-        },
-        {
-          "emoji": "🤣",
-          "count": "103"
-        },
-        {
-          "emoji": "❤",
-          "count": "68"
-        },
-        {
-          "emoji": "👍",
-          "count": "13"
-        },
-        {
-          "emoji": "🔥",
-          "count": "11"
-        },
-        {
-          "emoji": "🖕",
-          "count": "10"
-        },
-        {
-          "emoji": "🤬",
-          "count": "7"
-        },
-        {
-          "emoji": "🍌",
-          "count": "3"
-        }
-      ],
-      "views_label": "51.9K",
-      "posted_at": "2026-12-04T20:15:17+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161215"
-    },
-    {
-      "id": "alonews/161214",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>کانال 12 اسرائیل:<br>نتانیاهو می‌گوید برای انجام آمادگی‌های امنیتی برای حمله به ایران به چند هفته زمان بیشتر در سمت نخست‌وزیری نیاز دارد<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈کانال 12 اسرائیل: نتانیاهو می‌گوید برای انجام آمادگی‌های امنیتی برای حمله به ایران به چند هفته زمان بیشتر در سمت نخست‌وزیری نیاز دارد ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🖕",
-          "count": "291"
-        },
-        {
-          "emoji": "❤",
-          "count": "258"
-        },
-        {
-          "emoji": "🤣",
-          "count": "95"
-        },
-        {
-          "emoji": "💩",
-          "count": "73"
-        },
-        {
-          "emoji": "🤷‍♂",
-          "count": "6"
-        },
-        {
-          "emoji": "👍",
-          "count": "6"
-        },
-        {
-          "emoji": "🍌",
-          "count": "3"
-        },
-        {
-          "emoji": "🍾",
-          "count": "2"
-        }
-      ],
-      "views_label": "56.1K",
-      "posted_at": "2026-12-04T20:05:04+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161214"
-    },
-    {
-      "id": "alonews/161185",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>مدارس استان تهران شنبه و یکشنبه غیرحضوری شد  <tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> @AloNews",
-      "plain_text": "👈مدارس استان تهران شنبه و یکشنبه غیرحضوری شد ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "59"
-        },
-        {
-          "emoji": "🖕",
-          "count": "58"
-        },
-        {
-          "emoji": "🤬",
-          "count": "18"
-        },
-        {
-          "emoji": "💩",
-          "count": "12"
-        },
-        {
-          "emoji": "😐",
-          "count": "6"
-        },
-        {
-          "emoji": "❤",
-          "count": "4"
-        },
-        {
-          "emoji": "👎",
-          "count": "3"
-        }
-      ],
-      "views_label": "5.09K",
-      "posted_at": "2026-12-04T16:02:12+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161185"
-    },
-    {
-      "id": "alonews/161184",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>خبرگزاری فارس:<br>هیچ‌گونه پولی از سوی قطر به ایران منتقل نشده است.<br>‎<br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈خبرگزاری فارس: هیچ‌گونه پولی از سوی قطر به ایران منتقل نشده است. ‎ ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "💩",
-          "count": "38"
-        },
-        {
-          "emoji": "🤣",
-          "count": "23"
-        },
-        {
-          "emoji": "👍",
-          "count": "7"
-        },
-        {
-          "emoji": "👎",
-          "count": "5"
-        },
-        {
-          "emoji": "❤",
-          "count": "3"
-        }
-      ],
-      "views_label": "6.11K",
-      "posted_at": "2026-12-04T16:01:13+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161184"
-    },
-    {
-      "id": "alonews/161183",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>طبق گزارش ها رئیس اداره اطلاعات نظامی ارتش اسرائیل در ساعات آینده یک دیدار ناگهانی و محرمانه با وزیر دفاع اسرائیل در مورد جمهوری اسلامی برگزار می‌کنند.<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈طبق گزارش ها رئیس اداره اطلاعات نظامی ارتش اسرائیل در ساعات آینده یک دیدار ناگهانی و محرمانه با وزیر دفاع اسرائیل در مورد جمهوری اسلامی برگزار می‌کنند. ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🖕",
-          "count": "185"
-        },
-        {
-          "emoji": "🔥",
-          "count": "152"
-        },
-        {
-          "emoji": "🤣",
-          "count": "37"
-        },
-        {
-          "emoji": "❤",
-          "count": "14"
-        },
-        {
-          "emoji": "💩",
-          "count": "11"
-        },
-        {
-          "emoji": "👍",
-          "count": "3"
-        }
-      ],
-      "views_label": "22.5K",
-      "posted_at": "2026-12-04T15:35:20+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161183"
-    },
-    {
-      "id": "alonews/161182",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>نخست وزیر پاکستان تهران را ترک کرد<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈نخست وزیر پاکستان تهران را ترک کرد ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "💩",
-          "count": "303"
-        },
-        {
-          "emoji": "🖕",
-          "count": "40"
-        },
-        {
-          "emoji": "❤",
-          "count": "18"
-        },
-        {
-          "emoji": "👍",
-          "count": "6"
-        },
-        {
-          "emoji": "🔥",
-          "count": "3"
-        }
-      ],
-      "views_label": "28.5K",
-      "posted_at": "2026-12-04T15:22:01+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161182"
-    },
-    {
-      "id": "alonews/161181",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>دفتر نخست‌وزیر پاکستان: از ایران و ایالات متحده دعوت می‌کنیم به اسلام‌آباد بیایند و آماده میزبانی از مذاکرات هستیم<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈دفتر نخست‌وزیر پاکستان: از ایران و ایالات متحده دعوت می‌کنیم به اسلام‌آباد بیایند و آماده میزبانی از مذاکرات هستیم ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "💩",
-          "count": "375"
-        },
-        {
-          "emoji": "🤣",
-          "count": "55"
-        },
-        {
-          "emoji": "🖕",
-          "count": "30"
-        },
-        {
-          "emoji": "❤",
-          "count": "18"
-        },
-        {
-          "emoji": "👍",
-          "count": "7"
-        },
-        {
-          "emoji": "👎",
-          "count": "1"
-        }
-      ],
-      "views_label": "29.6K",
-      "posted_at": "2026-12-04T15:18:06+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161181"
-    },
-    {
-      "id": "alonews/161179",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>مدارس استان تهران شنبه و یکشنبه غیرحضوری شد<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈مدارس استان تهران شنبه و یکشنبه غیرحضوری شد ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "171"
-        },
-        {
-          "emoji": "💩",
-          "count": "65"
-        },
-        {
-          "emoji": "👍",
-          "count": "9"
-        },
-        {
-          "emoji": "👎",
-          "count": "9"
-        },
-        {
-          "emoji": "🤣",
-          "count": "9"
-        },
-        {
-          "emoji": "🔥",
-          "count": "5"
-        },
-        {
-          "emoji": "🤬",
-          "count": "4"
-        },
-        {
-          "emoji": "🍾",
-          "count": "2"
-        }
-      ],
-      "views_label": "37.7K",
-      "posted_at": "2026-12-04T15:02:22+00:00",
-      "edited": true,
-      "permalink": "https://t.me/alonews/161179"
-    },
-    {
-      "id": "alonews/161178",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>رسانه اسرائیلی: ارتش احتمال سرنگونی بالگردش در جنوب سوریه را بررسی می‌کند<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈رسانه اسرائیلی: ارتش احتمال سرنگونی بالگردش در جنوب سوریه را بررسی می‌کند ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "78"
-        },
-        {
-          "emoji": "💩",
-          "count": "33"
-        },
-        {
-          "emoji": "🔥",
-          "count": "8"
-        },
-        {
-          "emoji": "💔",
-          "count": "7"
-        },
-        {
-          "emoji": "👍",
-          "count": "5"
-        },
-        {
-          "emoji": "😐",
-          "count": "1"
-        }
-      ],
-      "views_label": "38.7K",
-      "posted_at": "2026-12-04T14:57:49+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161178"
-    },
-    {
-      "id": "alonews/161177",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>سازمان عملیات تجارت دریایی بریتانیا از آتش‌سوزی در یک نفتکش نزدیک سواحل الفجیره امارات خبر داد<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈سازمان عملیات تجارت دریایی بریتانیا از آتش‌سوزی در یک نفتکش نزدیک سواحل الفجیره امارات خبر داد ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🔥",
-          "count": "60"
-        },
-        {
-          "emoji": "🤣",
-          "count": "16"
-        },
-        {
-          "emoji": "❤",
-          "count": "10"
-        },
-        {
-          "emoji": "💩",
-          "count": "9"
-        },
-        {
-          "emoji": "🤬",
-          "count": "5"
-        },
-        {
-          "emoji": "🖕",
-          "count": "3"
-        },
-        {
-          "emoji": "👍",
-          "count": "2"
-        }
-      ],
-      "views_label": "39.7K",
-      "posted_at": "2026-12-04T14:52:02+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161177"
-    },
-    {
-      "id": "alonews/161176",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>قدردانی پزشکیان از حضور وزیر خارجه عمان در اجلاس سران اکو<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈قدردانی پزشکیان از حضور وزیر خارجه عمان در اجلاس سران اکو ✅ @AloNews",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/alonews/161176",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/SKkHDSj_EI8-beh5Vgl0iZz_V7Np2cgZ7Ww4i9E-D5tU0CJFTVgF7Zh1if95DhkrmmB7Z6TaSh9YtiU-EU6r133HKw-GxdXVfoRvW4v2GNYgdBnZFUEdW_b1ZAGmEo-6KTHzhgxY1eCRAcaZSxYvnxl8UWFvHIHVAM3Fv3lh-ekf35Tlguyc5Z7W5xt5YFejw-3z2v_JqJFWhHXUsKL9l-SDgOE93xhH1sWUP62t8Wjsyq_W-EjH8Vb4CelzB8tBqEFkuAxqakg07eFffZ0YDYgkVP8Mfw5ol7jzEQ30xfKiHFxHJu-uAurYU532j3m9G6oSpzn2FD6qnQc8Vgyi8Q",
-          "thumbnail_path": "channels/alonews/media/0a3d4b9abf9cc1db9f34c36e.jpg",
-          "duration_label": "0:13",
-          "aspect_ratio": 1.7684729064039257
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "236"
-        },
-        {
-          "emoji": "❤",
-          "count": "124"
-        },
-        {
-          "emoji": "💩",
-          "count": "92"
-        },
-        {
-          "emoji": "🖕",
-          "count": "38"
-        },
-        {
-          "emoji": "😐",
-          "count": "6"
-        },
-        {
-          "emoji": "👍",
-          "count": "5"
-        }
-      ],
-      "views_label": "43.9K",
-      "posted_at": "2026-12-04T14:35:50+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161176"
-    },
-    {
-      "id": "alonews/161175",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>آیزنکوت: من در تلاش هستم تا یک دولت فراگیر تشکیل دهم و هفته آینده آن را به کنست ارائه دهم و اگر موفق نشوم، یک دولت اضطراری را به رأی خواهم گذاشت<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈آیزنکوت: من در تلاش هستم تا یک دولت فراگیر تشکیل دهم و هفته آینده آن را به کنست ارائه دهم و اگر موفق نشوم، یک دولت اضطراری را به رأی خواهم گذاشت ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "💩",
-          "count": "375"
-        },
-        {
-          "emoji": "🤣",
-          "count": "37"
-        },
-        {
-          "emoji": "👍",
-          "count": "22"
-        },
-        {
-          "emoji": "🤬",
-          "count": "9"
-        },
-        {
-          "emoji": "❤",
-          "count": "6"
-        },
-        {
-          "emoji": "🍌",
-          "count": "4"
-        },
-        {
-          "emoji": "🖕",
-          "count": "4"
-        },
-        {
-          "emoji": "🔥",
-          "count": "1"
-        }
-      ],
-      "views_label": "42.8K",
-      "posted_at": "2026-12-04T14:30:59+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161175"
-    },
-    {
-      "id": "alonews/161174",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>کارشناس صداوسیما: ایران با اقدامات نظامی در هفته آینده شکستن محاصره دریایی آمریکا را آغاز خواهد کرد<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈کارشناس صداوسیما: ایران با اقدامات نظامی در هفته آینده شکستن محاصره دریایی آمریکا را آغاز خواهد کرد ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "546"
-        },
-        {
-          "emoji": "❤",
-          "count": "308"
-        },
-        {
-          "emoji": "💩",
-          "count": "72"
-        },
-        {
-          "emoji": "🍾",
-          "count": "14"
-        },
-        {
-          "emoji": "🖕",
-          "count": "11"
-        },
-        {
-          "emoji": "🔥",
-          "count": "9"
-        },
-        {
-          "emoji": "👍",
-          "count": "3"
-        },
-        {
-          "emoji": "🫡",
-          "count": "2"
-        }
-      ],
-      "views_label": "44.1K",
-      "posted_at": "2026-12-04T14:22:50+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161174"
-    },
-    {
-      "id": "alonews/161173",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>رئیس‌جمهور عراق در اجلاس اکو: ما اجازه نخواهیم داد از خاک و آسمانش برای اقدام تجاوزکارانه علیه هیچ کشوری استفاده شود<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈رئیس‌جمهور عراق در اجلاس اکو: ما اجازه نخواهیم داد از خاک و آسمانش برای اقدام تجاوزکارانه علیه هیچ کشوری استفاده شود ✅ @AloNews",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "396"
-        },
-        {
-          "emoji": "💩",
-          "count": "144"
-        },
-        {
-          "emoji": "👍",
-          "count": "40"
-        },
-        {
-          "emoji": "❤",
-          "count": "17"
-        },
-        {
-          "emoji": "🖕",
-          "count": "8"
-        },
-        {
-          "emoji": "🍌",
-          "count": "5"
-        },
-        {
-          "emoji": "🗿",
-          "count": "2"
-        }
-      ],
-      "views_label": "45.9K",
-      "posted_at": "2026-12-04T14:06:01+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161173"
-    },
-    {
-      "id": "alonews/161172",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji><b>ترامپ درباره شرکت انویدیا:</b> اگر جِنسِن هوانگ را کنار بگذارید، هیچ تراشه‌ای نخواهید داشت.<br><br><tg-emoji emoji-id=\"4926956800005112527\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji>امیدوارم آن‌ها بتوانند همه چیز را به سرانجام برسانند، ما بتوانیم چیزهایی بیاموزیم، و جِنسِن هوانگ بتواند به کار خود بازگردد، زیرا به نظر من، بدون او، شما یک شرکت بزرگ نخواهید داشت<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈ترامپ درباره شرکت انویدیا: اگر جِنسِن هوانگ را کنار بگذارید، هیچ تراشه‌ای نخواهید داشت. 🔴امیدوارم آن‌ها بتوانند همه چیز را به سرانجام برسانند، ما بتوانیم چیزهایی بیاموزیم، و جِنسِن هوانگ بتواند به کار خود بازگردد، زیرا به نظر من، بدون او، شما یک شرکت بزرگ نخواهید داشت ✅ @AloNews",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/alonews/161172",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/pt7DROqXajBFqcEkWa98IAmyyIh9hpJO7upZ39lZZVsz13ZOYo-21E0FOlsOhttnZ-0Qanwn_eTHCYfvE-8MyxIXI2oOu8lRGgd57vLKnzuvracL_MXYoYLI5pFCgIk6WnwcrtioEMmE1hol4Ao7kxup2IrRIHsYTowzFqOhTBWeanPV7lNE0Kh4jkLHvtzgU8f2AsROgiB4TURLg28HxzR26wrg-37v6MoNzi_3aGfquwi1-FuzMHp5O7KaTx3c1u2fv6_5FhK8NkbDlaPx6M-kqwia7Y26z8db7DZ1aK2mInDXAOdmLOZ6d7qSE1p629Zh7dmT4ZPSJGP4621n4w",
-          "thumbnail_path": "channels/alonews/media/b733cde5570dec211b4e1b49.jpg",
-          "duration_label": "0:20",
-          "aspect_ratio": 1.7777777777777777
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🖕",
-          "count": "114"
-        },
-        {
-          "emoji": "❤",
-          "count": "94"
-        },
-        {
-          "emoji": "👍",
-          "count": "32"
-        },
-        {
-          "emoji": "💩",
-          "count": "17"
-        },
-        {
-          "emoji": "🤣",
-          "count": "14"
-        },
-        {
-          "emoji": "👎",
-          "count": "11"
-        }
-      ],
-      "views_label": "45K",
-      "posted_at": "2026-12-04T14:02:36+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161172"
-    },
-    {
-      "id": "alonews/161171",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>گزارشگر: آیا از این که تعداد زیادی از سناتورهای جمهوری‌خواه دیروز اینقدر با شدت با جنسن هوانگ برخورد کردند، متعجب شدید؟<br><br><tg-emoji emoji-id=\"4926956800005112527\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji>ترامپ: نه. فکر می‌کنم آن‌ها می‌خواستند احساسات خود را ابراز کنند. همه ما به امنیت ملی اهمیت می‌دهیم.<br><br><tg-emoji emoji-id=\"4926956800005112527\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji>اما در نهایت، باید به تولید تراشه‌ها بازگردیم<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈گزارشگر: آیا از این که تعداد زیادی از سناتورهای جمهوری‌خواه دیروز اینقدر با شدت با جنسن هوانگ برخورد کردند، متعجب شدید؟ 🔴ترامپ: نه. فکر می‌کنم آن‌ها می‌خواستند احساسات خود را ابراز کنند. همه ما به امنیت ملی اهمیت می‌دهیم. 🔴اما در نهایت، باید به تولید تراشه‌ها بازگردیم ✅ @AloNews",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/alonews/161171",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/hdPs6m0wsQDx9SZdXEaUxNnvm5ACSeqJ97ysYHygEBy1GtIsePvxytJznsEg1knJ05J-h2beIjGL_PHSU19wq0gx1gAOmJ9pyhwWMm6WxHi8qeBOpN8QhFuzNpiCzlL0WQA-zkBMBVb3lV3UOl6FkPxO3amwPqNwcukx3vt7PukNYWj0RZqoZm-c00Id_9hFPvWuAZFbobYADwQ0HuXHeFo4eS0uE2Qcsvzr29__6uU_YFE9GNEc5-zI1g4ERpSjPheGsxb_Rl8OI1KdTHPLeucmpXO3g28zyZZFx_wbzLkvVOtpyqQge-T9p6uavDpMgmsObMuROHrFR-RZocnNBA",
-          "thumbnail_path": "channels/alonews/media/0efb3660e315d686f2da2a75.jpg",
-          "duration_label": "0:15",
-          "aspect_ratio": 1.7777777777777777
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🖕",
-          "count": "116"
-        },
-        {
-          "emoji": "❤",
-          "count": "92"
-        },
-        {
-          "emoji": "👍",
-          "count": "32"
-        },
-        {
-          "emoji": "💩",
-          "count": "17"
-        },
-        {
-          "emoji": "👎",
-          "count": "2"
-        },
-        {
-          "emoji": "🍌",
-          "count": "1"
-        }
-      ],
-      "views_label": "41.9K",
-      "posted_at": "2026-12-04T14:02:06+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161171"
-    },
-    {
-      "id": "alonews/161170",
-      "author_name": "اخبار جنگ الونیوز AloNews",
-      "author_photo_url": "https://cdn4.telesco.pe/file/ND0qls-SbLtSqpX8oD7MlKMOVKdpWKcL61i3sywzNXduNqNczFfDcXldKdpEr_i5oXBxB70L1oPPe-WW6nMUlKe1Jwj1jHv1EbpWEpHKf-BsYriE3xieAUaGzOCXM8R2qxIyWG366sZ9xiXGBHlsqn4Q6RDKG7zouHSytKfKTSFFxAytLx40qA0ksU8kAYRxF7ko694tj_FBv7XkUzTTRAawN5jo3yNI0k6-tYzkqlasRliYbYzdT-Srsaop3bKwxU1EejCy_Kkn-M5-OZwlMb5_QEY6row6SBUtxaj8CPCMaGfxqQHhn5OhGrETMSNaP_d9B9ol3jcLXut2k3OJqg.jpg",
-      "author_photo_path": "channels/alonews/media/aa490ee5320b396b5956621a.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5801148099766260058\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9188.png')\"><b>👈</b></i></tg-emoji>ترامپ : درباره برزیل: من از انتخابات خوشحال نبودم، زیرا فکر می‌کردم که منصفانه نبود، اما من از کسی حمایت نکردم.<br><br><tg-emoji emoji-id=\"4926956800005112527\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i></tg-emoji>من لولا را دوست دارم - رابطه بسیار خوبی با او داشتم، اما از انتخابات خوشحال نبودم. این انتخابات، یک انتخابات عادلانه نبود<br><br><tg-emoji emoji-id=\"4983335237971871543\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/AloNews\" target=\"_blank\">@AloNews</a>",
-      "plain_text": "👈ترامپ : درباره برزیل: من از انتخابات خوشحال نبودم، زیرا فکر می‌کردم که منصفانه نبود، اما من از کسی حمایت نکردم. 🔴من لولا را دوست دارم - رابطه بسیار خوبی با او داشتم، اما از انتخابات خوشحال نبودم. این انتخابات، یک انتخابات عادلانه نبود ✅ @AloNews",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/alonews/161170",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/DSWncYhtVxmLyQ8NkoxSHQjZ7hFCfhR3MtZ2A7mYtgm4K_CjPWZLCZYjs3I0kqoeGok1fFmy3gAeQBXKKg-O16K6aAnYdfWE0GhhUxMT21IA0_Zh0gR_I4pDD38sXnbRQgwHziaARXMMt69qUyYlt4cGutIQxLjdVYTjAkOFPSjuKUGhfBPqcMRGY7Cgqa41KazC-9eZU2zitFLcbfw6JtCvhRZePeQ9uU3UmfZ5TmIIEKebmkhHf2a1R4UfTagJWGZMyN_CzKYwCw4lrdlmW-ndXbpf_PcIvzwh5BTbrVpwFn7DFzg3zT2l9iJTp5eY_FiB5FhZoDyar0dlO0IFxw",
-          "thumbnail_path": "channels/alonews/media/7be454bb3331343fe71a524d.jpg",
-          "duration_label": "0:16",
-          "aspect_ratio": 1.7777777777777777
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🖕",
-          "count": "102"
-        },
-        {
-          "emoji": "👍",
-          "count": "82"
-        },
-        {
-          "emoji": "👎",
-          "count": "23"
-        },
-        {
-          "emoji": "💩",
-          "count": "11"
-        },
-        {
-          "emoji": "❤",
-          "count": "10"
-        }
-      ],
-      "views_label": "40.9K",
-      "posted_at": "2026-12-04T14:00:45+00:00",
-      "edited": false,
-      "permalink": "https://t.me/alonews/161170"
     }
   ]
 }
