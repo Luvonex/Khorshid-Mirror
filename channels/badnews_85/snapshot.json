@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-07T07:58:56.206Z",
+  "fetched_at": "2026-12-07T10:00:01.202Z",
   "channel": {
     "username": "badnews_85",
     "title": "BadNews85 | بدنیوز",
@@ -10,6 +10,47 @@
     "subscriber_count": "220K"
   },
   "posts": [
+    {
+      "id": "BadNews_85/30833",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/dk87MIa-dE5s5H2CIxhvv2yzXGb2rb24aO34_XJlpox8o4KpZOxi-t1fgjpPK22pG6W072V5dsfIyFGvNeHWSVK8RojpPBe25v7OKvO74Zn3GOCNFQ5PN0mJzR1NLvViywR01i2nnbxaMMb6Lbp-gxlVWh_RO9E-A2tVrCSEjXTDxoeTRjAY6i25ZcGL-aqCUAProa0wQZwQKFgKF65NkZLrU0O4PywxTil-TiIEJ49pQ_lh0vbnCUfZPu90dW0CVHmhQcvkWBgw84HCpdEQJqgjvs13a6UyB_Osx6WlfBD8laGjsDIUUqEP26i8DKCBfXrWNh8Dva0DZI_FJuVk-g.jpg",
+      "author_photo_path": "channels/badnews_85/media/70ebcb5295ae387d6208d73c.jpg",
+      "body_html": "اگه یکیو بی‌نهایت دوس داری، Ethereal سیوش کن!<br><br>یعنی : کسی‌ که‌ انقدر‌ قشنگه‌ و‌ بهت‌ حس‌ خوب‌ میده ‌که‌ انگار‌ فراتر از این دنیاست و بودنش‌ مثل‌ یه‌ معجزه‌ تو‌ زندگیته.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "اگه یکیو بی‌نهایت دوس داری، Ethereal سیوش کن! یعنی : کسی‌ که‌ انقدر‌ قشنگه‌ و‌ بهت‌ حس‌ خوب‌ میده ‌که‌ انگار‌ فراتر از این دنیاست و بودنش‌ مثل‌ یه‌ معجزه‌ تو‌ زندگیته. @BadNews_85",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30833",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/NyUg7P0EQlbIW5uLSOrlPWtaz9ddAIRaUSA0iGSv9k4PTBOynrd3HwGBsxrR0dQIZ23RqpO7H_Fa1ZMZWSufASGHPGokImGuhj3IX65-TJjKsG1WLYEH5_Pw0iovl0DtpNbCM7g5vMidtAmdQldiKvjQrNkv6iFUZ4-OwJ1nVu302Rd6E6RVRw_kWx-Y16wd7uug-LuRY5hHDmIEG2J9GrUqB5JPYnAerjFqx7Uzpvni8qtDFtjmama91wyIoIHD9Lv1IAxc5SaKI3dMa-RVb38XtfdbSslhaIOciK1RLnhUuEis7rOiak4pOVc7g3iXvEwA6s6uanm5dSvgk7gRAQ.jpg",
+          "thumbnail_path": "channels/badnews_85/media/d6df5e60a0c03229814b6dd2.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "77"
+        },
+        {
+          "emoji": "🤣",
+          "count": "15"
+        },
+        {
+          "emoji": "💔",
+          "count": "8"
+        },
+        {
+          "emoji": "🍓",
+          "count": "1"
+        }
+      ],
+      "views_label": "4.69K",
+      "posted_at": "2026-12-07T08:30:20+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30833"
+    },
     {
       "id": "BadNews_85/30832",
       "author_name": "BadNews85 | بدنیوز",
@@ -31,19 +72,19 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "256"
+          "count": "290"
         },
         {
           "emoji": "😭",
-          "count": "58"
+          "count": "62"
         },
         {
           "emoji": "🔥",
-          "count": "21"
+          "count": "23"
         },
         {
           "emoji": "👍",
-          "count": "10"
+          "count": "12"
         },
         {
           "emoji": "🥰",
@@ -58,7 +99,7 @@
           "count": "1"
         }
       ],
-      "views_label": "12K",
+      "views_label": "14.3K",
       "posted_at": "2026-12-06T21:48:58+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30832"
@@ -84,26 +125,26 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "622"
+          "count": "686"
         },
         {
           "emoji": "🤣",
-          "count": "17"
+          "count": "20"
         },
         {
           "emoji": "😭",
-          "count": "14"
+          "count": "16"
         },
         {
           "emoji": "❤",
-          "count": "4"
+          "count": "5"
         },
         {
           "emoji": "🤯",
           "count": "3"
         }
       ],
-      "views_label": "14.9K",
+      "views_label": "16.6K",
       "posted_at": "2026-12-06T20:51:34+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30831"
@@ -132,7 +173,7 @@
           "count": "4"
         }
       ],
-      "views_label": "14.2K",
+      "views_label": "15.8K",
       "posted_at": "2026-12-06T20:51:31+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30830"
@@ -158,15 +199,15 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "296"
+          "count": "315"
         },
         {
           "emoji": "🤣",
-          "count": "48"
+          "count": "52"
         },
         {
           "emoji": "❤",
-          "count": "6"
+          "count": "7"
         },
         {
           "emoji": "🔥",
@@ -175,9 +216,13 @@
         {
           "emoji": "👍",
           "count": "3"
+        },
+        {
+          "emoji": "🤯",
+          "count": "1"
         }
       ],
-      "views_label": "15.6K",
+      "views_label": "16.7K",
       "posted_at": "2026-12-06T20:06:40+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30829"
@@ -203,15 +248,15 @@
       "reactions": [
         {
           "emoji": "🤯",
-          "count": "462"
+          "count": "495"
         },
         {
           "emoji": "🤣",
-          "count": "94"
+          "count": "98"
         },
         {
           "emoji": "👍",
-          "count": "22"
+          "count": "26"
         },
         {
           "emoji": "❤",
@@ -222,7 +267,7 @@
           "count": "3"
         }
       ],
-      "views_label": "17.2K",
+      "views_label": "18.2K",
       "posted_at": "2026-12-06T19:34:34+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30828"
@@ -257,11 +302,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "550"
+          "count": "577"
         },
         {
           "emoji": "👍",
-          "count": "71"
+          "count": "72"
         },
         {
           "emoji": "❤",
@@ -269,14 +314,14 @@
         },
         {
           "emoji": "💔",
-          "count": "11"
+          "count": "12"
         },
         {
           "emoji": "🤯",
           "count": "1"
         }
       ],
-      "views_label": "18.3K",
+      "views_label": "19.1K",
       "posted_at": "2026-12-06T18:57:16+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30826"
@@ -302,15 +347,15 @@
       "reactions": [
         {
           "emoji": "😭",
-          "count": "195"
+          "count": "201"
         },
         {
           "emoji": "🤯",
-          "count": "67"
+          "count": "72"
         },
         {
           "emoji": "💔",
-          "count": "27"
+          "count": "28"
         },
         {
           "emoji": "🤣",
@@ -329,7 +374,7 @@
           "count": "1"
         }
       ],
-      "views_label": "18.9K",
+      "views_label": "19.5K",
       "posted_at": "2026-12-06T18:14:33+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30825"
@@ -355,7 +400,7 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "376"
+          "count": "393"
         },
         {
           "emoji": "❤",
@@ -370,7 +415,7 @@
           "count": "1"
         }
       ],
-      "views_label": "19K",
+      "views_label": "19.5K",
       "posted_at": "2026-12-06T17:21:15+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30824"
@@ -403,7 +448,7 @@
           "count": "1"
         }
       ],
-      "views_label": "18.2K",
+      "views_label": "18.8K",
       "posted_at": "2026-12-06T17:21:13+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30823"
@@ -429,7 +474,7 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "1.07K"
+          "count": "1.1K"
         },
         {
           "emoji": "❤",
@@ -452,7 +497,7 @@
           "count": "1"
         }
       ],
-      "views_label": "19.6K",
+      "views_label": "20K",
       "posted_at": "2026-12-06T14:30:31+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30822"
@@ -487,7 +532,7 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "1.71K"
+          "count": "1.74K"
         },
         {
           "emoji": "😭",
@@ -495,11 +540,11 @@
         },
         {
           "emoji": "❤",
-          "count": "20"
+          "count": "21"
         },
         {
           "emoji": "🤣",
-          "count": "12"
+          "count": "13"
         },
         {
           "emoji": "👍",
@@ -510,7 +555,7 @@
           "count": "1"
         }
       ],
-      "views_label": "20.6K",
+      "views_label": "21.1K",
       "posted_at": "2026-12-06T12:49:16+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30820"
@@ -536,11 +581,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "824"
+          "count": "836"
         },
         {
           "emoji": "💔",
-          "count": "76"
+          "count": "78"
         },
         {
           "emoji": "👍",
@@ -551,7 +596,7 @@
           "count": "6"
         }
       ],
-      "views_label": "21.2K",
+      "views_label": "21.5K",
       "posted_at": "2026-12-06T12:03:33+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30819"
@@ -577,7 +622,7 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "411"
+          "count": "418"
         },
         {
           "emoji": "🥰",
@@ -600,7 +645,7 @@
           "count": "2"
         }
       ],
-      "views_label": "21.6K",
+      "views_label": "21.9K",
       "posted_at": "2026-12-06T11:15:19+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30818"
@@ -626,11 +671,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "748"
+          "count": "763"
         },
         {
           "emoji": "🤯",
-          "count": "19"
+          "count": "20"
         },
         {
           "emoji": "❤",
@@ -645,7 +690,7 @@
           "count": "2"
         }
       ],
-      "views_label": "22.9K",
+      "views_label": "23.2K",
       "posted_at": "2026-12-06T10:40:54+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30817"
@@ -708,11 +753,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "1.15K"
+          "count": "1.17K"
         },
         {
           "emoji": "🤯",
-          "count": "56"
+          "count": "57"
         },
         {
           "emoji": "💔",
@@ -727,7 +772,7 @@
           "count": "2"
         }
       ],
-      "views_label": "24.7K",
+      "views_label": "25K",
       "posted_at": "2026-12-05T23:06:57+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30815"
@@ -753,7 +798,7 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "775"
+          "count": "779"
         },
         {
           "emoji": "🤯",
@@ -765,7 +810,7 @@
         },
         {
           "emoji": "❤",
-          "count": "8"
+          "count": "9"
         },
         {
           "emoji": "👍",
@@ -776,7 +821,7 @@
           "count": "5"
         }
       ],
-      "views_label": "24.8K",
+      "views_label": "25K",
       "posted_at": "2026-12-05T21:25:02+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30814"
@@ -835,7 +880,7 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "1.45K"
+          "count": "1.47K"
         },
         {
           "emoji": "💔",
@@ -866,7 +911,7 @@
           "count": "1"
         }
       ],
-      "views_label": "25.1K",
+      "views_label": "25.3K",
       "posted_at": "2026-12-05T20:38:46+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30812"
@@ -4745,35 +4790,6 @@
       "posted_at": "2026-12-01T09:40:41+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30699"
-    },
-    {
-      "id": "BadNews_85/30698",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/uoLxhUlpJA8NwTcqujPDs04TDbZtvO-rMLKpsC4K3gOIGQoO426qDu5Lc_2Iva2piQiIjXrCY5Yc6M1bpJ4rupfST_KGJ4BgOd2VUAPJAFZSPqtA7sDO1gZ71up7VRsDEAfXSMzy0L1VZMFa3BMygIsGUssYASpkqBcco0eOp9l5iGbzZI9VlYa9-MpnQafSq3LxcrAZ5g6P5VCVJCU7T89QlYO5e9LCZI2m3oKw4usU9C8yxOHx9-fPK-_LR34wTuBMh3BZgq6dlEBtxEDfe0BW3sNIRA7dpgc8duG5u62nBVWJDbHhUIaulHWvNAowjpl7wqMPwbzzdaze5zf0qw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8d88b4b99eb91ad6d0fbc0b0.jpg",
-      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA1.png')\"><b>⚡</b></i> بری بت | BerryBet</b><br><br><tg-emoji emoji-id=\"5375452661036358740\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A5.png')\"><b>🔥</b></i></tg-emoji> <b>مسابقات امروز </b><tg-emoji emoji-id=\"5458485283790004353\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F918D.png')\"><b>👍</b></i></tg-emoji><b> </b><br><blockquote><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29ABD.png')\"><b>⚽️</b></i> بایرن مونیخ - هرتابرلین<br><tg-emoji emoji-id=\"5992127827787388962\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8C8E.png')\"><b>🌎</b></i></tg-emoji> ساعت ۲۳:۱۵<br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29ABD.png')\"><b>⚽️</b></i> اینتر میلان - جنوا<br><tg-emoji emoji-id=\"5992127827787388962\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8C8E.png')\"><b>🌎</b></i></tg-emoji> ساعت ۲۳:۳۰<br></blockquote><br><tg-emoji emoji-id=\"5447458260200214425\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92B8.png')\"><b>💸</b></i></tg-emoji> <b>ضرایب ویژه و رقابتی<br></b><b><tg-emoji emoji-id=\"5411590687663608498\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA1.png')\"><b>⚡</b></i></tg-emoji></b><b> پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات</b><br><br><tg-emoji emoji-id=\"5310278924616356636\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8EAF.png')\"><b>🎯</b></i></tg-emoji> <b>همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن!</b><br><br> <tg-emoji emoji-id=\"6034905633336070030\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji><a href=\"https://t.me/BerryBetOfficial\" target=\"_blank\" rel=\"noopener\" onclick=\"return confirm('Open this link?\\n\\n'+this.href);\"><b>۱۰٪ شارژ بیشتر برای روش‌های رمزارز</b></a><br><tg-emoji emoji-id=\"5258337316715373336\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA499.png')\"><b>🤙</b></i></tg-emoji> <b>ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت</b><br><br>کانال سایت:<br><b> </b><tg-emoji emoji-id=\"5429501538806548545\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/BerryBetOfficial\" target=\"_blank\" rel=\"noopener\"><b>https://t.me/BerryBetOfficial</b></a><br>آدرس سایت:<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F85B0.png')\"><b>🅰</b></i>r10<br><b>  </b><tg-emoji emoji-id=\"5271604874419647061\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9497.png')\"><b>🔗</b></i></tg-emoji> <a href=\"https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106\" target=\"_blank\" rel=\"noopener\"><b>https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106</b></a>",
-      "plain_text": "⚡ بری بت | BerryBet 🔥 مسابقات امروز 👍 ⚽️ بایرن مونیخ - هرتابرلین 🌎 ساعت ۲۳:۱۵ ⚽️ اینتر میلان - جنوا 🌎 ساعت ۲۳:۳۰ 💸 ضرایب ویژه و رقابتی ⚡ پیش‌بینی سریع، تسویه آسان و پخش زنده مسابقات 🎯 همین حالا شانس خودت رو امتحان کن و هیجان فوتبال رو چند برابر کن! ✅۱۰٪ شارژ بیشتر برای روش‌های رمزارز 🤙 ورود سریع | شارژ آنی | پشتیبانی ۲۴ ساعت کانال سایت: ✅ https://t.me/BerryBetOfficial آدرس سایت:🅰r10 🔗 https://hkowkdix.shop/fa/affiliates/?btag=914641_l303106",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30698",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/OAOcAlwZeSLXuuzHylTMXu8uKXFQYpQO314AsNjmJKVxHilFoLNDXa1B1ADzp_4SOeKCtw6FPzWeqr8ebzGesOVf274G67aCfcNxyhpGC7LnzsUlck9L85ZJWNGMmjkZ_zanBlOwBtyOlJ4Fs5mjyrvILMzlXR9EgWe0n7PMMm8VKwHoSIW41oOvmgVXeePf9KyjdbTXyJBFMAo0Aq9CoCnuNlnBVfc6d9t7fff9o6lnHgLdRd4Uy2ZwW2wVkipZWquNH3jLsbSYhm89FgtYLmo_0KOChREXJprm9o_fQDWFP--IdMnIPJfn3_Pa3kr_NAKBP6hPYTefOIoXDCWnZw.jpg",
-          "thumbnail_path": "channels/badnews_85/media/6c486c6d57f1a3354b5fdf4b.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "2"
-        }
-      ],
-      "views_label": "6.57K",
-      "posted_at": "2026-12-01T09:40:37+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30698"
     }
   ]
 }
