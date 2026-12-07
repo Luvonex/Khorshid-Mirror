@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-07T01:23:25.281Z",
+  "fetched_at": "2026-12-07T07:59:08.072Z",
   "channel": {
     "username": "media_hb",
     "title": "مدیا هاب | اخبار جنگ",
@@ -10,6 +10,39 @@
     "subscriber_count": "124K"
   },
   "posts": [
+    {
+      "id": "Media_HB/111760",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/pss6a5xEqY4MRxuBLJH6LZtBe7oIxSj6Rp3tFjKYTeTLXFE_MrbQlzjQOhWujJfIFaZdYwuIteeag_5lxjwB5cmNDFakGhNYV8eRWs1gqGwjogAvxv_GInFlA1fsjKDb_c1_4tYP9Yf2qZ8cFhyDFR5wQywZPnJZSIQw3ZL7rm44pSVvcWHyA3OAtOxa1aTq6aDmUX2DCwYymeO4CVWDlzZUn4quMsQesGBO9p0ieYLaEl0ou4pAm0p2n8op3GNgnvM0RuppFmY86rvvuq1gaaeHH4IvDUa9u5YTdwixVFgXJyFY1mOFd3Y4g1gNEhf4A9C9kWq-74vXauZoMLDM0g.jpg",
+      "author_photo_path": "channels/media_hb/media/f6f77748ea3f5e16039a9cd0.jpg",
+      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> پرویز فلاحی‌پور، بازیگر سینما پس از تحمل یک دوره بیماری در 69 سالگی درگذشت.</b>",
+      "plain_text": "🔴 پرویز فلاحی‌پور، بازیگر سینما پس از تحمل یک دوره بیماری در 69 سالگی درگذشت.",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/Media_HB/111760",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/aJE2kkQ9Uf4ENgxAT1L4cc9Lt7IeQbOG5inK5O11hs3CFl8jFW_kIiB_3fziW99H25o3FusXE_o-PYzhIxTARTKd8xiCYwA3voyESOsGH0t0dQg_ogfENOGV94beW_-z-8E-9Rpl_RWKbY2KBvOPOdQwh_DcgYjtyR7tyB6u16A7C-l7lJrBJCDC7c0ZvNetvIgwUG6x_3aaFRsGHRnGOo3vV59uTA_eoqF9VtuwyMEDqyXSmf5obTIfPbhdp_HvIY4CVVxpUklxNAoI-ucbVcP_D52Q_FsMtyK3ear3_G5n4SlkdMxmrgfkcoiv0Su5F_p2aRZeKtS2UCHMv2qWXQ.jpg",
+          "thumbnail_path": "channels/media_hb/media/318bb6dc1810cefe4af98ec9.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.49618320610686
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "💔",
+          "count": "128"
+        },
+        {
+          "emoji": "🤣",
+          "count": "3"
+        }
+      ],
+      "views_label": "2.35K",
+      "posted_at": "2026-12-07T07:24:31+00:00",
+      "edited": false,
+      "permalink": "https://t.me/Media_HB/111760"
+    },
     {
       "id": "Media_HB/111756",
       "author_name": "مدیا هاب | اخبار جنگ",
@@ -31,30 +64,30 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "130"
+          "count": "195"
+        },
+        {
+          "emoji": "🤣",
+          "count": "9"
         },
         {
           "emoji": "👍",
           "count": "6"
         },
         {
-          "emoji": "🤣",
-          "count": "5"
+          "emoji": "❤",
+          "count": "3"
+        },
+        {
+          "emoji": "👎",
+          "count": "3"
         },
         {
           "emoji": "😍",
           "count": "2"
-        },
-        {
-          "emoji": "❤",
-          "count": "1"
-        },
-        {
-          "emoji": "👎",
-          "count": "1"
         }
       ],
-      "views_label": "4.03K",
+      "views_label": "8.18K",
       "posted_at": "2026-12-06T21:51:24+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/111756"
@@ -80,14 +113,14 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "142"
-        },
-        {
-          "emoji": "❤",
-          "count": "4"
+          "count": "192"
         },
         {
           "emoji": "🤡",
+          "count": "5"
+        },
+        {
+          "emoji": "❤",
           "count": "4"
         },
         {
@@ -101,9 +134,13 @@
         {
           "emoji": "👎",
           "count": "1"
+        },
+        {
+          "emoji": "💔",
+          "count": "1"
         }
       ],
-      "views_label": "5.86K",
+      "views_label": "9.22K",
       "posted_at": "2026-12-06T21:10:20+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111755"
@@ -129,19 +166,23 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "293"
-        },
-        {
-          "emoji": "👎",
-          "count": "6"
+          "count": "340"
         },
         {
           "emoji": "❤",
-          "count": "5"
+          "count": "8"
+        },
+        {
+          "emoji": "👎",
+          "count": "7"
         },
         {
           "emoji": "💔",
           "count": "3"
+        },
+        {
+          "emoji": "🍓",
+          "count": "2"
         },
         {
           "emoji": "👍",
@@ -150,13 +191,9 @@
         {
           "emoji": "🤡",
           "count": "1"
-        },
-        {
-          "emoji": "🍓",
-          "count": "1"
         }
       ],
-      "views_label": "7.25K",
+      "views_label": "9.76K",
       "posted_at": "2026-12-06T20:22:57+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111754"
@@ -182,14 +219,14 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "78"
+          "count": "91"
         },
         {
           "emoji": "😡",
           "count": "3"
         }
       ],
-      "views_label": "7.33K",
+      "views_label": "9.51K",
       "posted_at": "2026-12-06T20:14:54+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/111753"
@@ -205,7 +242,7 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "23"
+          "count": "24"
         },
         {
           "emoji": "😭",
@@ -220,7 +257,7 @@
           "count": "3"
         }
       ],
-      "views_label": "7.72K",
+      "views_label": "9.43K",
       "posted_at": "2026-12-06T19:53:38+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111752"
@@ -236,7 +273,7 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "30"
+          "count": "32"
         },
         {
           "emoji": "👎",
@@ -244,7 +281,7 @@
         },
         {
           "emoji": "🤡",
-          "count": "3"
+          "count": "4"
         },
         {
           "emoji": "🤣",
@@ -255,7 +292,7 @@
           "count": "2"
         }
       ],
-      "views_label": "7.75K",
+      "views_label": "9.42K",
       "posted_at": "2026-12-06T19:52:57+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/111751"
@@ -281,11 +318,11 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "365"
+          "count": "396"
         },
         {
           "emoji": "🤣",
-          "count": "50"
+          "count": "55"
         },
         {
           "emoji": "🤡",
@@ -293,18 +330,18 @@
         },
         {
           "emoji": "❤",
-          "count": "6"
+          "count": "9"
         },
         {
           "emoji": "👎",
-          "count": "3"
+          "count": "4"
         },
         {
           "emoji": "😭",
-          "count": "3"
+          "count": "4"
         }
       ],
-      "views_label": "8.47K",
+      "views_label": "10.1K",
       "posted_at": "2026-12-06T19:47:12+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111750"
@@ -320,11 +357,11 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "90"
+          "count": "96"
         },
         {
           "emoji": "🤣",
-          "count": "15"
+          "count": "16"
         },
         {
           "emoji": "❤",
@@ -335,7 +372,7 @@
           "count": "2"
         }
       ],
-      "views_label": "7.69K",
+      "views_label": "9.11K",
       "posted_at": "2026-12-06T19:46:01+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111749"
@@ -396,18 +433,22 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "75"
+          "count": "80"
         },
         {
           "emoji": "🤡",
-          "count": "17"
+          "count": "18"
+        },
+        {
+          "emoji": "❤",
+          "count": "2"
         },
         {
           "emoji": "😁",
           "count": "1"
         }
       ],
-      "views_label": "7.43K",
+      "views_label": "8.79K",
       "posted_at": "2026-12-06T19:43:58+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111747"
@@ -423,11 +464,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "63"
+          "count": "68"
         },
         {
           "emoji": "❤",
-          "count": "5"
+          "count": "9"
         },
         {
           "emoji": "👎",
@@ -442,7 +483,7 @@
           "count": "1"
         }
       ],
-      "views_label": "7.37K",
+      "views_label": "8.62K",
       "posted_at": "2026-12-06T19:41:09+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111746"
@@ -458,11 +499,11 @@
       "reactions": [
         {
           "emoji": "👎",
-          "count": "68"
+          "count": "72"
         },
         {
           "emoji": "❤",
-          "count": "11"
+          "count": "12"
         },
         {
           "emoji": "🤣",
@@ -485,7 +526,7 @@
           "count": "1"
         }
       ],
-      "views_label": "7.49K",
+      "views_label": "8.68K",
       "posted_at": "2026-12-06T19:38:44+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111745"
@@ -511,19 +552,19 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "62"
+          "count": "66"
         },
         {
           "emoji": "👍",
-          "count": "7"
+          "count": "8"
         },
         {
           "emoji": "❤",
-          "count": "4"
+          "count": "5"
         },
         {
           "emoji": "👎",
-          "count": "2"
+          "count": "3"
         },
         {
           "emoji": "🤣",
@@ -538,7 +579,7 @@
           "count": "1"
         }
       ],
-      "views_label": "7.88K",
+      "views_label": "9.16K",
       "posted_at": "2026-12-06T19:37:29+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/111744"
@@ -554,19 +595,19 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "65"
+          "count": "68"
         },
         {
           "emoji": "💔",
-          "count": "37"
+          "count": "41"
+        },
+        {
+          "emoji": "👎",
+          "count": "4"
         },
         {
           "emoji": "🔥",
           "count": "4"
-        },
-        {
-          "emoji": "👎",
-          "count": "3"
         },
         {
           "emoji": "😭",
@@ -581,7 +622,7 @@
           "count": "1"
         }
       ],
-      "views_label": "7.57K",
+      "views_label": "8.79K",
       "posted_at": "2026-12-06T19:36:53+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111743"
@@ -607,11 +648,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "124"
+          "count": "127"
         },
         {
           "emoji": "❤",
-          "count": "12"
+          "count": "13"
         },
         {
           "emoji": "🤡",
@@ -630,7 +671,7 @@
           "count": "1"
         }
       ],
-      "views_label": "8.2K",
+      "views_label": "9.15K",
       "posted_at": "2026-12-06T19:09:12+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111741"
@@ -646,7 +687,7 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "64"
+          "count": "65"
         },
         {
           "emoji": "👍",
@@ -654,18 +695,18 @@
         },
         {
           "emoji": "👎",
-          "count": "3"
+          "count": "4"
         },
         {
           "emoji": "❤",
-          "count": "1"
+          "count": "2"
         },
         {
           "emoji": "🔥",
           "count": "1"
         }
       ],
-      "views_label": "8.06K",
+      "views_label": "8.96K",
       "posted_at": "2026-12-06T19:08:27+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111740"
@@ -691,14 +732,14 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "3"
+          "count": "4"
         },
         {
           "emoji": "😭",
           "count": "1"
         }
       ],
-      "views_label": "8.49K",
+      "views_label": "9.54K",
       "posted_at": "2026-12-06T19:08:12+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111738"
@@ -721,7 +762,7 @@
           "count": "1"
         }
       ],
-      "views_label": "7.86K",
+      "views_label": "8.73K",
       "posted_at": "2026-12-06T19:08:12+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111739"
@@ -748,7 +789,7 @@
           "count": "3"
         }
       ],
-      "views_label": "9.03K",
+      "views_label": "9.59K",
       "posted_at": "2026-12-06T16:39:59+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111737"
@@ -787,7 +828,7 @@
           "count": "1"
         }
       ],
-      "views_label": "9.75K",
+      "views_label": "10.2K",
       "posted_at": "2026-12-06T15:00:51+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111736"
@@ -3668,47 +3709,6 @@
       "posted_at": "2026-12-04T15:01:23+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/111620"
-    },
-    {
-      "id": "Media_HB/111619",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/enLbJ2E0M0uONSni2HhcORykz_Io10tMGBsIousRi5f_b2YaZPRFc9LjZ5hRPqAFNq35MY5rOM_HOjyvD9PuiQC50q61IjBm8pNBENHzpN6vLgCjnb_gtlYAqK_8byUtF9HgctRLyuaevegH8l5uWPRFOYOEjeBQ4OrKYBDz658YOUWIFu8PnMS4mYb4ZfpbYyhCPsSlNutkPcyyv52DcTOTduMillNRMZwBWWTykHfea326nZZ-g00k4nNMUEwwzrImug5B3uQzGYoa7Wr-b9a-gpOAWyy9AsSnCqRS1Q1B4-flm3ilPI81S8amrAyCwgIAc5Iv2epsSLeqfjCCzA.jpg",
-      "author_photo_path": "channels/media_hb/media/57b30829e38fe50640d3c3bc.jpg",
-      "body_html": "<b>سرتیپ پوردستان: محدودیت برد موشک‌های ایران برداشته شده و در صورت حمله به ما از خاک کشورهای اروپایی، مبدا این حملات نیز هدف قرار خواهند گرفت.</b>",
-      "plain_text": "سرتیپ پوردستان: محدودیت برد موشک‌های ایران برداشته شده و در صورت حمله به ما از خاک کشورهای اروپایی، مبدا این حملات نیز هدف قرار خواهند گرفت.",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/Media_HB/111619",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/L5Mxfl1MOUk9vzWZX_1FxUCAHqK8wzz3cQQ1ph1eGGxniSxg4mZhsS9Qrw_4BRZzGX9JQYWlQAQkD24H31Ghnq0-RQOOU8O1JWqG6ig5hjb2lL6miPQEymbmcE-Q83CWhF8OAfvdCmLog_Mxrf7HlW0BOI6zeFCJxq6_kTGBRchXqpXjd4GWnXeV4DqNSfgoSm92J6yqq6s7_O2RQ2pbNUeaN3SChGGQZ7XBDrWmon_S9s_9jCEASHJif-6htPk6EjG9OqYkkGVxsf3SCFsVsjZUpjDY7wNR4KNA17Kbl0CfZOBHkJtIOac-EMB_gLZZG_eP9n-4OdCDP-gCXNMVCQ.jpg",
-          "thumbnail_path": "channels/media_hb/media/e2c0042e09dd30c1cf5e6e06.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.786046511627923
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "64"
-        },
-        {
-          "emoji": "❤",
-          "count": "4"
-        },
-        {
-          "emoji": "👍",
-          "count": "2"
-        },
-        {
-          "emoji": "🤡",
-          "count": "1"
-        }
-      ],
-      "views_label": "5.26K",
-      "posted_at": "2026-12-04T14:54:13+00:00",
-      "edited": false,
-      "permalink": "https://t.me/Media_HB/111619"
     }
   ]
 }
