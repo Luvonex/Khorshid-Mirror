@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-08T07:08:58.901Z",
+  "fetched_at": "2026-12-08T08:44:44.946Z",
   "channel": {
     "username": "media_hb",
     "title": "مدیا هاب | اخبار جنگ",
@@ -10,6 +10,68 @@
     "subscriber_count": "124K"
   },
   "posts": [
+    {
+      "id": "Media_HB/111793",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/agHZHhgm9rXTEQGtk4GVMvVxHeOO2En75Lq5nSr1ZZ_294ygghBw50nZOqbwNEgc5Qd096a0HQdy_fKFHVLyFU9ut8Goa32U0O-H8K1c8jxwKlWCFWL0rt2V-C5FqrIb65MMOhXWuBSPjzDFXrg-ivKSQuB7pHkoz03JRl9wEVym00F-xaoNuaUUhcKFueBf5FQJig1C2dGwjO_A1ozFFuHHzBW3RkGJe5UolQKGO-Smlf2xcwL9yof3vqQBVPpCdc9XFC9F55pRt6P3mjSOJT41biTanowMYQdSD6ugxkgdZkTpRu3lE1J7G_WjY-bm6QmapsAOMII6TFIx2JJeog.jpg",
+      "author_photo_path": "channels/media_hb/media/31094d425fb56cf68c659406.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9AA8.png')\"><b>🚨</b></i><b>معاریو:<br><br>در داخل حزب لیکود، این ارزیابی بیش از پیش تقویت شده است که دیگر هیچ شانسی برای جلوگیری از تشکیل دولت آیزنکوت وجود ندارد. پس از چندین روز تلاش برای ممانعت از سوگند یاد کردن اعضای دولت، از جمله از طریق رایزنی با احزاب حریدی، حزب حاکم خود را برای انتقال به جایگاه اپوزیسیون آماده کرده است</b>.",
+      "plain_text": "🚨معاریو: در داخل حزب لیکود، این ارزیابی بیش از پیش تقویت شده است که دیگر هیچ شانسی برای جلوگیری از تشکیل دولت آیزنکوت وجود ندارد. پس از چندین روز تلاش برای ممانعت از سوگند یاد کردن اعضای دولت، از جمله از طریق رایزنی با احزاب حریدی، حزب حاکم خود را برای انتقال به جایگاه اپوزیسیون آماده کرده است.",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "💔",
+          "count": "34"
+        },
+        {
+          "emoji": "🤣",
+          "count": "2"
+        },
+        {
+          "emoji": "❤",
+          "count": "1"
+        }
+      ],
+      "views_label": "2.49K",
+      "posted_at": "2026-12-08T08:02:03+00:00",
+      "edited": false,
+      "permalink": "https://t.me/Media_HB/111793"
+    },
+    {
+      "id": "Media_HB/111792",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/agHZHhgm9rXTEQGtk4GVMvVxHeOO2En75Lq5nSr1ZZ_294ygghBw50nZOqbwNEgc5Qd096a0HQdy_fKFHVLyFU9ut8Goa32U0O-H8K1c8jxwKlWCFWL0rt2V-C5FqrIb65MMOhXWuBSPjzDFXrg-ivKSQuB7pHkoz03JRl9wEVym00F-xaoNuaUUhcKFueBf5FQJig1C2dGwjO_A1ozFFuHHzBW3RkGJe5UolQKGO-Smlf2xcwL9yof3vqQBVPpCdc9XFC9F55pRt6P3mjSOJT41biTanowMYQdSD6ugxkgdZkTpRu3lE1J7G_WjY-bm6QmapsAOMII6TFIx2JJeog.jpg",
+      "author_photo_path": "channels/media_hb/media/31094d425fb56cf68c659406.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9AA8.png')\"><b>🚨</b></i><b>سخنگوی دولت:<br><br> چهارشنبه در سراسر کشور تعطیل است</b>",
+      "plain_text": "🚨سخنگوی دولت: چهارشنبه در سراسر کشور تعطیل است",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "44"
+        },
+        {
+          "emoji": "🤣",
+          "count": "10"
+        },
+        {
+          "emoji": "😭",
+          "count": "9"
+        },
+        {
+          "emoji": "🔥",
+          "count": "4"
+        },
+        {
+          "emoji": "👍",
+          "count": "2"
+        }
+      ],
+      "views_label": "3.62K",
+      "posted_at": "2026-12-08T07:47:56+00:00",
+      "edited": false,
+      "permalink": "https://t.me/Media_HB/111792"
+    },
     {
       "id": "Media_HB/111791",
       "author_name": "مدیا هاب | اخبار جنگ",
@@ -21,19 +83,23 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "62"
+          "count": "130"
         },
         {
           "emoji": "🤣",
-          "count": "13"
+          "count": "37"
         },
         {
           "emoji": "👎",
-          "count": "4"
+          "count": "9"
+        },
+        {
+          "emoji": "🤡",
+          "count": "5"
         },
         {
           "emoji": "❤",
-          "count": "1"
+          "count": "2"
         },
         {
           "emoji": "🔥",
@@ -44,7 +110,7 @@
           "count": "1"
         }
       ],
-      "views_label": "1.93K",
+      "views_label": "5.28K",
       "posted_at": "2026-12-08T06:45:25+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111791"
@@ -60,11 +126,11 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "157"
+          "count": "168"
         },
         {
           "emoji": "🤡",
-          "count": "14"
+          "count": "16"
         },
         {
           "emoji": "🦄",
@@ -80,10 +146,14 @@
         },
         {
           "emoji": "🤣",
-          "count": "2"
+          "count": "3"
+        },
+        {
+          "emoji": "💔",
+          "count": "1"
         }
       ],
-      "views_label": "7.17K",
+      "views_label": "8.8K",
       "posted_at": "2026-12-07T21:41:02+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111790"
@@ -99,11 +169,11 @@
       "reactions": [
         {
           "emoji": "🤡",
-          "count": "91"
+          "count": "94"
         },
         {
           "emoji": "❤",
-          "count": "4"
+          "count": "6"
         },
         {
           "emoji": "🤣",
@@ -114,7 +184,7 @@
           "count": "2"
         }
       ],
-      "views_label": "8.57K",
+      "views_label": "9.73K",
       "posted_at": "2026-12-07T20:11:01+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111789"
@@ -140,7 +210,7 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "123"
+          "count": "129"
         },
         {
           "emoji": "🤣",
@@ -152,7 +222,7 @@
         },
         {
           "emoji": "👍",
-          "count": "10"
+          "count": "11"
         },
         {
           "emoji": "🤡",
@@ -163,7 +233,7 @@
           "count": "1"
         }
       ],
-      "views_label": "9.02K",
+      "views_label": "10K",
       "posted_at": "2026-12-07T19:50:05+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111788"
@@ -179,7 +249,7 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "61"
+          "count": "64"
         },
         {
           "emoji": "😡",
@@ -190,15 +260,15 @@
           "count": "4"
         },
         {
-          "emoji": "👍",
-          "count": "1"
+          "emoji": "🤡",
+          "count": "2"
         },
         {
-          "emoji": "🤡",
+          "emoji": "👍",
           "count": "1"
         }
       ],
-      "views_label": "8.46K",
+      "views_label": "9.14K",
       "posted_at": "2026-12-07T19:41:01+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111787"
@@ -224,15 +294,15 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "127"
+          "count": "131"
         },
         {
           "emoji": "💔",
-          "count": "70"
+          "count": "72"
         },
         {
           "emoji": "❤",
-          "count": "5"
+          "count": "6"
         },
         {
           "emoji": "👍",
@@ -243,7 +313,7 @@
           "count": "1"
         }
       ],
-      "views_label": "8.84K",
+      "views_label": "9.4K",
       "posted_at": "2026-12-07T19:27:01+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111786"
@@ -259,7 +329,7 @@
       "reactions": [
         {
           "emoji": "❤‍🔥",
-          "count": "42"
+          "count": "43"
         },
         {
           "emoji": "🔥",
@@ -278,7 +348,7 @@
           "count": "1"
         }
       ],
-      "views_label": "8.33K",
+      "views_label": "8.81K",
       "posted_at": "2026-12-07T19:18:25+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111785"
@@ -304,7 +374,7 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "112"
+          "count": "117"
         },
         {
           "emoji": "❤",
@@ -312,7 +382,7 @@
         },
         {
           "emoji": "😡",
-          "count": "4"
+          "count": "5"
         },
         {
           "emoji": "👍",
@@ -320,14 +390,14 @@
         },
         {
           "emoji": "😐",
-          "count": "2"
+          "count": "3"
         },
         {
           "emoji": "👎",
           "count": "1"
         }
       ],
-      "views_label": "8.42K",
+      "views_label": "8.87K",
       "posted_at": "2026-12-07T19:14:41+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/111784"
@@ -368,7 +438,7 @@
           "count": "1"
         }
       ],
-      "views_label": "7.69K",
+      "views_label": "8.11K",
       "posted_at": "2026-12-07T19:12:23+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111782"
@@ -395,7 +465,7 @@
           "count": "1"
         }
       ],
-      "views_label": "7.41K",
+      "views_label": "7.77K",
       "posted_at": "2026-12-07T19:12:23+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111783"
@@ -411,11 +481,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "65"
+          "count": "67"
         },
         {
           "emoji": "👍",
-          "count": "4"
+          "count": "5"
         },
         {
           "emoji": "❤",
@@ -426,7 +496,7 @@
           "count": "1"
         }
       ],
-      "views_label": "7.94K",
+      "views_label": "8.38K",
       "posted_at": "2026-12-07T19:07:01+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111781"
@@ -442,7 +512,7 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "276"
+          "count": "282"
         },
         {
           "emoji": "😡",
@@ -450,7 +520,7 @@
         },
         {
           "emoji": "💔",
-          "count": "7"
+          "count": "8"
         },
         {
           "emoji": "❤",
@@ -469,7 +539,7 @@
           "count": "1"
         }
       ],
-      "views_label": "8.65K",
+      "views_label": "9.15K",
       "posted_at": "2026-12-07T18:58:01+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/111780"
@@ -485,7 +555,7 @@
       "reactions": [
         {
           "emoji": "😡",
-          "count": "158"
+          "count": "161"
         },
         {
           "emoji": "🤣",
@@ -512,7 +582,7 @@
           "count": "1"
         }
       ],
-      "views_label": "8.95K",
+      "views_label": "9.46K",
       "posted_at": "2026-12-07T18:48:01+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111779"
@@ -538,22 +608,22 @@
       "reactions": [
         {
           "emoji": "😡",
-          "count": "82"
+          "count": "84"
         },
         {
           "emoji": "🤣",
-          "count": "32"
+          "count": "34"
         },
         {
           "emoji": "❤",
-          "count": "2"
+          "count": "3"
         },
         {
           "emoji": "👍",
           "count": "2"
         }
       ],
-      "views_label": "9.31K",
+      "views_label": "9.79K",
       "posted_at": "2026-12-07T18:39:56+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/111778"
@@ -592,7 +662,7 @@
           "count": "1"
         }
       ],
-      "views_label": "10.5K",
+      "views_label": "10.7K",
       "posted_at": "2026-12-07T16:14:56+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111777"
@@ -623,7 +693,7 @@
           "count": "1"
         }
       ],
-      "views_label": "10.6K",
+      "views_label": "10.9K",
       "posted_at": "2026-12-07T15:47:08+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111776"
@@ -649,7 +719,7 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "308"
+          "count": "309"
         },
         {
           "emoji": "👍",
@@ -672,7 +742,7 @@
           "count": "1"
         }
       ],
-      "views_label": "11.1K",
+      "views_label": "11.3K",
       "posted_at": "2026-12-07T13:11:09+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/111775"
@@ -713,7 +783,7 @@
           "count": "2"
         }
       ],
-      "views_label": "11.4K",
+      "views_label": "11.5K",
       "posted_at": "2026-12-07T12:00:06+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/111774"
@@ -3689,72 +3759,6 @@
       "posted_at": "2026-12-04T23:01:45+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/111678"
-    },
-    {
-      "id": "Media_HB/111677",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/tzuyZfNE4oDliQW1qjw8mY_qC2I3Bjpiv9VNBc4915EbPCYRenYDV-iN_P39egmPXFmPmTkPUkOVNlwYUN3OHrSW4_JT6sCBYCMtzV0G1SsNWIjptYQbGfDynr41i1b6kaNEMyAZTukshU5GZ1CvXtNpY22pSW1zMHgWwo4iCTBg7jQwOMGs_b8AXW24rHJGQMdILLlO6Bnjf0-P_JAf8PQ-CJp5oX6c2394_5NJThubmADT4X6CwQJpABEcNNA_TmyRdRp-h1CW01y-m6iqG8WWlIAgPk67qbsSmMYtKRB-PaFzSeaZYE8PhdoU5QJ4K9ctIMIwosECNFqzAI8rNw.jpg",
-      "author_photo_path": "channels/media_hb/media/05946e1893be35dbf1cc1cf5.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9AA8.png')\"><b>🚨</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9AA8.png')\"><b>🚨</b></i><b>میگن یه F-16 نزدیک تنگه هرمز سقوط کرده‌</b>",
-      "plain_text": "🚨🚨میگن یه F-16 نزدیک تنگه هرمز سقوط کرده‌",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "96"
-        },
-        {
-          "emoji": "😐",
-          "count": "9"
-        },
-        {
-          "emoji": "🔥",
-          "count": "8"
-        }
-      ],
-      "views_label": "9.64K",
-      "posted_at": "2026-12-04T22:59:28+00:00",
-      "edited": false,
-      "permalink": "https://t.me/Media_HB/111677"
-    },
-    {
-      "id": "Media_HB/111676",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/tzuyZfNE4oDliQW1qjw8mY_qC2I3Bjpiv9VNBc4915EbPCYRenYDV-iN_P39egmPXFmPmTkPUkOVNlwYUN3OHrSW4_JT6sCBYCMtzV0G1SsNWIjptYQbGfDynr41i1b6kaNEMyAZTukshU5GZ1CvXtNpY22pSW1zMHgWwo4iCTBg7jQwOMGs_b8AXW24rHJGQMdILLlO6Bnjf0-P_JAf8PQ-CJp5oX6c2394_5NJThubmADT4X6CwQJpABEcNNA_TmyRdRp-h1CW01y-m6iqG8WWlIAgPk67qbsSmMYtKRB-PaFzSeaZYE8PhdoU5QJ4K9ctIMIwosECNFqzAI8rNw.jpg",
-      "author_photo_path": "channels/media_hb/media/05946e1893be35dbf1cc1cf5.jpg",
-      "body_html": "پشمام بزارید ببینم این خبر راسته<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9890.png')\"><b>😐</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F98B3.png')\"><b>😳</b></i>",
-      "plain_text": "پشمام بزارید ببینم این خبر راسته😐😳",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "👍",
-          "count": "37"
-        },
-        {
-          "emoji": "😐",
-          "count": "3"
-        },
-        {
-          "emoji": "👎",
-          "count": "2"
-        },
-        {
-          "emoji": "🔥",
-          "count": "1"
-        },
-        {
-          "emoji": "🤣",
-          "count": "1"
-        },
-        {
-          "emoji": "💔",
-          "count": "1"
-        }
-      ],
-      "views_label": "9.51K",
-      "posted_at": "2026-12-04T22:58:55+00:00",
-      "edited": false,
-      "permalink": "https://t.me/Media_HB/111676"
     }
   ]
 }
