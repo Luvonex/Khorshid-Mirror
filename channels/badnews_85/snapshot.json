@@ -1,15 +1,823 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-10T08:26:35.750Z",
+  "fetched_at": "2026-12-11T01:52:50.781Z",
   "channel": {
     "username": "badnews_85",
     "title": "BadNews85 | بدنیوز",
     "description_html": null,
-    "photo_url": "https://cdn4.telesco.pe/file/J1QYs7fIW7laW__b-61tepdw6caXxOA5faZjTJx0jvr50hx6CBywA4mVVTGG3BlMR5OvplBvZkl4jfV8UOjB5-QH9nwepkmWiq0zjSroAUNS_QASioh-OgO1dIUa3_bSOFFrI8CWKLC5zmqRJM7jn_MvMDP4B42bYfQH7m-xKCxHQdxix-O0bGYPMh7ny5lyTapiNhG-0eBgNlVO3jQYDki0Vfw7clDoGshZOUicqHrVxMdQbBWpZNPQAl23ZtLerTcriiZqmHLWHV3iJc9gPW6ZTavebmiEh1aRADqtEmopx4M4hn4CMp0TF_6ZTDHZ9wLsf84FXG8xHmL8_u_cRQ.jpg",
-    "photo_path": "channels/badnews_85/media/5ca708fa10403fad158794e3.jpg",
+    "photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+    "photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
     "subscriber_count": "219K"
   },
   "posts": [
+    {
+      "id": "BadNews_85/30913",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">ایشون دختر ایوانکا ترامپ و جرد کوشنره و در اصل نوه‌ی ترامپه.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a></div>",
+      "plain_text": "ایشون دختر ایوانکا ترامپ و جرد کوشنره و در اصل نوه‌ی ترامپه. @BadNews_85",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30913?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/TkvCooP9xMV-XtAr_bV35pmwXaQF5ydXssOFgUoJXEeU67RMTJQZvxYeAVq4cCZwgSlaRfUGN176GpxMGZVgUVuwQfxL-SWSYec62z-lrLOYAwWT0ddmDFFX6T9UKJum-7CF0xUyeiqw6cCppqvO4OVelzyGPvyX-7Vmy6TKFY2RB3OGkSe4UUoMEWFPYX2-4aHYuBaY670QeuJ7L0FJX1OP4toFTkpjnNYUg9uVjsCprXAbcu6oWFFfDwhA75UXtiM3h0D5iifuHJEZGlPNAavuBv4fjWPw6Tza17TkhV42F97N8B01U9EFVaZxWWeOYoKUyWh3D0INF1Y4b9r2ug.jpg",
+          "thumbnail_path": "channels/badnews_85/media/631afcd5d8d6ebc7ff475347.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.7075
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30914?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/kBkD_2cYxWQ6vxQ8O0cYfXou1q4GhbwoyyqWJ7uh-QF0aG1oA9ae1z1KM7pX8rRTGyw74FAmEgUhIrF6KIamWz4pBC8qWVM2AUURzYXDAP2dRuPF2G2Bf3pafoPQ6VQ40zJ19uDfD0QSVUyj0vu403VuqBNQCNJPdBMw9gkjQ4YzazqzmIbub3YFZf78hR7TvU7_9Lb9uDTF_D3hnJj0NarGuRZ6qZ5LBYpb5ZisXyzRAShivWp1vbrgrINiLwV8aaDYEUxM9fsVjqmT9LhloNJ7Hn50Iu4UD1x613xnWQPufOAEbhmRF_fc8aMsvqD21vtbqdGHkyU9mxO6loU-Dw.jpg",
+          "thumbnail_path": "channels/badnews_85/media/c505f2f3fd74fc9943ae9aa0.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.64875
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🔥",
+          "count": "234"
+        },
+        {
+          "emoji": "🍓",
+          "count": "41"
+        },
+        {
+          "emoji": "❤",
+          "count": "15"
+        },
+        {
+          "emoji": "🤣",
+          "count": "7"
+        }
+      ],
+      "views_label": "6.62K",
+      "posted_at": "2026-12-10T22:24:44+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30913"
+    },
+    {
+      "id": "BadNews_85/30912",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> نازنین شریفیان که عضو ایرانی‌تبار حزب یاشاره به عنوان معاون وزارت خارجه دولت آیزنکوت منصوب شد، نازنین متولد ایرانه و تا ۷ سالگی ایران زندگی می‌کرده.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "🔴 نازنین شریفیان که عضو ایرانی‌تبار حزب یاشاره به عنوان معاون وزارت خارجه دولت آیزنکوت منصوب شد، نازنین متولد ایرانه و تا ۷ سالگی ایران زندگی می‌کرده. @BadNews_85",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30912",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/qpkzEFfU2AKkh6Ba-YzlEjVNo_mr0vcEFC31hUDUzMjgFWb3Aje5-6MfhN-tjDtv7Etc_8abQxYm8f1rnU2PLpJFMSAGtEajqCXa2hkvgPuvhJSlSCwpoOJ7JWDhTMtvtdV585_-IZgZFyk8vJetIv0LoVq01S1qN8tu6acbo-vKKabmYNpzsFrS_rofAFgQ8FUvg7Q2L2Cf4SXoB-jAmaiRTAqDtWD0hPiInPy-Xh10J0oAorSrjya1-IXN2awUIiP79KD9niJYy23rZdxP9FjI8A69h4rMnKDoyZRMyqTLL1U8bJ8SdvE0ZvbcXmSjpm9xd5TCoLarfN9ttxr9Ig.jpg",
+          "thumbnail_path": "channels/badnews_85/media/4e15e09ed46136306dbe22a0.jpg",
+          "duration_label": null,
+          "aspect_ratio": 2
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "267"
+        },
+        {
+          "emoji": "💔",
+          "count": "26"
+        },
+        {
+          "emoji": "🔥",
+          "count": "5"
+        },
+        {
+          "emoji": "🤯",
+          "count": "5"
+        },
+        {
+          "emoji": "🤣",
+          "count": "4"
+        },
+        {
+          "emoji": "👍",
+          "count": "2"
+        },
+        {
+          "emoji": "🥰",
+          "count": "1"
+        },
+        {
+          "emoji": "😭",
+          "count": "1"
+        }
+      ],
+      "views_label": "9.85K",
+      "posted_at": "2026-12-10T21:35:09+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30912"
+    },
+    {
+      "id": "BadNews_85/30911",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> رسمی : آیزنکوت به عنوان نخست وزیر جدید اسرائیل انتخاب شد.  @BadNews_85",
+      "plain_text": "🔴 رسمی : آیزنکوت به عنوان نخست وزیر جدید اسرائیل انتخاب شد. @BadNews_85",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30911",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/nlbX83pIzdyGPNI0jBQXTYj2P8Tt62l4Qg7vJUrefr3airKt6QDu-FJkROsQ1VjIZc4Zx7jaSDQuq757fpHY6JrgrxnZEMPr9zOQ_CbEBz996hPi_igR-790V5oQrUI-Edca2kYM7y_cCgycsIcGIq8xiaJnsfBSqxZ40OiN03zmrLypfmPbUI4lA8cwnjW20CFZsotR13DqqWwTNmQ49wOyJjizOsF0_2nXGH_Eg3fqwreRoUB20n4vDIMxL4EKX9SIlKbH_MnpbaaR9bSIxn2nMjKfz6_y4NeBqElPol7GJe9A7tPR9C8m92dzsjqFIgL6QfecYJhGaZx71wkPLQ.jpg",
+          "thumbnail_path": "channels/badnews_85/media/91fe73d1cbefa9a83f14f291.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.8561484918793503
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "364"
+        },
+        {
+          "emoji": "❤",
+          "count": "50"
+        },
+        {
+          "emoji": "👍",
+          "count": "37"
+        }
+      ],
+      "views_label": "12.6K",
+      "posted_at": "2026-12-10T20:54:39+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30911"
+    },
+    {
+      "id": "BadNews_85/30910",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "<tg-emoji emoji-id=\"4956739572114392015\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F928E.png')\"><b>💎</b></i></tg-emoji><b>سایت بین المللی ژتون بت</b><tg-emoji emoji-id=\"4956739572114392015\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F928E.png')\"><b>💎</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"4956649845952611245\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8697.png')\"><b>🆗</b></i></tg-emoji>معتبرترین <u>سایت روسی</u> فعال در ایران<tg-emoji emoji-id=\"4956649845952611245\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8697.png')\"><b>🆗</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"4958714479681471536\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AD90.png')\"><b>⭐️</b></i></tg-emoji>شارژ از طریق کارت بانکی،ارز،ووچر<br><u><tg-emoji emoji-id=\"4958714479681471536\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AD90.png')\"><b>⭐️</b></i></tg-emoji></u><u>تسویه حساب سریع و امن بدون <b>احرازهویت</b></u><br><br><tg-emoji emoji-id=\"4956282853882069908\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29EA1.png')\"><b>➡️</b></i></tg-emoji><b>هدایا سایت جهانی ژتون بت</b>:<br>واریز اول <tg-emoji emoji-id=\"5776134506587099400\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/30E283A3.png')\"><b>0️⃣</b></i></tg-emoji><tg-emoji emoji-id=\"5776134506587099400\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/30E283A3.png')\"><b>0️⃣</b></i></tg-emoji><tg-emoji emoji-id=\"5773934108942011966\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/31E283A3.png')\"><b>1️⃣</b></i></tg-emoji><tg-emoji emoji-id=\"5776368560829894277\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A3.png')\"><b>🔣</b></i></tg-emoji> بونوس<tg-emoji emoji-id=\"5278234122081285421\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F988D.png')\"><b>😍</b></i></tg-emoji><br><tg-emoji emoji-id=\"5776027703635349399\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/35E283A3.png')\"><b>5️⃣</b></i></tg-emoji><tg-emoji emoji-id=\"5773934108942011966\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/31E283A3.png')\"><b>1️⃣</b></i></tg-emoji><tg-emoji emoji-id=\"5776368560829894277\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A3.png')\"><b>🔣</b></i></tg-emoji> فری بت هدیه برای شارژ بانکی<br><tg-emoji emoji-id=\"5776027703635349399\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/35E283A3.png')\"><b>5️⃣</b></i></tg-emoji><tg-emoji emoji-id=\"5773934108942011966\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/31E283A3.png')\"><b>1️⃣</b></i></tg-emoji><tg-emoji emoji-id=\"5776368560829894277\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A3.png')\"><b>🔣</b></i></tg-emoji>&nbsp; شارژ اضافی برای شارژ ارزی<br><tg-emoji emoji-id=\"5776134506587099400\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/30E283A3.png')\"><b>0️⃣</b></i></tg-emoji><tg-emoji emoji-id=\"5776134506587099400\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/30E283A3.png')\"><b>0️⃣</b></i></tg-emoji><tg-emoji emoji-id=\"5773934108942011966\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/31E283A3.png')\"><b>1️⃣</b></i></tg-emoji> اسپین رایگان هفتگی<br><tg-emoji emoji-id=\"5776134506587099400\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/30E283A3.png')\"><b>0️⃣</b></i></tg-emoji><tg-emoji emoji-id=\"5775916949313688135\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/32E283A3.png')\"><b>2️⃣</b></i></tg-emoji><tg-emoji emoji-id=\"5776368560829894277\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A3.png')\"><b>🔣</b></i></tg-emoji> برگشت باخت روزانه برای بازی های کازینویی<br><tg-emoji emoji-id=\"5776134506587099400\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/30E283A3.png')\"><b>0️⃣</b></i></tg-emoji><tg-emoji emoji-id=\"5775916949313688135\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/32E283A3.png')\"><b>2️⃣</b></i></tg-emoji><tg-emoji emoji-id=\"5776368560829894277\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A3.png')\"><b>🔣</b></i></tg-emoji>برگشت باخت هفتگی برای شرط بندی ورزشی<br><br><tg-emoji emoji-id=\"5802893325367252820\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA4A9.png')\"><b>🤩</b></i></tg-emoji><b>دنیای هدایا بینظیر در ژتون بت</b><tg-emoji emoji-id=\"5116121461962048857\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9982.png')\"><b>🙂</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"5848445761393532839\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F96A5.png')\"><b>🖥️</b></i></tg-emoji>ادرس ورود به سایت:<br><a href=\"https://jhet0n.online/fa/?btag=2786270\" target=\"_blank\" rel=\"noopener\">https://jhet0n.online/fa/?btag=2786270</a><br><tg-emoji emoji-id=\"5222444124698853913\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9496.png')\"><b>🔖</b></i></tg-emoji>فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و..<br><tg-emoji emoji-id=\"5339414269060459466\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9296.png')\"><b>💖</b></i></tg-emoji>کانال اطلاع رسانی:<tg-emoji emoji-id=\"5231102735817918643\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i></tg-emoji><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F85B0.png')\"><b>🅰</b></i>19<br><tg-emoji emoji-id=\"5458603043203327669\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9494.png')\"><b>🔔</b></i></tg-emoji><a href=\"https://t.me/+wZXhBXGTHmsxMTk0\" target=\"_blank\" rel=\"noopener\">https://t.me/+wZXhBXGTHmsxMTk0</a>",
+      "plain_text": "💎سایت بین المللی ژتون بت💎 🆗معتبرترین سایت روسی فعال در ایران🆗 ⭐️شارژ از طریق کارت بانکی،ارز،ووچر ⭐️تسویه حساب سریع و امن بدون احرازهویت ➡️هدایا سایت جهانی ژتون بت: واریز اول 0️⃣0️⃣1️⃣🔣 بونوس😍 5️⃣1️⃣🔣 فری بت هدیه برای شارژ بانکی 5️⃣1️⃣🔣 شارژ اضافی برای شارژ ارزی 0️⃣0️⃣1️⃣ اسپین رایگان هفتگی 0️⃣2️⃣🔣 برگشت باخت روزانه برای بازی های کازینویی 0️⃣2️⃣🔣برگشت باخت هفتگی برای شرط بندی ورزشی 🤩دنیای هدایا بینظیر در ژتون بت🙂 🖥️ادرس ورود به سایت: https://jhet0n.online/fa/?btag=2786270 🔖فیلترشکن خود را روشن کنید و روی کشور مناسب قرار دهید مانند المان،کانادا،ترکیه،سنگاپور،فنلاند و.. 💖کانال اطلاع رسانی:👇🅰19 🔔https://t.me/+wZXhBXGTHmsxMTk0",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30910",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/unxy2raW9xsKlsSi7y7LmbvPH4ewywWg5BxJDrD9zMq_SddzrahLoAkaCLeWP8MXTPa5ACpw7dCE_4CodzCK_nTQz6dhzzTLKTRMMFCP1gyv-cqGnodzN4P7xWVD-qUzeee1smQ8UEiA7VZH3b70YsH6mfZMBbkXiTyqj_2gz-J-9vsZLMlRNoX3b7mlNzdPieMt0I70m284UO44ymZX2ee8ih0Z0w38sXL8LEtEF3GNutcaQy1iXyqBfVcvsaAAARGhFB6l1PV5mMiKWDwUqSs4NHFkudCrd6liecbZmqfQ_x5_eZwPlhCmx7YESYPSArQZ6IgdOIzQpOaMULF82Q.jpg",
+          "thumbnail_path": "channels/badnews_85/media/0581e927b91af100d67bff84.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "3"
+        },
+        {
+          "emoji": "💔",
+          "count": "2"
+        }
+      ],
+      "views_label": "11.9K",
+      "posted_at": "2026-12-10T20:54:36+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30910"
+    },
+    {
+      "id": "BadNews_85/30909",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> رسمی : آیزنکوت به عنوان نخست وزیر جدید اسرائیل انتخاب شد.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "🔴 رسمی : آیزنکوت به عنوان نخست وزیر جدید اسرائیل انتخاب شد. @BadNews_85",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30909",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/XXRH-hhsjcCa8E40MLJqPRZcRud5Sk2FBcJ4t0RBPheXMPc9GDBWp535zLV5bYR2OPcxSWBhPodToyUnvAHrHvAhXRX7tgnUY_WnFNGPv33VUBv36h1DXz52n1-cLdodbvLyMQj6kGlJW1f05pRCdf4RGW9NIidv_C0TM4sytRMMihlsvlTlmpuziHsA8AjnQFvV2-SEyI14xo85e0u4-vDW97dkfJ_xCQl1tXRRp6bU8LXoKJYJe3L9DQLj5G9S9gaUhkXoE5Vlys3_5Xy87N90Ypusy3Hp6rpIuaZnPvpYY-O1nJlzV5BG6rRHOp7pOhhKFqPGc6v-1Uzjj70sFw.jpg",
+          "thumbnail_path": "channels/badnews_85/media/9a7db7297d14e3751d9a0d54.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8275000000000072
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "💔",
+          "count": "498"
+        },
+        {
+          "emoji": "😭",
+          "count": "52"
+        },
+        {
+          "emoji": "🤣",
+          "count": "44"
+        },
+        {
+          "emoji": "👍",
+          "count": "20"
+        },
+        {
+          "emoji": "❤",
+          "count": "5"
+        },
+        {
+          "emoji": "🤯",
+          "count": "4"
+        }
+      ],
+      "views_label": "12.7K",
+      "posted_at": "2026-12-10T20:25:23+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30909"
+    },
+    {
+      "id": "BadNews_85/30908",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "طبق تحقیقات جدید، دیگه خبری از برخورد کهکشان راه شیری و آندرومدا تا 4.5 میلیارد سال دیگه نیست؛ خیالتون راحت.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "طبق تحقیقات جدید، دیگه خبری از برخورد کهکشان راه شیری و آندرومدا تا 4.5 میلیارد سال دیگه نیست؛ خیالتون راحت. @BadNews_85",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30908",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn1.telesco.pe/file/F7cKIypv4bY0kxBb4_3-nqEwZ37H3DGVifgfw6UsyTz8-hgaJ4pfoOaKZLsrp6UMFONpJEpS-5TQveKnKOqsgEKdsqFknOAV8xEVfjIgv6Rf8ljpbAhF4HTyJGKir8aZD5gJ8iEWONMk03-e3bR4ata1p34ny1FRwKFXBpXDa_gsda0vRaQ47Zu0qUcxYTss49Hfp2rbszjdltzLvuOJiD2M7SCmnj9Mq_MF3HDirgQ7XPGH5NpWP3YcMSzPY1U2K5m5Abl4VGlHUShEyBneiNwiTkJ4iMvE_qVa6HB7EsSRARpjVJD-JQVosasN6a5AW_xejJ0OqBQ8-3wTpgKLPQ.jpg",
+          "thumbnail_path": "channels/badnews_85/media/62250e68ee5fceb2aa2c3ae1.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.8306636155606408
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "439"
+        },
+        {
+          "emoji": "😭",
+          "count": "26"
+        },
+        {
+          "emoji": "💔",
+          "count": "10"
+        },
+        {
+          "emoji": "❤",
+          "count": "5"
+        },
+        {
+          "emoji": "👍",
+          "count": "1"
+        }
+      ],
+      "views_label": "14.7K",
+      "posted_at": "2026-12-10T19:23:08+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30908"
+    },
+    {
+      "id": "BadNews_85/30907",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "دلار ۳۰۰ هزارتومنی تاثیر خودش رو روی ملت گذاشته.<br><br>دختره گریم ترسناک کرده شبا میره تو پارک ملت رو میترسونه و ازشون فیلم میگیره.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "دلار ۳۰۰ هزارتومنی تاثیر خودش رو روی ملت گذاشته. دختره گریم ترسناک کرده شبا میره تو پارک ملت رو میترسونه و ازشون فیلم میگیره. @BadNews_85",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/BadNews_85/30907",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/UOFAwVp2DnN2b9T70pp0SC3AtpNAp2CZiMnlyk06P5iIcSEPRHbUQ5fqvMIBbQv8mCShRUUtazWn_dnU0VAZp4WvjL_rUUtFFfTNXpsza-vC1qTz2evJ6Mb1cG5HIXiu_ne-0SFigra8qdl-MoNgLIr14onp4mLhXwb1lxWP4JS5a_PjGQI0UHigz1zEe6eeIZKjeEabySS9gJf_OF6OzBf4bV8M7m8UjpXv-acJAQ07DKFShzXm6p6WkzhZ-zv8aFKwN4npqttLejY90SQs22U53TkV1QBcAFIxvb__DDHluwJPvAawEsSDgzvNDU5nQ76iUM_-KcHWtc8Z_0jCrw",
+          "thumbnail_path": "channels/badnews_85/media/08c8de1d4a022d15cc7e20eb.jpg",
+          "duration_label": "1:02",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "347"
+        },
+        {
+          "emoji": "🤯",
+          "count": "26"
+        },
+        {
+          "emoji": "💔",
+          "count": "8"
+        },
+        {
+          "emoji": "❤",
+          "count": "4"
+        },
+        {
+          "emoji": "😭",
+          "count": "3"
+        },
+        {
+          "emoji": "👍",
+          "count": "2"
+        }
+      ],
+      "views_label": "16.3K",
+      "posted_at": "2026-12-10T18:18:40+00:00",
+      "edited": true,
+      "permalink": "https://t.me/BadNews_85/30907"
+    },
+    {
+      "id": "BadNews_85/30906",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>تمامی مدارس و دانشگاه‌های استان تهران تا آخر آذرماه غیر عضوری شد.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "🔴تمامی مدارس و دانشگاه‌های استان تهران تا آخر آذرماه غیر عضوری شد. @BadNews_85",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "113"
+        },
+        {
+          "emoji": "❤",
+          "count": "27"
+        },
+        {
+          "emoji": "💔",
+          "count": "15"
+        },
+        {
+          "emoji": "🔥",
+          "count": "11"
+        },
+        {
+          "emoji": "👍",
+          "count": "5"
+        }
+      ],
+      "views_label": "16.8K",
+      "posted_at": "2026-12-10T17:27:20+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30906"
+    },
+    {
+      "id": "BadNews_85/30904",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">مهستی گنجوی شاعر قرن ۵ و ۶ هجری حدود ۹۰۰ سال پیش همچین شعری رو سروده که بعد از خوندنش هیچ پشمی براتون نمیمونه :<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a></div>",
+      "plain_text": "مهستی گنجوی شاعر قرن ۵ و ۶ هجری حدود ۹۰۰ سال پیش همچین شعری رو سروده که بعد از خوندنش هیچ پشمی براتون نمیمونه : @BadNews_85",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30904?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/n88Xm7Lx8KtobASTDNML_hXda0BX_wSqA-z7k69k2c15a4NAD3ywv3f5q-Zv4HjHZSLU3hTDDd6-nJsdShQCp4r1REscTd6Gcl6-An-tbKNWX9_yHgYl7WFjO69m4aUdc1MchQGvjLI0Fwr7VwkOcLOFMmX6JNbdKjlgjYbVWltS6NeutRy5TNgozdwq5VnKv_-1muqD3yoSr9za4meBo60hbT0iV8PHF1Rp-XB0Rx_e2rRKFEdTAwKOX0EKxQn9ilsmd5hc1H6AOv9l3vmCoq8I9JoPZuCvVX2csDsIE-PEpAMf3pxMvIjM7VkiFQPRBfoOvBaxJ5JF6JkCXv-gvQ.jpg",
+          "thumbnail_path": "channels/badnews_85/media/b9f58ae162c615cd33df6f63.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.64875
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30905?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/PzQ0Mgmgo9MGadT1lVPeBC1J09oBwdsTNr1rE70sOG7d3bOHOOayxRqIPB6OVnbCw5seesuSSVikb90ti5bl1hNotnEeL9Ypg1SS5t3giTch8NSidKJnaCNPRGBP8HXdEeNz99fhN51RviV7t9hU4S77Mr2_BddqCnTL9uUT8MA8AGUxspgoLpYVk7p3l2wzQgzhRhD4XwiKOdQCP_0ybZ9DnqOffIJ4aFnzBdE4LKjJjdzcgXk0pZqXjGgrKuoBZAgbwZRPChOpSUdchqFDWYqbZrGnUXJ35LV2fJDTXB9tyKsfNlDMRM1Z6t_hXpekAzlp320A0J-14ZGe3KTNmg.jpg",
+          "thumbnail_path": "channels/badnews_85/media/fa4b242bc058cbbefcc30f2f.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.63
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "237"
+        },
+        {
+          "emoji": "❤",
+          "count": "51"
+        },
+        {
+          "emoji": "🤯",
+          "count": "29"
+        },
+        {
+          "emoji": "🔥",
+          "count": "6"
+        },
+        {
+          "emoji": "💔",
+          "count": "2"
+        },
+        {
+          "emoji": "😭",
+          "count": "1"
+        }
+      ],
+      "views_label": "17.7K",
+      "posted_at": "2026-12-10T17:11:28+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30904"
+    },
+    {
+      "id": "BadNews_85/30903",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>ترامپ :<br><blockquote>طبق آخرین آماری که امروز بهم دادن حکومت ایران ۸۱ هزار معترض رو از دی ماه پارسال تا الان کشته. برای همینه دیگه کسی اعتراض نمیکنه؛ چون همه رو کشتن.<br></blockquote><blockquote>ایران به شدت ضربه خورده و داره تلوتلو میخوره. اونا به شدت میخوان توافق کنن ولی من فقط توافقی رو قبول میکنم که صددرصد به نفع ما باشه.<br></blockquote><blockquote>دوست دارم با ایران خوش رفتاری کنم ولی گاهی اوقات خوش رفتاری جواب نمیده‌. اونا واقعا عملکرد بسیار بدی دارن.</blockquote><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "🔴ترامپ : طبق آخرین آماری که امروز بهم دادن حکومت ایران ۸۱ هزار معترض رو از دی ماه پارسال تا الان کشته. برای همینه دیگه کسی اعتراض نمیکنه؛ چون همه رو کشتن. ایران به شدت ضربه خورده و داره تلوتلو میخوره. اونا به شدت میخوان توافق کنن ولی من فقط توافقی رو قبول میکنم که صددرصد به نفع ما باشه. دوست دارم با ایران خوش رفتاری کنم ولی گاهی اوقات خوش رفتاری جواب نمیده‌. اونا واقعا عملکرد بسیار بدی دارن. @BadNews_85",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "💔",
+          "count": "326"
+        },
+        {
+          "emoji": "❤",
+          "count": "24"
+        },
+        {
+          "emoji": "🤣",
+          "count": "23"
+        },
+        {
+          "emoji": "👍",
+          "count": "4"
+        },
+        {
+          "emoji": "😭",
+          "count": "2"
+        }
+      ],
+      "views_label": "17.3K",
+      "posted_at": "2026-12-10T16:53:07+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30903"
+    },
+    {
+      "id": "BadNews_85/30902",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "کره جنوبی به هر زوجی که بچه‌دار بشن، بابت هر بچه تا ۱۶ میلیارد تومن پول می‌ده (حتی اگه پناهنده خارجی باشن)<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "کره جنوبی به هر زوجی که بچه‌دار بشن، بابت هر بچه تا ۱۶ میلیارد تومن پول می‌ده (حتی اگه پناهنده خارجی باشن) @BadNews_85",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30902",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/Q_yrJBGnP_c9aDdopyXASTOYsnIgC1eyHdezukEcSbehRVXLUtL4M9Zyxo_DKlq760zHIaG89zW6hf0zFBAF8NOoGBE-MFi-8whghlMWOCyXONaX99Ovg3YqphMW6NK7z04udzbbDtGjMqtH4fOvVTARtO5C_MEVXI65r-1jMYeYe91hEBO-Lh973KT5IoRCPun2oNSGMXfXwZ6cDZPQp1r1dmNwiY4vzV0R3d8ByrBaQuc31k5l3FQfPcz5jXFA-pyP23zFQbr6Dk3W2D0_oC_GDbqFNaWgF50NfFrWQrpa7hw1nFGQD448ipGVzM1985JoVw1yjepRr6Bd1VIWVw.jpg",
+          "thumbnail_path": "channels/badnews_85/media/2c43a39a4c876c6ae00b14cd.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.436265709156194
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "💔",
+          "count": "515"
+        },
+        {
+          "emoji": "🥰",
+          "count": "20"
+        },
+        {
+          "emoji": "🤯",
+          "count": "19"
+        },
+        {
+          "emoji": "❤",
+          "count": "15"
+        },
+        {
+          "emoji": "👍",
+          "count": "6"
+        },
+        {
+          "emoji": "😭",
+          "count": "5"
+        },
+        {
+          "emoji": "❤‍🔥",
+          "count": "2"
+        },
+        {
+          "emoji": "🤣",
+          "count": "2"
+        }
+      ],
+      "views_label": "18K",
+      "posted_at": "2026-12-10T15:53:16+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30902"
+    },
+    {
+      "id": "BadNews_85/30901",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5816902958930994278\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji><b>دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!</b><br><tg-emoji emoji-id=\"5818711264716658679\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji><b>با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!</b><br><br><tg-emoji emoji-id=\"5816716196573091882\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji><b>آفرهای خفن ثبت‌ن</b>ام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:<br><br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها<br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> پشتیبانی کامل از همه ارزهای دیجیتال<br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> درگاه ریالی و تومنی امن، سریع و بی‌دردسر<br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> برداشت‌های آنی و بدون معطلی<br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم<br>_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _<br><tg-emoji emoji-id=\"5818928263644322035\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> دربی‌بت؛ بازی کن، ببر، لذت ببر!<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F85B0.png')\"><b>🅰</b></i>g19<br><tg-emoji emoji-id=\"5818711264716658679\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://DerbyBet.com/\" target=\"_blank\" rel=\"noopener\">https://DerbyBet.com</a><br><tg-emoji emoji-id=\"5818674074594843005\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F93A9.png')\"><b>📩</b></i></tg-emoji> <a href=\"https://t.me/Derbybet\" target=\"_blank\">@Derbybet</a>",
+      "plain_text": "✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه! ✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن! ✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن: ⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها ⬅️ پشتیبانی کامل از همه ارزهای دیجیتال ⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر ⬅️ برداشت‌های آنی و بدون معطلی ⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰g19 ✅ https://DerbyBet.com 📩 @Derbybet",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30901",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/aBXu1mIeLaxihhgjdJq-aGAkkd6uwUo1PpRAC5MirENFsPQ8-J9PhmnibO9IrXHPavdhxY9WG58SQKMEtMue9PaiMgd4SIrf61s91i4kWHZhWJlb4ccpOZHWfLSHVgOLWEUl0s-jcYuOu-Jye2XLh6WpIn1xZp1E2eskEsHlwW9ICqzhtCvqT5pbW1_Be_8DNtW8qCWlY4PKuHoOcn-Af1y07uKCbUAgYc5ENWqtzjp21nT1rkWwZphvSrhHXLKiyWvKoRdWrpzB3_gNNBjiXu5Yo9XT8TEqOS-dw9XFNsk3x_t4axPcJuL3KcEK8OxBwtWbqjZDFbLopiLf_xoHew.jpg",
+          "thumbnail_path": "channels/badnews_85/media/cd4f0efb21455c48c8cc49a5.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "5"
+        },
+        {
+          "emoji": "💔",
+          "count": "2"
+        }
+      ],
+      "views_label": "17.4K",
+      "posted_at": "2026-12-10T15:53:14+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30901"
+    },
+    {
+      "id": "BadNews_85/30900",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "یادی کنیم از این پست ۴ سال قبل تسنیم :<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "یادی کنیم از این پست ۴ سال قبل تسنیم : @BadNews_85",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30900",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/mQfx755nI1tpwxAjOPa0cx3cViKIAF5eZv089N9jLPMArV4LydHOGw2l6dW-w4wnmhO1DgKH9UnZ8j8LTBZiGvj-kIpdOnVtm2MfOa5071kfC1Dl-KSQ7Rn9BacJyMXOhRdLp65uX8oCgU8KHo5Qf75f7EDvYe-iOeICLhDgXMF22tA5jWFCS8jeHwXtyb6NsD1RWxEpI5hDJlMKIFh9jTspnhQCP520r-1WB9_TXVbNZzpYBEwjYMK2N2iqLJyyXbrI65ENhxmHjvqNe4jzH5VlY1ysNEaoAzUTK2HLR9n8KdyUfTRuxj9eNS6MlVBKwJgQjx3ZnFwgv18rv9iiDg.jpg",
+          "thumbnail_path": "channels/badnews_85/media/aa5a63f6d9cec02b6cc92f07.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.7849999999999824
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "617"
+        },
+        {
+          "emoji": "💔",
+          "count": "18"
+        },
+        {
+          "emoji": "❤",
+          "count": "6"
+        },
+        {
+          "emoji": "🤯",
+          "count": "3"
+        },
+        {
+          "emoji": "😭",
+          "count": "2"
+        }
+      ],
+      "views_label": "17.8K",
+      "posted_at": "2026-12-10T14:47:01+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30900"
+    },
+    {
+      "id": "BadNews_85/30899",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>خدایا شکرت<br><br> جدیدا دخترا علاوه بر اینکه پسرارو وان نایت میکنن(بعد از رابطه ی یک شبه ولشون میکنن) بعد از اینکه با ی پسری حال کرد بین رفیقاشون پسره رو پاس کاری میکنن تا دوستاشونم با پسره حال کنن.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "🔴خدایا شکرت جدیدا دخترا علاوه بر اینکه پسرارو وان نایت میکنن(بعد از رابطه ی یک شبه ولشون میکنن) بعد از اینکه با ی پسری حال کرد بین رفیقاشون پسره رو پاس کاری میکنن تا دوستاشونم با پسره حال کنن. @BadNews_85",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/BadNews_85/30899",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/qUGPxcJePEBSwF4rMwVovg6_031gFIahsawlYadgXdzg1iFq6-J0_Ko7B7sd-jp_zhSjWwujb_rzB1KEHK1COI3nLiiBHdEpD1kdbbcm8yNnU9UhdI5E7zxC4ShtslUWAH96MAXUbipTOeXIWDWVelZG9zTejuE7MONkJZAe7an5n5-dNMoMQiwt2MBX18uYKQlJ9dZPkwtPHa2PO5Lmmiz-o9h8sFUFcSPGfu_URsUU4eVBagjtA2Q3bRKNkEPQXuJDmtlrdNpyxvsbqDVhsIGTpHbgjzzWZYS-WmAN0RW4pnGNYHSP52AXj_Lc3XEb0oJE4jqJ8XdIxvDWiDvhyA",
+          "thumbnail_path": "channels/badnews_85/media/7cbe4cb171cba1d19c1c5ad8.jpg",
+          "duration_label": "0:15",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "519"
+        },
+        {
+          "emoji": "💔",
+          "count": "49"
+        },
+        {
+          "emoji": "🤯",
+          "count": "38"
+        },
+        {
+          "emoji": "🥰",
+          "count": "31"
+        },
+        {
+          "emoji": "❤",
+          "count": "17"
+        },
+        {
+          "emoji": "🔥",
+          "count": "7"
+        },
+        {
+          "emoji": "👍",
+          "count": "6"
+        },
+        {
+          "emoji": "❤‍🔥",
+          "count": "5"
+        },
+        {
+          "emoji": "🍓",
+          "count": "2"
+        },
+        {
+          "emoji": "😭",
+          "count": "2"
+        }
+      ],
+      "views_label": "19K",
+      "posted_at": "2026-12-10T12:52:34+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30899"
+    },
+    {
+      "id": "BadNews_85/30898",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9882.png')\"><b>😂</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9882.png')\"><b>😂</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9882.png')\"><b>😂</b></i><br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "😂😂😂 @BadNews_85",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/BadNews_85/30898",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/c36rSx1zGt8wcEe2f5bjLCw4Z-kSjLqhLkIObFQLoZbRL24XxEDQWbtc_U3AKKbeLrnAdx-TXyQfingPfSTx0X3G6Wsj9UjebngceFa1adJZHef_p-iH-mynnNWlWrT6pJFp-P8YcccDqy0l5TT8Jtub10rs6vp69rvEbIc0wJGVE8WFpmNPm_WOj1TpdKcvvIR01pEcr9Y33g2f-lR0UUgC6Pn7qOKaPhMYObFgcw_DNoFtk2RY68j9lSahudoBHQFWnywbWUzG_PT74EFwuPzbhBm40voMHGeRRiYRXQB2s5DYjXYxkbU98IMg2pMAk2iDJKRRC1ykLwYwf5P1RQ.jpg",
+          "thumbnail_path": "channels/badnews_85/media/d9480a7636e763cd534ebc72.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "837"
+        },
+        {
+          "emoji": "👍",
+          "count": "39"
+        },
+        {
+          "emoji": "❤",
+          "count": "8"
+        },
+        {
+          "emoji": "🔥",
+          "count": "1"
+        },
+        {
+          "emoji": "🤯",
+          "count": "1"
+        }
+      ],
+      "views_label": "18.7K",
+      "posted_at": "2026-12-10T12:16:30+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30898"
+    },
+    {
+      "id": "BadNews_85/30897",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "این خیلی خوب بود مخصوصا نوحه‌ش<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9882.png')\"><b>😂</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F949E.png')\"><b>🔞</b></i><br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "این خیلی خوب بود مخصوصا نوحه‌ش😂🔞 @BadNews_85",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/BadNews_85/30897",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn1.telesco.pe/file/dojr0qG_901yUJ3mYTYCocZqtMzjP3WRCA29fUgLr1JMq5X8ZTouDMealfieEG6ItF5TtKTMyjyW-HIa5wk8G5F1P8-rR_6EeCRbgKbmPNg-DD4-Rk6fIYGNhCc138Eo9N9OeW8ffd3C1a0eEa_4Y3dP-pO5-esg3YicuPwcIUOzMzTdAd0mj1B_JnqZubRkJhWsyPG3ibwROIaOys1X9t6kNpSvodDodrn8DPnsh3WCIj0zqMOz_Q8UmIvCM1FdvMX-Ft3Axp-RMzsbYjk2B3K387-oNog3-_bCrZ2BtSWaA0okrhRk6UvGm4ATjJ-CZFS9WmN-nzDlJgNnwQidZQ",
+          "thumbnail_path": "channels/badnews_85/media/6b5927431054e0812d55f01d.jpg",
+          "duration_label": "0:57",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "303"
+        },
+        {
+          "emoji": "❤",
+          "count": "8"
+        },
+        {
+          "emoji": "💔",
+          "count": "4"
+        }
+      ],
+      "views_label": "18.9K",
+      "posted_at": "2026-12-10T11:17:31+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30897"
+    },
+    {
+      "id": "BadNews_85/30896",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "پر بازدیدترین کلیپ ۲۴ ساعت اخیر اینستاگرام فارسی : ممد بدوخ، بدوخ بدوخ.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "پر بازدیدترین کلیپ ۲۴ ساعت اخیر اینستاگرام فارسی : ممد بدوخ، بدوخ بدوخ. @BadNews_85",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/BadNews_85/30896",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/UC2qQfFy06Bv7jxJR6MrejUuZ7ToYQrbt6xC3AmTBfllWgrfdCOS3V7KFvuwY86DVvvgzxBjb23chhfwD8bJl_D3vwF4WuFpbhE5orLoCEJ5npaD2X2FdkEwHNmV_Az3Kuw3jGRZ4FeAAMnxYiOg-2vAQFad9MKaRFquy5_TDstL-YmKiv-amb77R7g2mK1SLyFkv6w9F04NEEZ5kOHKxlXXceigKfFNIADAy2E-fFEuamJzzZLdgCHzAeKSy-5sXA_-AVrgN9ZTnJBv1pDcGdu91t3yBsRs4eW9ImhYViXZJvlud0sLP8J_XMHYVZ_Hx5RhywgAWZG5h3xZK6jHEA",
+          "thumbnail_path": "channels/badnews_85/media/4853f3a77f4cb00657eb095a.jpg",
+          "duration_label": "0:17",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "405"
+        },
+        {
+          "emoji": "❤",
+          "count": "71"
+        },
+        {
+          "emoji": "🥰",
+          "count": "17"
+        },
+        {
+          "emoji": "😭",
+          "count": "10"
+        }
+      ],
+      "views_label": "19.9K",
+      "posted_at": "2026-12-10T10:14:27+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30896"
+    },
+    {
+      "id": "BadNews_85/30894",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/toAa_bnfhtpi5WDw98gUln6pWPO94rHS72TXTt58CcAciqCYS2yNdhOxMbdgdaxZWDdNOIEmC-1fWSVqUqrAEAJIEm-FKySuKaDs_IzvrFY0aHU6AplT75bz9i6GyU2M5YTuGsackdvV3Dr3Az20p0iDha-1wLGHrdmnTiGXLCy6FHZ2f6wj62fw58Or3Q_WdnphdBhs4E-1M21KtZtnV_bShg1mH9xxC0HafNo4A1Nqht_alX3SCxIAzdQOWY0vYE3hhs3fYkjONGbdiudQfHnZKwv89NfgR-6XnRmmyT9xwjpFMDXDDvFVnP7Pn74ESlYWHBXLxSRntyW-8MFaMQ.jpg",
+      "author_photo_path": "channels/badnews_85/media/bd47a3e1a6c693ed94f20f5b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> اولین فیلم از دعوای نماینده های مجلس که باعث تعطیلی مجلس شد، یکیشون میگه ثابتی شرف نداره اون یکی داد میزنه ساکت شو ک*صکش.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "🔴 اولین فیلم از دعوای نماینده های مجلس که باعث تعطیلی مجلس شد، یکیشون میگه ثابتی شرف نداره اون یکی داد میزنه ساکت شو ک*صکش. @BadNews_85",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/BadNews_85/30894",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn1.telesco.pe/file/T3Uf7GAs7WJJL5a97em_ycP5qbVERvCAfkz74IeiJ3tjIvFRPQwiBsq217W86bAMBtfZ--S_oWOY_bk3rcOYYz0LzFKHgOR_CjMPjIE6L7daNpN6ja4BHXeKchNqBOy9Ll1ZPmTM8OAHs-SxRXXuynFrpoZjySGQWh_rUrLtiNxi8t7DlZL4d9NcpE_apmO6QcmHTv7gM229v5FBQXXr-BZyAFkO1z1BZkUjg-Zg727GSAjCGmg84Z8SsJDzD-14lGZuaZagPPBXZj715nAaUXsoFDVXtclRJnzzspo8hLZ9VHzfAc70vuooGOznsT77qTHoEcIsGMbEvmSGolFclA",
+          "thumbnail_path": "channels/badnews_85/media/909530651eedf283ec07a823.jpg",
+          "duration_label": "1:01",
+          "aspect_ratio": 1.7703703703703568
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "440"
+        },
+        {
+          "emoji": "🤯",
+          "count": "12"
+        },
+        {
+          "emoji": "❤",
+          "count": "9"
+        }
+      ],
+      "views_label": "20.1K",
+      "posted_at": "2026-12-10T09:18:30+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/30894"
+    },
     {
       "id": "BadNews_85/30893",
       "author_name": "BadNews85 | بدنیوز",
@@ -3808,846 +4616,6 @@
       "posted_at": "2026-12-05T07:35:46+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/30797"
-    },
-    {
-      "id": "BadNews_85/30796",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/aAysGHSeX_Fy0CoZjTYckPmIF33XGaWEy8PfcS-weyeYdOoB_-8qu34M9OBUBQCln5zfHCgODpMS6LTEYPQ7oHwsDmu1iEyV4-7pHYh9OdC6M0_uad3dryNXjYVLygZiNBuszSOh6HEekRO554oNMir-lfv4W6OmOAEFUfFppqvRiZiNchl4qFlwj-oNqjSUAlhcDjschQ1eROsWRFoaWx6OsvTkkETk0Z1_cGHa1rrHAUCafzHirwnbcq3HsH4Gu2DWf409SZDgPbur3imMzETzhlDsZXF9O4-xdjFUjv0zBzZMrUe9qx2xPLjeN7NPlLONOL_ubSJdNgLzPPy4HA.jpg",
-      "author_photo_path": "channels/badnews_85/media/5671312a29f8f37eb702484a.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>اوضاع خیلی خیته دیگه.<br><br>دخترا جدیدا دارن پسرا رو دستمالی میکنن تو خیابون ها و فیلم میگیرن.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
-      "plain_text": "🔴اوضاع خیلی خیته دیگه. دخترا جدیدا دارن پسرا رو دستمالی میکنن تو خیابون ها و فیلم میگیرن. @BadNews_85",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/BadNews_85/30796",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/BPAXHwjQo_fr0jvhLLlz2YtJeXXk_RPFkyQk4qEeMRVT11yPqlZtKAIKY86E_gVFQr_QF1OY5Bov7bbreDqZVJCQuda18IVyCZ5YxSyhIpMcqeGemzQJN8RlbpWfCr_zBEpAG53e0UkLse1BIQeheHkxoQObdmt0maU94O1Zvpmrx8ll3Ru-y-UZ73s1gJmk9lqd0OuvjWZsrpkNzjqHflyYvNrkvSTSBDXU_WsFH6l0X5eX5Y2PHHA37wLkqp2cPhsjEtBf675rK_2ZeJXErNnLLRhpuTo_q4P5cyLhj4qF5CahUgK5IwDWHRyPQJTyOyHYW-eF9UFxCDUoBEePlA",
-          "thumbnail_path": "channels/badnews_85/media/d86cb713022e4409d59ce3cd.jpg",
-          "duration_label": "0:09",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "504"
-        },
-        {
-          "emoji": "🤯",
-          "count": "79"
-        },
-        {
-          "emoji": "🔥",
-          "count": "38"
-        },
-        {
-          "emoji": "🍓",
-          "count": "14"
-        },
-        {
-          "emoji": "❤",
-          "count": "7"
-        },
-        {
-          "emoji": "👍",
-          "count": "7"
-        },
-        {
-          "emoji": "💔",
-          "count": "6"
-        },
-        {
-          "emoji": "😭",
-          "count": "1"
-        }
-      ],
-      "views_label": "26.6K",
-      "posted_at": "2026-12-04T21:51:22+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30796"
-    },
-    {
-      "id": "BadNews_85/30795",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/aAysGHSeX_Fy0CoZjTYckPmIF33XGaWEy8PfcS-weyeYdOoB_-8qu34M9OBUBQCln5zfHCgODpMS6LTEYPQ7oHwsDmu1iEyV4-7pHYh9OdC6M0_uad3dryNXjYVLygZiNBuszSOh6HEekRO554oNMir-lfv4W6OmOAEFUfFppqvRiZiNchl4qFlwj-oNqjSUAlhcDjschQ1eROsWRFoaWx6OsvTkkETk0Z1_cGHa1rrHAUCafzHirwnbcq3HsH4Gu2DWf409SZDgPbur3imMzETzhlDsZXF9O4-xdjFUjv0zBzZMrUe9qx2xPLjeN7NPlLONOL_ubSJdNgLzPPy4HA.jpg",
-      "author_photo_path": "channels/badnews_85/media/5671312a29f8f37eb702484a.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> مدارس کل ایران برای فردا و بعضیا هم برای پس فردا غیر حضوری شدن به جز اصفهان و کرمان تهران هم فقط مدارس ابتدایی غیرحضوری شده خلاصه کرمان و اصفهان روشون آنتی ویروس نصبه با خیال راحت برید مدرسه. <br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
-      "plain_text": "🔴 مدارس کل ایران برای فردا و بعضیا هم برای پس فردا غیر حضوری شدن به جز اصفهان و کرمان تهران هم فقط مدارس ابتدایی غیرحضوری شده خلاصه کرمان و اصفهان روشون آنتی ویروس نصبه با خیال راحت برید مدرسه. @BadNews_85",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "445"
-        },
-        {
-          "emoji": "💔",
-          "count": "62"
-        },
-        {
-          "emoji": "❤",
-          "count": "14"
-        },
-        {
-          "emoji": "😭",
-          "count": "7"
-        },
-        {
-          "emoji": "👍",
-          "count": "2"
-        }
-      ],
-      "views_label": "26.3K",
-      "posted_at": "2026-12-04T21:30:29+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30795"
-    },
-    {
-      "id": "BadNews_85/30792",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/aAysGHSeX_Fy0CoZjTYckPmIF33XGaWEy8PfcS-weyeYdOoB_-8qu34M9OBUBQCln5zfHCgODpMS6LTEYPQ7oHwsDmu1iEyV4-7pHYh9OdC6M0_uad3dryNXjYVLygZiNBuszSOh6HEekRO554oNMir-lfv4W6OmOAEFUfFppqvRiZiNchl4qFlwj-oNqjSUAlhcDjschQ1eROsWRFoaWx6OsvTkkETk0Z1_cGHa1rrHAUCafzHirwnbcq3HsH4Gu2DWf409SZDgPbur3imMzETzhlDsZXF9O4-xdjFUjv0zBzZMrUe9qx2xPLjeN7NPlLONOL_ubSJdNgLzPPy4HA.jpg",
-      "author_photo_path": "channels/badnews_85/media/5671312a29f8f37eb702484a.jpg",
-      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> تصاویر وایرال شده از بازیکن دفاع وسط تیم فوتبال بانوان ملوان :<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a></div>",
-      "plain_text": "🔴 تصاویر وایرال شده از بازیکن دفاع وسط تیم فوتبال بانوان ملوان : @BadNews_85",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30792?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/NCWORXCrI7sZpowGwu5X7wF6Euk3Nm4MkCzNn0Sw5b5mZhjKvsjNn1GljhhNwk0vqBOCRumBj6bP3t1z--QgLcJyjxXdbv_mgeIodNzOzbe5YCBJYyH-Hxfpr5zxqwV_xQkq7cDJdtVUwGqwUMgZx62It1Deffa30b4h4kXDyMo44jUw0vZYKt3MyE9aApNTANnqPk8KV676QNS-UGutAEHVnhZpuN8I8TLmpTLQARmPRFwY8Gt8zp0RjQ8o7npEweJAo4SohVwfAlUzD4twRi2RIeIV0lXf35zoxFaI91AXKaon70-tiKm7hogQdxF35tnUDM5PmrJXqsPfsTPOFQ.jpg",
-          "thumbnail_path": "channels/badnews_85/media/f857337b69161ff49693b17a.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.935
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30793?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/mBmaL5aWo1jd5bhzjj9wR5zDYQemBSH_EpTU5GF31yrz6S1kVdYArHOZaqMSITSAZRDpA2qEN9GSb2Mpb_bdl3PXMdlrxTvnUB3ECQrN0DOpd-sg4bOnJz8A0Ouwaiu_SCCTJkRe5QWmv2EnedkDTb3jIUdKGtpYB7knQDsJMXaOfW1mjhtfkAtKhQ077JzpEV9sPePgRKDLJhPasiV96WtBNgd8o6ZBXxXq_GvypgyMcyiNIYTiYI7yVTlCORdAwYvtzdmebPS9dE_d4rEwPcJZwvD5QaoTtwvQlnxph9QLBzI5T0ozz1oWIqU5wJOdeirxYG3cUltnTfIa5pwCdw.jpg",
-          "thumbnail_path": "channels/badnews_85/media/6021a3fab91160d5119da8ba.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30794?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/Oq5Y7jzs9wVEiRE94cqaz7ewJIaIXpdSK4C3MsAD5Vye3SWdFR5DIAYRnn2L9Ztw7vwjix1leRRRm7nSJL_2kfXE0zIKxNyJWA5ToN5fTvMIti37Jpg7iYzJa7LO8TJxY7vIP2L1upLlKBWjWyEDTargps4eRldhkbTsFV1LyZIZ8FvRHQSfUZXXCBVab668bwRu6qA0yStq-3sF2eZIrO_2R4OVly6zO8l0QgWuZ8vPYnPmMslNEGtjj9gGllaLTTc4FH6fnVR51jrfURTyt5aM7Ehr2TRNxg8xjXxjnjgNpcboBDAkHqo3dC-R0X9t8zzfKLoPXgGI3IKHeC3zQg.jpg",
-          "thumbnail_path": "channels/badnews_85/media/ade522f9e59428e597b95717.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.0062893081761
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "439"
-        },
-        {
-          "emoji": "❤",
-          "count": "176"
-        },
-        {
-          "emoji": "❤‍🔥",
-          "count": "41"
-        },
-        {
-          "emoji": "🍓",
-          "count": "26"
-        },
-        {
-          "emoji": "🤯",
-          "count": "11"
-        },
-        {
-          "emoji": "👍",
-          "count": "3"
-        },
-        {
-          "emoji": "🥰",
-          "count": "3"
-        }
-      ],
-      "views_label": "25.5K",
-      "posted_at": "2026-12-04T21:10:40+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30792"
-    },
-    {
-      "id": "BadNews_85/30791",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "<tg-emoji emoji-id=\"6039496463749223185\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F988E.png')\"><b>😎</b></i></tg-emoji> <b>۱۰۰,۰۰۰,۰۰۰ تومان!</b> <tg-emoji emoji-id=\"5785281906459283269\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E81.png')\"><b>🎁</b></i></tg-emoji><tg-emoji emoji-id=\"6039646800489485119\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FABB0.png')\"><b>🫰</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"5990147899403539264\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92B0.png')\"><b>💰</b></i></tg-emoji>فقط با یک ثبت‌نام ساده در <b>BerryBet</b> می‌تونی وارد این آفر بشی! <tg-emoji emoji-id=\"5990147899403539264\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92B0.png')\"><b>💰</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"6034905633336070030\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <b>شرط رایگان دریافت کن</b><br><br><tg-emoji emoji-id=\"5816404077004722294\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92AF.png')\"><b>💯</b></i></tg-emoji> کد طرح تشویقی: <b>888</b><br><br><tg-emoji emoji-id=\"5816492162488995555\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92B8.png')\"><b>💸</b></i></tg-emoji> شانس برد تا <tg-emoji emoji-id=\"5460911184398011267\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A2.png')\"><b>🔢</b></i></tg-emoji><tg-emoji emoji-id=\"5460911184398011267\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A2.png')\"><b>🔢</b></i></tg-emoji><tg-emoji emoji-id=\"5460680733632777366\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A2.png')\"><b>🔢</b></i></tg-emoji><b> میلیون تومان</b><tg-emoji emoji-id=\"5863988157116060148\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92B8.png')\"><b>💸</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"5292201643490694728\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9594.png')\"><b>🕔</b></i></tg-emoji> همین حالا ثبت‌نام کن<br>13<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F85B0.png')\"><b>🅰</b></i><br><tg-emoji emoji-id=\"5080392114357928526\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9B92.png')\"><b>🛒</b></i></tg-emoji> ورود به سایت <tg-emoji emoji-id=\"5936151695112278046\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i></tg-emoji><br><tg-emoji emoji-id=\"5863720988675412635\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106\" target=\"_blank\" rel=\"noopener\">https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106</a><br><br><tg-emoji emoji-id=\"5363943823720333444\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA1.png')\"><b>⚡️</b></i></tg-emoji> کانال رسمی ما در تلگرام <tg-emoji emoji-id=\"5936151695112278046\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i></tg-emoji><br><tg-emoji emoji-id=\"5863720988675412635\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://t.me/BerryBetOfficial\" target=\"_blank\" rel=\"noopener\">https://t.me/BerryBetOfficial</a>",
-      "plain_text": "😎 ۱۰۰,۰۰۰,۰۰۰ تومان! 🎁🫰 💰فقط با یک ثبت‌نام ساده در BerryBet می‌تونی وارد این آفر بشی! 💰 ✅ شرط رایگان دریافت کن 💯 کد طرح تشویقی: 888 💸 شانس برد تا 🔢🔢🔢 میلیون تومان💸 🕔 همین حالا ثبت‌نام کن 13🅰 🛒 ورود به سایت 👇 ✅ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106 ⚡️ کانال رسمی ما در تلگرام 👇 ✅ https://t.me/BerryBetOfficial",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30791",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/RCjEkUe1ezL-mEWX0MdMl8Zl_KUfK1b3MBmhvqVBtWPitH0fBP2rxwp9l8rnWJbXQw-sRhdbu2iNK4l1uJ2mOW3ov-DlHc9Ydz-hQq5YrDmVj3yFuwL73hj0lKRbNwda1F8beAaHARSn6mU1ZfoiWz49zi9TKmk5XQaw99BJBfeQWMiSMrzBrofvmOYEuuOX0hcszAUkGOejEAQ-XG81lwCB0S2JrpFRaHx56TH4UpLBM7J9oGeNFs_DomvEE2vjR7g-v2TGIjx-myz3HYt8kll5iln3XIUlInelaVHp63oebRZhJyiXBNw1SbWGUOK2Yr5VcLKO5uv99joP-RL-QA.jpg",
-          "thumbnail_path": "channels/badnews_85/media/f9f354c555bdee78033392a2.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "6"
-        },
-        {
-          "emoji": "😭",
-          "count": "2"
-        }
-      ],
-      "views_label": "20.7K",
-      "posted_at": "2026-12-04T21:10:37+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30791"
-    },
-    {
-      "id": "BadNews_85/30790",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "طرف فهمیده شوهرش داره بهش خیانت میکنه ولی با یه زن نه با یه مرد دیگه.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
-      "plain_text": "طرف فهمیده شوهرش داره بهش خیانت میکنه ولی با یه زن نه با یه مرد دیگه. @BadNews_85",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30790",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/OxVCAEGlhheA1DQDhK0qa10pIdR4az631GYqoewxjyorGYypXQTYEEWU_Nd-XYnDHfSlUii4XV42F8ubanMKlo3QPBnfeJ4S1AJSAk0R04kMBjxft5WLFIyZpPCrfOZvA5pu7etEHLm-Cn5Lose1DOv4Fnag-4ZNGoBr253HevltivUujbzjpua4tZV4RrXa4bf0CbsWPCU1f_vw4cPkm5KIQYMVXeioQO_9vW3zl-KF9jIfMbeZy4Av8AusahWK_Pw86p1L9td_zWGZpBnSDmBTeZrDXO6yFnt3XgYqIc2BlVXQrZAT_0Jy7p2eUIPP2KNgFXTfZSjgSd3gylERug.jpg",
-          "thumbnail_path": "channels/badnews_85/media/677e4f9afc04da11e382e7cc.jpg",
-          "duration_label": null,
-          "aspect_ratio": 2.1447721179624666
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "694"
-        },
-        {
-          "emoji": "🤯",
-          "count": "116"
-        },
-        {
-          "emoji": "💔",
-          "count": "20"
-        },
-        {
-          "emoji": "❤",
-          "count": "8"
-        },
-        {
-          "emoji": "👍",
-          "count": "2"
-        },
-        {
-          "emoji": "🔥",
-          "count": "2"
-        }
-      ],
-      "views_label": "21K",
-      "posted_at": "2026-12-04T20:43:43+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30790"
-    },
-    {
-      "id": "BadNews_85/30789",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "دختره دوست پسرش باهاش نرفته مهمونی؛ اینم یکی از رفیق های معمولی پسرش رو جایگزین کرده و با خودش برده مهمونی.<br><br>+من نمیخوام قضاوت کنم ولی دیگه این چیزا تو آمریکا هم قفله.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
-      "plain_text": "دختره دوست پسرش باهاش نرفته مهمونی؛ اینم یکی از رفیق های معمولی پسرش رو جایگزین کرده و با خودش برده مهمونی. +من نمیخوام قضاوت کنم ولی دیگه این چیزا تو آمریکا هم قفله. @BadNews_85",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/BadNews_85/30789",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/aBR6Y1pRDvLPEYnbWMU1GnJkvhmQcZpaIRkzJvuL7XyxCW8IQOhetNbcLLQOe0QuF5gkhfcc_A-ESMicS11roTzyuHdosF9SSmzovEaWlwkdT8_Tvc7eqeBj_khYzmT7l88_VfTwrSCp7r5NEJhm6Szp5irq4sXDAsdSp09NO3KWov-CZxb_7dR_ojTzduTDJtbHrj566tArrpT43xvYJvP2SzNCZvt2GEp8Tqn_N0wrqzhELj7GAW1tui4NA52S4TarG9dqGCtGfAmFKpsUZL5jJnResrgt9wsVKz-uiW-wXGfbdy4cAiKquDcjMZpCCdvcMR2YbuAA84gyWdR39w",
-          "thumbnail_path": "channels/badnews_85/media/7b46dfb6713327d6b15ed11a.jpg",
-          "duration_label": "0:15",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "294"
-        },
-        {
-          "emoji": "💔",
-          "count": "75"
-        },
-        {
-          "emoji": "🤯",
-          "count": "60"
-        },
-        {
-          "emoji": "👍",
-          "count": "17"
-        },
-        {
-          "emoji": "❤",
-          "count": "9"
-        },
-        {
-          "emoji": "🥰",
-          "count": "3"
-        }
-      ],
-      "views_label": "22.1K",
-      "posted_at": "2026-12-04T20:03:31+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30789"
-    },
-    {
-      "id": "BadNews_85/30788",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>توییت یکی از اعضای کادر درمان بیمارستان :<br><br>یه دختر دهه نودی اومده پیش ما و میگه من همزمان با ۳ تا پسر رابطه داشتم آیا راهی هست که ببینم کدومشون <tg-spoiler>پردمو پاره کرده یا آب منی</tg-spoiler> کدومشون <tg-spoiler>وارد واژنم شده</tg-spoiler> تا بفهمم پدر بچم قراره کدوم یکی باشه.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
-      "plain_text": "🔴توییت یکی از اعضای کادر درمان بیمارستان : یه دختر دهه نودی اومده پیش ما و میگه من همزمان با ۳ تا پسر رابطه داشتم آیا راهی هست که ببینم کدومشون پردمو پاره کرده یا آب منی کدومشون وارد واژنم شده تا بفهمم پدر بچم قراره کدوم یکی باشه. @BadNews_85",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30788",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/SNrjxTZKnwTCGHDtEP4FUZvIjpg2K1_G_pQNPvwy3u4UqvpZ7nNBSVFH0KCt5bcE0EMBHhuOXi_DPS9tazf_FaEjIuuSgiD767xuULepjk43AgUyABKJzXtZrDWMM8KAp8O5PdVCEqxM1-5gs9cjlULwj_tsKJzfV6DTfb0HR6jOtaYRXGrAbW29sFoRHA91OkIJkeNbpq4Hzx4sYGCMv75CCsGevgcUr6kCde6J8ZUvJ0IRhL3Ozcxm19YJ-ndU2fZqH-lr31H82o9T0ZX5RiKZWyyYC_6n9z35O-CcmO5y9PIvcYWNyqfWESJG06a3O_pfNofR0Egat_SO0AhqlQ.jpg",
-          "thumbnail_path": "channels/badnews_85/media/f02c77f1fea6be3b218327fc.jpg",
-          "duration_label": null,
-          "aspect_ratio": 2.099737532808399
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤯",
-          "count": "806"
-        },
-        {
-          "emoji": "🤣",
-          "count": "70"
-        },
-        {
-          "emoji": "💔",
-          "count": "36"
-        },
-        {
-          "emoji": "❤",
-          "count": "11"
-        },
-        {
-          "emoji": "🍓",
-          "count": "2"
-        },
-        {
-          "emoji": "😭",
-          "count": "2"
-        },
-        {
-          "emoji": "❤‍🔥",
-          "count": "1"
-        }
-      ],
-      "views_label": "22K",
-      "posted_at": "2026-12-04T19:59:08+00:00",
-      "edited": true,
-      "permalink": "https://t.me/BadNews_85/30788"
-    },
-    {
-      "id": "BadNews_85/30787",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "جدید از بانو لانا دل ری محبوب دلها شراب ناب شیراز.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
-      "plain_text": "جدید از بانو لانا دل ری محبوب دلها شراب ناب شیراز. @BadNews_85",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30787",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/Dmg2_GeR7FwzgBV0RQitgA-4pYuVdf2nybO-_u0jiKgaOSApwlpd4qCnnmKwYO8zqJObGYEdRCW_lW44n9q3lkCwXxt8Wj5jx5SX8HAdmxJorC_KronhtirYYQxwbjIglW4KKn0LnWD_I6-HlWxdZrzTPMY0MtyvfOGxiGgpySTlkddwO3ttoEzJVy86uS47ij7QVghcTMnzuSLm7bCdMbAYIQHTobtN9TFlK_YOe4_OqRILtbrflrPvxHS0h5bSAD0BSRr-ob7A6szitfXBoqLlmzi7y--ORUz-yUnONBEcDttZy7JM8qLSRgzX9wHIGk4Jya0mRMwo_SWsPVBf8g.jpg",
-          "thumbnail_path": "channels/badnews_85/media/675e52b77f2041ca3c8de644.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.9050000000000062
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤯",
-          "count": "226"
-        },
-        {
-          "emoji": "🤣",
-          "count": "59"
-        },
-        {
-          "emoji": "❤‍🔥",
-          "count": "43"
-        },
-        {
-          "emoji": "❤",
-          "count": "22"
-        }
-      ],
-      "views_label": "21.4K",
-      "posted_at": "2026-12-04T19:46:06+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30787"
-    },
-    {
-      "id": "BadNews_85/30786",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> اینقدر ملت گفتن چقدر تلگرام عالیه و سرعتش فوق العادست که تلگرام چشم خورد و دچار اختلال جهانی و باگای مختلف شده.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
-      "plain_text": "🔴 اینقدر ملت گفتن چقدر تلگرام عالیه و سرعتش فوق العادست که تلگرام چشم خورد و دچار اختلال جهانی و باگای مختلف شده. @BadNews_85",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "516"
-        },
-        {
-          "emoji": "👍",
-          "count": "89"
-        },
-        {
-          "emoji": "💔",
-          "count": "32"
-        },
-        {
-          "emoji": "❤",
-          "count": "3"
-        },
-        {
-          "emoji": "🍓",
-          "count": "1"
-        }
-      ],
-      "views_label": "22.6K",
-      "posted_at": "2026-12-04T18:56:07+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30786"
-    },
-    {
-      "id": "BadNews_85/30785",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "اگه‌همیشه دغدغه داشتید با ۱۵ میلیاردتون چی می‌تونید بخرید این ویدیو ببینید تا دغدغه شما کلا رفع بشه.<br><br>+کاپشن با پوست شتر ۱۳ میلیارد تومن... خود شتر فکر نکنم انقدر قیمتش باشه!<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
-      "plain_text": "اگه‌همیشه دغدغه داشتید با ۱۵ میلیاردتون چی می‌تونید بخرید این ویدیو ببینید تا دغدغه شما کلا رفع بشه. +کاپشن با پوست شتر ۱۳ میلیارد تومن... خود شتر فکر نکنم انقدر قیمتش باشه! @BadNews_85",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/BadNews_85/30785",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/o07qzG1T1yGQyYMZLXi9acfmvRsf6DaKNsc1TMKAWLtVRSx1DbDjTmNQoYv6x9ZgXzaKAIZOI8L_imNdBkJ6WOQt4ptJHaIfBK9ak_pKAwdk1UM5ZyvXLYx95VuADNNkLJWnRm4JoUWQiHGw26p5ebMRBaSc7XR71QLktJSI8veyLsU3w2DaowgNdf1N9x8uPFvS1tNXTJ5B5KIvyc-Zn0czMXwp6Wxsqc3AkmsVunCrnYmf5-Ix3QF3VGFSVv2EgKXgD8rq_Uk5-Xok8ju5ZFKjpkK606octMRlHuHXoL9Zo_DvUvaUWdJy7JR3CJi3YyGuWluoavd-cxsib2b10A",
-          "thumbnail_path": "channels/badnews_85/media/d23396cc67cd2a01f724a770.jpg",
-          "duration_label": "0:34",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "447"
-        },
-        {
-          "emoji": "💔",
-          "count": "49"
-        },
-        {
-          "emoji": "🤯",
-          "count": "25"
-        },
-        {
-          "emoji": "❤",
-          "count": "8"
-        }
-      ],
-      "views_label": "24.2K",
-      "posted_at": "2026-12-04T18:21:15+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30785"
-    },
-    {
-      "id": "BadNews_85/30783",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>یه سری از گیمرها موفق شدن باگ‌های بازی GTA6 رو پیدا کنن و لوسیا رو بطور کامل لخت کنن که حتی علاوه بر <tg-spoiler>ممه‌هاش</tg-spoiler>، به پایین تنه اش هم رحم نکردن اونم لخت کردن!!  دریافت ویدیو بدون سانسور پارت اول <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F949E.png')\"><b>🔞</b></i>  دریافت ویدیو پارت دوم +۲۵ <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i>  @BadNews_85",
-      "plain_text": "🔴یه سری از گیمرها موفق شدن باگ‌های بازی GTA6 رو پیدا کنن و لوسیا رو بطور کامل لخت کنن که حتی علاوه بر ممه‌هاش، به پایین تنه اش هم رحم نکردن اونم لخت کردن!! دریافت ویدیو بدون سانسور پارت اول 🔞 دریافت ویدیو پارت دوم +۲۵ ⚠️ @BadNews_85",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30783?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/GahNuioMLuhEM_IEsoZeecmfYi6hID1hNJ7mc1jHj-J-OWalTWVsVeNQ_09z_Z_0Vo7pptme8VRrHZMZy3NVxB216X5ZKKpkNpUGgRL9y-JglA9z_Clk_vRvEnmQnxBzzCtkXDXsQyierbhdDqzXadOVi7UXcsUVyGSI_mbDZgaI-LgvYh0WsiY599CkHlF-NbGafV2a40h1DWAr0xjHJc_uRBIr5ipgR66urOmeRbd0Xe-Rng_X8iVjfDp9LtZCL4113m3SahSahK5OEZIL_Simo5HXhz9d-XgyiCMCnJnrWs8UvFtrYbZX7xIOlr90ZSRsDMCQNWLhnbSm-k2laA.jpg",
-          "thumbnail_path": "channels/badnews_85/media/527459aa8704a0ce06ce5efb.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30784?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/vy8e4BdHSDLILmaqxPkdUgvZEFE_ryZnW7NR5cDT3EOPbIVFxuY3-cy71-3-9aN-0n0w8h0DTMYCJt1sg-ldoDa9KTbsQea8p4uSUuNNhAAzVnO836YEiFnQsRDuY7gWeCyvsH9wUFrYcEKRXYN3iq7ny_MuXtkeqGKLpBpeKou141Ts2N5pkff6AxJz6SsGh-0bWBD590_-ZVzBp0pg1CBaFhDQlPKWKKCiJ3WNHJhjVhHFGM7xT5RQhKTKxVAdmqL0d5XDL6bOlpwmLplyXspEKlJGJOOMrWX40bXMZu_zH5wTjjc-1USqwIpPeQWokUelHF91GXDjtcn3SxyPSQ.jpg",
-          "thumbnail_path": "channels/badnews_85/media/73cfcdcd4e905d9e61882225.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤯",
-          "count": "390"
-        },
-        {
-          "emoji": "❤",
-          "count": "27"
-        },
-        {
-          "emoji": "🔥",
-          "count": "13"
-        },
-        {
-          "emoji": "🤣",
-          "count": "5"
-        },
-        {
-          "emoji": "👍",
-          "count": "4"
-        }
-      ],
-      "views_label": "20.5K",
-      "posted_at": "2026-12-04T17:20:10+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30783"
-    },
-    {
-      "id": "BadNews_85/30782",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "خب خداروشکر من جزو کنسل شدگانم.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
-      "plain_text": "خب خداروشکر من جزو کنسل شدگانم. @BadNews_85",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/BadNews_85/30782",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/O6AU8A2gXkUOH4QoE_ZclFdREkQKOWrof9TrfpCWWcF6QmW31JVyUPTHmCt2NQsN1TeldkvuhEUToAXR1Lsf8gIf5U1P7sVe8hiyzkTycUorUhAMMRTghhzeucEz42RCFYlEpw3jbJotJkZbbMozcF-UJViwBGuq-tnPCVYl5MAQ6Ro83RAXXAbE-IClvXetsXW7u5dMyHZ323lTZNLHaB4Rz9qZ9k4FZ2zDmtEWR59s-7jrVgSyNlqHPwU1XiriAX-4eJoWua-Xs1UpCBPuWLXB1RHPdTCpVZ-AqnMHx39b3ka1ag9AOECsYwOZi1eBGFueoRNnJw_NBNlHinDg9w",
-          "thumbnail_path": "channels/badnews_85/media/4f488d7994ccfd54018ede1c.jpg",
-          "duration_label": "0:21",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "380"
-        },
-        {
-          "emoji": "🤯",
-          "count": "46"
-        },
-        {
-          "emoji": "👍",
-          "count": "6"
-        },
-        {
-          "emoji": "🥰",
-          "count": "3"
-        },
-        {
-          "emoji": "❤",
-          "count": "2"
-        },
-        {
-          "emoji": "🔥",
-          "count": "1"
-        },
-        {
-          "emoji": "💔",
-          "count": "1"
-        }
-      ],
-      "views_label": "20.6K",
-      "posted_at": "2026-12-04T16:38:47+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30782"
-    },
-    {
-      "id": "BadNews_85/30781",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5431684984215714400\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A5.png')\"><b>🔥</b></i></tg-emoji><b><tg-emoji emoji-id=\"5406620426954616904\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8F86.png')\"><b>🏆</b></i></tg-emoji></b><b> یک گل جلو بیفت، برنده شو!</b><br><br><tg-emoji emoji-id=\"5913539113205633787\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29891.png')\"><b>☑️</b></i></tg-emoji> با قابلیت جدید <b>«یک گل جلو»</b> در بری بت، لازم نیست تا سوت پایان منتظر بمونی!<br><br><tg-emoji emoji-id=\"5863761034950481030\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA7AD.png')\"><b>🧭</b></i></tg-emoji><tg-emoji emoji-id=\"5863894806001881819\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8697.png')\"><b>🆗</b></i></tg-emoji> کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده می‌شه! <tg-emoji emoji-id=\"5872738564571140946\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F949D.png')\"><b>🔝</b></i></tg-emoji><br><br><tg-emoji emoji-id=\"5834754878827663636\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F918D.png')\"><b>👍</b></i></tg-emoji><tg-emoji emoji-id=\"5836685831699435996\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A5.png')\"><b>🔥</b></i></tg-emoji> از لیگ برتر انگلیس تا لالیگا، سری آ و لیگ قهرمانان اروپا؛ هیجان برد زودهنگام رو تجربه کن!<br><br><tg-emoji emoji-id=\"5785281906459283269\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8E81.png')\"><b>🎁</b></i></tg-emoji> <b>بری بت؛ یک گل تا برد فاصله داری!</b><br><br><tg-emoji emoji-id=\"6016938887488737413\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8C90.png')\"><b>🌐</b></i></tg-emoji> ورود به سایت <tg-emoji emoji-id=\"5301038027601098171\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i></tg-emoji><br><tg-emoji emoji-id=\"5469641199348363998\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AD90.png')\"><b>⭐️</b></i></tg-emoji>  <a href=\"https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106\" target=\"_blank\" rel=\"noopener\">https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106</a><br><br><tg-emoji emoji-id=\"6017187377116614559\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8C90.png')\"><b>🌐</b></i></tg-emoji> کانال رسمی ما در تلگرام <tg-emoji emoji-id=\"5301038027601098171\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9187.png')\"><b>👇</b></i></tg-emoji><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F85B0.png')\"><b>🅰</b></i>g13<br><tg-emoji emoji-id=\"5469641199348363998\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AD90.png')\"><b>⭐️</b></i></tg-emoji> <a href=\"https://t.me/BerryBetOfficial\" target=\"_blank\" rel=\"noopener\">https://t.me/BerryBetOfficial</a>",
-      "plain_text": "🔥🏆 یک گل جلو بیفت، برنده شو! ☑️ با قابلیت جدید «یک گل جلو» در بری بت، لازم نیست تا سوت پایان منتظر بمونی! 🧭🆗 کافیه روی بازی‌های فوتبال لیگ‌های منتخب، قبل از شروع مسابقه شرط تکی یا میکس ببندی. اگه تیم انتخابی‌ات حتی برای یک لحظه یک گل جلو بیفته، شرطت برنده می‌شه! 🔝 👍🔥 از لیگ برتر انگلیس تا لالیگا، سری آ و لیگ قهرمانان اروپا؛ هیجان برد زودهنگام رو تجربه کن! 🎁 بری بت؛ یک گل تا برد فاصله داری! 🌐 ورود به سایت 👇 ⭐️ https://lfkociusahd.shop/fa/affiliates/?btag=914641_l303106 🌐 کانال رسمی ما در تلگرام 👇🅰g13 ⭐️ https://t.me/BerryBetOfficial",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30781",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/UJUw0oVcfFcoa7tWXOzIsN2_JtaUWqFiz9KJ_JykINmboM4kWrcFMCbIFBeChKuc1b4iRT7SplsbxTonKz9B2CDR0tdF5YA-dLzypGkewI_WI5aVZr-eovrp4M2uHY95zLaeuaQi0VqzWMe998M3AWYqFZsgzcdHKrKCUoXkm-Ef0cvrTPXqmvGWR1Ds7ldMB0bPBIpeuOIMGOUo2gJdKUUck8Fec-W1sQ6cmkii68lSdet9jcg7gl0Ge8lArHOq-KvCmXjuKHJ5iulpKFxFbF0gc5ezJ0EOsq-AOYDJibdufIm-4YjyZi0LrQYemCrEJ4GyGA5PXB6iMC-VRc0sZA.jpg",
-          "thumbnail_path": "channels/badnews_85/media/1bedaa73feb9731e7800d5ea.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "1"
-        },
-        {
-          "emoji": "😭",
-          "count": "1"
-        }
-      ],
-      "views_label": "19.7K",
-      "posted_at": "2026-12-04T16:38:35+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30781"
-    },
-    {
-      "id": "BadNews_85/30780",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>آموزش و پرورش : مدارس ابتدایی کل استان تهران فردا و پس‌فردا تعطیلن.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
-      "plain_text": "🔴آموزش و پرورش : مدارس ابتدایی کل استان تهران فردا و پس‌فردا تعطیلن. @BadNews_85",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "💔",
-          "count": "222"
-        },
-        {
-          "emoji": "🤣",
-          "count": "70"
-        },
-        {
-          "emoji": "👍",
-          "count": "13"
-        },
-        {
-          "emoji": "😭",
-          "count": "10"
-        },
-        {
-          "emoji": "❤",
-          "count": "4"
-        },
-        {
-          "emoji": "🔥",
-          "count": "1"
-        },
-        {
-          "emoji": "🤯",
-          "count": "1"
-        }
-      ],
-      "views_label": "20K",
-      "posted_at": "2026-12-04T16:02:14+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30780"
-    },
-    {
-      "id": "BadNews_85/30779",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "گوشی ایرانی \"داریا باند\" با قیمت ۱۴۰ الی ۲۰۰ میلیون تومن وارد بازار شد.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
-      "plain_text": "گوشی ایرانی \"داریا باند\" با قیمت ۱۴۰ الی ۲۰۰ میلیون تومن وارد بازار شد. @BadNews_85",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30779",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/cLD2jTPbxIHPfw3L0eKn4z0JDIfVW-BL1A32-5L1KqsrRvDljG2t2aJWA7HvbuKFVh3UMxNvRt093qK28HgWXT1i1on6Upl5viGfRFfgs6pe0TpoeVxv02CY3fq06RTqnEuHlYHc2J4kCbgJt3-sbiNPq0kOR2INGLUgLUOjIF0RwQyweDM7kGfsPiEntnc3ZuibXdczxSBNL2s7Lz51oO9ElvKTxGYZo5um1eoYtyN1jz9eIfoOf7N0R7ITL9AMGBs_gmITTFbZk7OJc-s3q91gGKcszyqu5oWDSYcos2NGt9PZB6ROfTRxKVR70qVao7nVpqBqOvKy3bVCRytIRg.jpg",
-          "thumbnail_path": "channels/badnews_85/media/88028d1a4ae6137f90e89209.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.7587499999999955
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "764"
-        },
-        {
-          "emoji": "🤯",
-          "count": "63"
-        },
-        {
-          "emoji": "💔",
-          "count": "14"
-        },
-        {
-          "emoji": "❤",
-          "count": "5"
-        },
-        {
-          "emoji": "😭",
-          "count": "2"
-        },
-        {
-          "emoji": "🔥",
-          "count": "1"
-        }
-      ],
-      "views_label": "21.4K",
-      "posted_at": "2026-12-04T15:27:38+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30779"
-    },
-    {
-      "id": "BadNews_85/30778",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "عکس جدید از دختر مهستی و پسر هایده در کنار همدیگه.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
-      "plain_text": "عکس جدید از دختر مهستی و پسر هایده در کنار همدیگه. @BadNews_85",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30778",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/dXkw_Cz8KF-lg8D1H1P0wZtNvchsj4vlEVhGgOw2-Jt2I1k5AbyVCVTnYbYpoZNGRiXHx2-oiokpSYDP3ZFC3owYBPQ4-CrSPhAv-zjybMeBGzKaNhMpBUDSoEgozSETprG9ayjV5pRRRs8p6n4PG3zC7erb4699yCALoiIrTl0nSO79JQfby_dDJLOWqBDJ40OTS3f9GcuXOOHBlL-vNv3rSDPH5KkVd7UIFH5ubXfCVgMTUgwllGGjinihMv_3UWeIfRowKmnYE0RHSNQ_7NRWAG9Af8zugavz7fw92G7xdM_tZ1iDic2XWlZX9EIuW1-3V7UwlXZnF6sP3e4_JA.jpg",
-          "thumbnail_path": "channels/badnews_85/media/01d1ab0c9ac96883536afc79.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.0012515644555695
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "1.23K"
-        },
-        {
-          "emoji": "🤣",
-          "count": "62"
-        },
-        {
-          "emoji": "🍓",
-          "count": "15"
-        },
-        {
-          "emoji": "🔥",
-          "count": "10"
-        },
-        {
-          "emoji": "🤯",
-          "count": "3"
-        }
-      ],
-      "views_label": "22.5K",
-      "posted_at": "2026-12-04T13:13:12+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30778"
-    },
-    {
-      "id": "BadNews_85/30776",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/IqhvsqGPPVxRg3f7WUqGPnmygOSegETcUxNg_uH0RLBw-ozwsN-SkWYnfTTmnChOKx4V9K9aBAl5jdWspu6mbOwaswj93_XR5YKLxxc3gecj_kMj8UDxlWVrKxlFo8AshI5W6CKQ-m14yiUhNruMz0rGo_4Q4KuD754qeDN1feroAmZztvY4-Pej-gINRKPX8S7faNGmlnplBRu8YDhGkbrA8b2hTK_58dXzzkZ0xkXeBEY7nvM6B3q3bAUxEhixaKKmVYjRBUtlja0MFY-dalqEpg9nYyS5Y-8NRFkkh4og5SiHvip5bFAqDOfxHAGyOh63nq0XcmIRg7K8aU85Rw.jpg",
-      "author_photo_path": "channels/badnews_85/media/8cda5195627e84d49c43ab65.jpg",
-      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">تلگرام توی آپدیت نسخه بتا 13.3.2 قابلیت جدیدی به نام Live Captions رو معرفی کرده که می‌تونه صدای ویدیوها رو هنگام پخش تشخیص بده و به صورت زیرنویس روی تصویر نمایش بده.<br><br>برای استفاده ازش کافیه هنگام پخش ویدیو، منوی سه نقطه رو باز کنی و گزینه Live Captions رو انتخاب کنی.<br><br>+ فعلا واسه نسخه بتا منتشر شده و به صورت عمومی عرضه نشده. <br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a></div>",
-      "plain_text": "تلگرام توی آپدیت نسخه بتا 13.3.2 قابلیت جدیدی به نام Live Captions رو معرفی کرده که می‌تونه صدای ویدیوها رو هنگام پخش تشخیص بده و به صورت زیرنویس روی تصویر نمایش بده. برای استفاده ازش کافیه هنگام پخش ویدیو، منوی سه نقطه رو باز کنی و گزینه Live Captions رو انتخاب کنی. + فعلا واسه نسخه بتا منتشر شده و به صورت عمومی عرضه نشده. @BadNews_85",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30776?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/gVhznpZJ2Xx2y0WYNv2wgQB2W0Lzfu-pxeL__RW4gFrNdSmSpT9gFedYxcHa-unYHq-rDeBYcLU7khGHUnNpVHHFH7na8_N_bgLNqP819NjeKkTEgfe7gblJiKJyczAvjLM_FuKet5PIVDur-T4yacOAYyrNgvVrOWU8rAEX1p4KSLbQ2cn7u7duYS7jw3AbgNzwG7STOcOlbhXXsQzkb9VEYV_xhIk3BWb7IZxtRRlOzGN6p7MAuykFgbdHPNJg0uFB8APo8EdNnOj8l58QcMBSYU8ID0XjYCOIFmNdkAlNv7J8ISM58xyyKABQL14vMBltsylL0X46Ik19_VYrWA.jpg",
-          "thumbnail_path": "channels/badnews_85/media/a7833536b0a0f4bc41b3e256.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.5968063872255
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30777?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/UVXZY0W3MsybU_oLIGPP2eq8NQ666FKHDUoWCaPytLok30_RFOddFIEkD4IFWn7FdOp_9ji6XiRJEMcZA6-nanqnK0ODy1OoKSNWO14MbQ0mRw0XENRUpX9l8pkDpIFK0v8ejPDnbNsOlMloeUL6ASp4fnsCbQgs8yWOWvs1gqw46DIdWIhNCHfyexcdkEJLklR48fMPCvf0c7xkZrE3uCc3NKNY1ysIBs6XTELEX5u59u-yLhQtb92tVyRMGU7a4cXtMSBKr8do5lzUiAppWcG_p937D-ba7vhHpRggwxVq8_Dp-EneD9Iqpy--s528vre1etvyJy0IN27_OxBPTQ.jpg",
-          "thumbnail_path": "channels/badnews_85/media/0b6356df7e860af5cdd1ec7a.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.7817371937639
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "155"
-        },
-        {
-          "emoji": "👍",
-          "count": "17"
-        },
-        {
-          "emoji": "🤣",
-          "count": "3"
-        },
-        {
-          "emoji": "🔥",
-          "count": "1"
-        }
-      ],
-      "views_label": "21.8K",
-      "posted_at": "2026-12-04T13:06:42+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30776"
-    },
-    {
-      "id": "BadNews_85/30775",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/JfrX6n-3ibTsq66MHgyLPpwm6cc1wKJpLOgpQ-QQe7HG7nC1BfrRyFhbfy0ssSiYRVK6dIWIrZYolNVIo-F4deKx7cQdC3AV37nXnrBIU7m5BWzBdb3wwQ1RAJjw0EBU_4Z1kT72JtB8Oq8XS2mdfefWmHufcfO-9TQkmAlMOddrapcXMdME0zKU5UQdrZBcxRJX5AjQqBek12Kw87SvVQK74BaRdA2IGFuOB5vm4twfldX1Fb94zHDPugNtAr5vLPhoIDGuByfZFMf8ytd05RScXWoJHp7d195dWwXtQf6BSoZYA91e1dc-AfsZd6_LUC9CxZRvsxxuBS5RWMqJ3A.jpg",
-      "author_photo_path": "channels/badnews_85/media/ee92b8ac8dcab8f04f179a94.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>‏نیکی کریمی در رشته دیپلماسی و سیاست جهانی از دانشگاه وست‌مینستر لندن فارغ التحصیل شد.  @BadNews_85",
-      "plain_text": "🔴‏نیکی کریمی در رشته دیپلماسی و سیاست جهانی از دانشگاه وست‌مینستر لندن فارغ التحصیل شد. @BadNews_85",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/30775",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/SOcmkcJ5prGEfW5ypuNboI64UWB8SI0LiEFpwMOnesDAu41Pe1s1nXMK6HO7S81C5s9FvdjE7-NYrNJSjrdKs95Pg1rDO8SFUt8LfeHi0vOTgwVAAuPJSIh9G1G6eSxmhmPtVATjWFbEkuJBBTDbkmfKILwB5xSElxVlWu38NmPLs9GcnAPHqIFVWESTyOUp8j6I4-9C9VMQElvaSLjxznT1m1hdgqT6kLmV62Cz1C1HL9uhq0WJ4GTxqUc2LLl7Im2Us4-3lvWCVg_E0ZDkwT6cVo47k6Fhz8f_8n8VuApaBOXfAcFUu-ieLTTz7gIiFgfGSZHCBtK1x62ol3knxg.jpg",
-          "thumbnail_path": "channels/badnews_85/media/4ad4181ebc58522b671f788f.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8312499999999948
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "571"
-        },
-        {
-          "emoji": "🤣",
-          "count": "41"
-        },
-        {
-          "emoji": "👍",
-          "count": "14"
-        },
-        {
-          "emoji": "🍓",
-          "count": "8"
-        },
-        {
-          "emoji": "🔥",
-          "count": "6"
-        },
-        {
-          "emoji": "💔",
-          "count": "2"
-        }
-      ],
-      "views_label": "13.7K",
-      "posted_at": "2026-12-04T12:20:28+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/30775"
     }
   ]
 }
