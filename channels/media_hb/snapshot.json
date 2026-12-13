@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-13T01:02:37.708Z",
+  "fetched_at": "2026-12-13T09:51:10.236Z",
   "channel": {
     "username": "media_hb",
     "title": "مدیا هاب | اخبار جنگ",
@@ -10,6 +10,233 @@
     "subscriber_count": "123K"
   },
   "posts": [
+    {
+      "id": "Media_HB/112137",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/KXsfPj22Gq34l-8RMLnGE9FFHUCyWQY1NDSGZh5eCHChLtBcx3Xg8clki_g2sOrSwnr-Cf5o1sh-yDwltMRUK5LNV_n7WVgP1h1x0z7TYNlPZ5_XFA65745uqGsCJ-BLgWtgqg_fmVvnYH8wEbQPjVvRFS7EUirBuplSAIhLHds0CGSIB9PfkDTfPQLtvlg0GZfBaIff1LqwT5eqP-bIzVMvKTZo7VoVFRgZAQCMeECDFRu09p1fDLqaqjHQo_DXCO73rM5sutL7CxjG3Yhe7W2zfpQ3ustoWakfIQuEeT8x5fb_KHbkXTTT1dcrLxrUuQ2pYJ189qwKJBDU59JgSA.jpg",
+      "author_photo_path": "channels/media_hb/media/e156989695d31b9b57b14b0d.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29D97.png')\"><b>❗️</b></i><b>چند ساعت پیش که خواب بودید چارلز اولویرا هم اینجوری توی یک دقیقه اول ناک اوت شد</b>",
+      "plain_text": "❗️چند ساعت پیش که خواب بودید چارلز اولویرا هم اینجوری توی یک دقیقه اول ناک اوت شد",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/Media_HB/112137",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/CrOZwJ_08a8IyiH-L7Zfn0wuWgdv1RjCjc5NThR5nVe6b7G7Sff_xgooO1U0Db-wf4F08039SnRhU4WMbINPTnDQ4Rk7bsp1XhHVaGhwe-W74vCAK7xgxX9jnw-k4T830Q736bXQ2ijyejO3DT6NiW7wjnfxpREikceLbYc9P876UWpV7Iz7q7YExihBPBChCRirfp-pKpMLs6hWyrpZ35d2e7DiXFPea5AhLnkdFCychU9cwp38qxDJ_ji8fuwesX1GViUrRSo005n1fmsIssgRYDMvr3mb4IJYawiJNbzm3wByIiylhhsDXcRioVXNENw37de7RcMVuLt8ghQP0Q",
+          "thumbnail_path": "channels/media_hb/media/995ddd37453c4e859c60ac58.jpg",
+          "duration_label": "0:38",
+          "aspect_ratio": 1.7750000000000026
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "💔",
+          "count": "38"
+        },
+        {
+          "emoji": "🔥",
+          "count": "2"
+        },
+        {
+          "emoji": "🤣",
+          "count": "2"
+        },
+        {
+          "emoji": "👍",
+          "count": "1"
+        },
+        {
+          "emoji": "😭",
+          "count": "1"
+        }
+      ],
+      "views_label": "3.19K",
+      "posted_at": "2026-12-13T08:58:35+00:00",
+      "edited": true,
+      "permalink": "https://t.me/Media_HB/112137"
+    },
+    {
+      "id": "Media_HB/112135",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/KXsfPj22Gq34l-8RMLnGE9FFHUCyWQY1NDSGZh5eCHChLtBcx3Xg8clki_g2sOrSwnr-Cf5o1sh-yDwltMRUK5LNV_n7WVgP1h1x0z7TYNlPZ5_XFA65745uqGsCJ-BLgWtgqg_fmVvnYH8wEbQPjVvRFS7EUirBuplSAIhLHds0CGSIB9PfkDTfPQLtvlg0GZfBaIff1LqwT5eqP-bIzVMvKTZo7VoVFRgZAQCMeECDFRu09p1fDLqaqjHQo_DXCO73rM5sutL7CxjG3Yhe7W2zfpQ3ustoWakfIQuEeT8x5fb_KHbkXTTT1dcrLxrUuQ2pYJ189qwKJBDU59JgSA.jpg",
+      "author_photo_path": "channels/media_hb/media/e156989695d31b9b57b14b0d.jpg",
+      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29D97.png')\"><b>❗️</b></i><b>میلاد خواه بلاگر معروف به علت همکاری در سرقت مسلحانه بازداشت شده<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9890.png')\"><b>😐</b></i></b></div>",
+      "plain_text": "❗️میلاد خواه بلاگر معروف به علت همکاری در سرقت مسلحانه بازداشت شده😐",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/Media_HB/112136?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/a9fNkqgBsQNSQ3oTIVNmxsR8r4EgnS1Y5AnzRiAjwsTI3HtFJX-LVvawndiyjJr8VXOzB1P3n1ySg924dohC34kUhppsWiH4HrMe3xEFr63DXK2xL7037XwFOmrrr27BrQimVPWTJsOBLYXt3M3gEdDHsQxv4yBCQrfn_yt74q0Cs7tYw_oy_q-F9a9a-WXw1yXfEk4tB95307I-2aB9YhH5E41ll5-RQZvHS0-RxwOgZlapZGTpJws4sO1n-V2DXGoWOa82KvBlvn5LGriQ_NTppE1ddkqcrBx8Q-45Cpfeu4mPx3Y3OyhyYWgQaUOUcZh9F_3ra33PQAt91bpeew.jpg",
+          "thumbnail_path": "channels/media_hb/media/61c7a35b6a75ce58b0fea0f1.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.69166666666667
+        },
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/Media_HB/112135?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/A8iBVBOrd2WXnEb1QyijHttVe58JJYOwyiImHxJtGwEeko7HDz1Hm0Sf7knCyXQoBOgXzkAPDkoEMsynI3MTNFpmBAXgTtiUmvYMHsQECXaV5sFMfV87tf3LFSDO8_rXgBLlTjipKBYWBxrUGJE5ktXpjM7wmyuaTNDERmMKsjQVEUeewgfk5U3ApLfyurnDbUDAgg1kDxmAYWy_yGl5WwZ1G3ZrTKkCZ3pOHkHevguC7iKfPqj9LbrMV3p51tcWMjqfh_0RfaTlYcFewT3aewUUuVlM8Q9piWKw3Y4gbq7gGPwI6bGxdGq8FaQuiV5-k_9eRTeLQwovB7N1QEvsaw",
+          "thumbnail_path": "channels/media_hb/media/a05661480083faad7b82b15c.jpg",
+          "duration_label": "1:16",
+          "aspect_ratio": null
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "😐",
+          "count": "106"
+        },
+        {
+          "emoji": "🤣",
+          "count": "18"
+        },
+        {
+          "emoji": "💔",
+          "count": "2"
+        },
+        {
+          "emoji": "❤",
+          "count": "1"
+        },
+        {
+          "emoji": "🤡",
+          "count": "1"
+        }
+      ],
+      "views_label": "3.9K",
+      "posted_at": "2026-12-13T08:49:29+00:00",
+      "edited": false,
+      "permalink": "https://t.me/Media_HB/112135"
+    },
+    {
+      "id": "Media_HB/112133",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/KXsfPj22Gq34l-8RMLnGE9FFHUCyWQY1NDSGZh5eCHChLtBcx3Xg8clki_g2sOrSwnr-Cf5o1sh-yDwltMRUK5LNV_n7WVgP1h1x0z7TYNlPZ5_XFA65745uqGsCJ-BLgWtgqg_fmVvnYH8wEbQPjVvRFS7EUirBuplSAIhLHds0CGSIB9PfkDTfPQLtvlg0GZfBaIff1LqwT5eqP-bIzVMvKTZo7VoVFRgZAQCMeECDFRu09p1fDLqaqjHQo_DXCO73rM5sutL7CxjG3Yhe7W2zfpQ3ustoWakfIQuEeT8x5fb_KHbkXTTT1dcrLxrUuQ2pYJ189qwKJBDU59JgSA.jpg",
+      "author_photo_path": "channels/media_hb/media/e156989695d31b9b57b14b0d.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5816902958930994278\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji><b>دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!</b><br><tg-emoji emoji-id=\"5818711264716658679\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji><b>با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!</b><br><br><tg-emoji emoji-id=\"5816716196573091882\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji><b>آفرهای خفن ثبت‌ن</b>ام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:<br><br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها<br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> پشتیبانی کامل از همه ارزهای دیجیتال<br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> درگاه ریالی و تومنی امن، سریع و بی‌دردسر<br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> برداشت‌های آنی و بدون معطلی<br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم<br>_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _<br><tg-emoji emoji-id=\"5818928263644322035\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> دربی‌بت؛ بازی کن، ببر، لذت ببر!<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F85B0.png')\"><b>🅰</b></i>r22<br><tg-emoji emoji-id=\"5818711264716658679\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://DerbyBet.com/\" target=\"_blank\" rel=\"noopener\">https://DerbyBet.com</a><br><tg-emoji emoji-id=\"5818674074594843005\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F93A9.png')\"><b>📩</b></i></tg-emoji> <a href=\"https://t.me/Derbybet\" target=\"_blank\">@Derbybet</a>",
+      "plain_text": "✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه! ✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن! ✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن: ⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها ⬅️ پشتیبانی کامل از همه ارزهای دیجیتال ⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر ⬅️ برداشت‌های آنی و بدون معطلی ⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰r22 ✅ https://DerbyBet.com 📩 @Derbybet",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/Media_HB/112133",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/NBK89g2DvyizLs2K_QBJWAwhl9PmQIrBAZDSuwATp7EZw8OGgMi-jUGimlPQ0LDauSx_ZlcX3rYrqHrLwsAixRImk3uL41GmTpii4nAbqRpUTBLYkJSy7L08jJScfGfMnEk58u2me7zweYMz44WqsOZ-49tDNKZ1bBBuorlNSnLECACGNfFyQBCGT4ZNMa_b-gFnQrXmPgp0ooscF36fqJz65aKiqHkOBYgcCvqk4tyHTz620urm9I2qaXPU6BTB1Yi8kMk40Mgx5-wttBMA3eYL_IOzKjQZd7DQ1IasRsKsz4KCulxPQbyNMirLkOJRQM8B2rmsT0miqlU9WqOoYQ.jpg",
+          "thumbnail_path": "channels/media_hb/media/0b0b3ddbb17bb0f852f8c345.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "😭",
+          "count": "1"
+        }
+      ],
+      "views_label": "3.65K",
+      "posted_at": "2026-12-13T08:49:13+00:00",
+      "edited": false,
+      "permalink": "https://t.me/Media_HB/112133"
+    },
+    {
+      "id": "Media_HB/112134",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/KXsfPj22Gq34l-8RMLnGE9FFHUCyWQY1NDSGZh5eCHChLtBcx3Xg8clki_g2sOrSwnr-Cf5o1sh-yDwltMRUK5LNV_n7WVgP1h1x0z7TYNlPZ5_XFA65745uqGsCJ-BLgWtgqg_fmVvnYH8wEbQPjVvRFS7EUirBuplSAIhLHds0CGSIB9PfkDTfPQLtvlg0GZfBaIff1LqwT5eqP-bIzVMvKTZo7VoVFRgZAQCMeECDFRu09p1fDLqaqjHQo_DXCO73rM5sutL7CxjG3Yhe7W2zfpQ3ustoWakfIQuEeT8x5fb_KHbkXTTT1dcrLxrUuQ2pYJ189qwKJBDU59JgSA.jpg",
+      "author_photo_path": "channels/media_hb/media/e156989695d31b9b57b14b0d.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F93B2.png')\"><b>📲</b></i> اپلیکشن رسمی سایت دربی بت<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8C90.png')\"><b>🌐</b></i> <a href=\"http://DerbyBet.com/\" target=\"_blank\" rel=\"noopener\">DerbyBet.com</a><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F92B0.png')\"><b>💰</b></i> امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94A5.png')\"><b>🔥</b></i><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8694.png')\"><b>🆔</b></i> <a href=\"https://t.me/DerbyBet\" target=\"_blank\">@DerbyBet</a>",
+      "plain_text": "📲 اپلیکشن رسمی سایت دربی بت 🌐 DerbyBet.com 💰 امکان شارژ ریالی ، ووچر ، کریپتو در کمترین زمان ممکن 🔥 🆔 @DerbyBet",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "😭",
+          "count": "1"
+        }
+      ],
+      "views_label": "3.72K",
+      "posted_at": "2026-12-13T08:49:13+00:00",
+      "edited": false,
+      "permalink": "https://t.me/Media_HB/112134"
+    },
+    {
+      "id": "Media_HB/112132",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/KXsfPj22Gq34l-8RMLnGE9FFHUCyWQY1NDSGZh5eCHChLtBcx3Xg8clki_g2sOrSwnr-Cf5o1sh-yDwltMRUK5LNV_n7WVgP1h1x0z7TYNlPZ5_XFA65745uqGsCJ-BLgWtgqg_fmVvnYH8wEbQPjVvRFS7EUirBuplSAIhLHds0CGSIB9PfkDTfPQLtvlg0GZfBaIff1LqwT5eqP-bIzVMvKTZo7VoVFRgZAQCMeECDFRu09p1fDLqaqjHQo_DXCO73rM5sutL7CxjG3Yhe7W2zfpQ3ustoWakfIQuEeT8x5fb_KHbkXTTT1dcrLxrUuQ2pYJ189qwKJBDU59JgSA.jpg",
+      "author_photo_path": "channels/media_hb/media/e156989695d31b9b57b14b0d.jpg",
+      "body_html": "<b>پزشکیان: خیلی حرف برای گفتن دارم ولی نمی‌گم</b>",
+      "plain_text": "پزشکیان: خیلی حرف برای گفتن دارم ولی نمی‌گم",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "143"
+        },
+        {
+          "emoji": "🤡",
+          "count": "11"
+        },
+        {
+          "emoji": "❤",
+          "count": "4"
+        },
+        {
+          "emoji": "👍",
+          "count": "4"
+        },
+        {
+          "emoji": "😐",
+          "count": "2"
+        }
+      ],
+      "views_label": "5.08K",
+      "posted_at": "2026-12-13T07:47:48+00:00",
+      "edited": false,
+      "permalink": "https://t.me/Media_HB/112132"
+    },
+    {
+      "id": "Media_HB/112131",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/KXsfPj22Gq34l-8RMLnGE9FFHUCyWQY1NDSGZh5eCHChLtBcx3Xg8clki_g2sOrSwnr-Cf5o1sh-yDwltMRUK5LNV_n7WVgP1h1x0z7TYNlPZ5_XFA65745uqGsCJ-BLgWtgqg_fmVvnYH8wEbQPjVvRFS7EUirBuplSAIhLHds0CGSIB9PfkDTfPQLtvlg0GZfBaIff1LqwT5eqP-bIzVMvKTZo7VoVFRgZAQCMeECDFRu09p1fDLqaqjHQo_DXCO73rM5sutL7CxjG3Yhe7W2zfpQ3ustoWakfIQuEeT8x5fb_KHbkXTTT1dcrLxrUuQ2pYJ189qwKJBDU59JgSA.jpg",
+      "author_photo_path": "channels/media_hb/media/e156989695d31b9b57b14b0d.jpg",
+      "body_html": "<b>چمران: ناترازی گاز هدیه دولت ترامپ به مردم ایرانه</b>",
+      "plain_text": "چمران: ناترازی گاز هدیه دولت ترامپ به مردم ایرانه",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/Media_HB/112131",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/jkLvb1FVHv9OCmviUBqi5qowMRGfAK0EDLTGeoKg6q9_L-624Ml0fM_t7hM-4b5-REBYZbKIs-_EkDkQ1uZJkHd9PnOe9x-fJzwbYbrEI9lymO4XX4tZdtu3GWREYxLukKq84NmqQSdge6-Ac_s5_X2xWVtMVezAQPbkQhuA7AODH5-eVJJqR6SzSJPTpYAJ5hY6mcAdbVAX1lUiTFra25UdTgJ8VKEujNq3vob3EehlXplxGcIUDOwSPOtvv0Bu44wWHaRaO_HvNMxlUvxX85gzWOtbDnQh7Mqr2MjM1EWtwAGwxKHU2pTPzLXpRN87buFjNNLw583F9G4mgq9yJg",
+          "thumbnail_path": "channels/media_hb/media/c9f6be9dad9ab80d449c7800.jpg",
+          "duration_label": "0:57",
+          "aspect_ratio": 1.7703703703703568
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤡",
+          "count": "210"
+        },
+        {
+          "emoji": "👍",
+          "count": "16"
+        },
+        {
+          "emoji": "😐",
+          "count": "3"
+        },
+        {
+          "emoji": "🦄",
+          "count": "2"
+        },
+        {
+          "emoji": "❤",
+          "count": "1"
+        }
+      ],
+      "views_label": "5.74K",
+      "posted_at": "2026-12-13T07:14:09+00:00",
+      "edited": false,
+      "permalink": "https://t.me/Media_HB/112131"
+    },
     {
       "id": "Media_HB/112130",
       "author_name": "مدیا هاب | اخبار جنگ",
@@ -31,30 +258,30 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "43"
+          "count": "154"
         },
         {
           "emoji": "😐",
-          "count": "4"
-        },
-        {
-          "emoji": "🤣",
-          "count": "2"
-        },
-        {
-          "emoji": "😭",
-          "count": "2"
+          "count": "10"
         },
         {
           "emoji": "❤",
-          "count": "1"
+          "count": "6"
+        },
+        {
+          "emoji": "🤣",
+          "count": "5"
+        },
+        {
+          "emoji": "😭",
+          "count": "3"
         },
         {
           "emoji": "🍓",
           "count": "1"
         }
       ],
-      "views_label": "1.7K",
+      "views_label": "8.68K",
       "posted_at": "2026-12-12T23:31:49+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/112130"
@@ -80,30 +307,34 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "117"
+          "count": "288"
         },
         {
           "emoji": "🤣",
-          "count": "11"
+          "count": "27"
         },
         {
           "emoji": "❤‍🔥",
-          "count": "5"
+          "count": "6"
         },
         {
           "emoji": "❤",
-          "count": "2"
+          "count": "3"
         },
         {
           "emoji": "👍",
           "count": "2"
         },
         {
+          "emoji": "🤡",
+          "count": "2"
+        },
+        {
           "emoji": "🏆",
-          "count": "1"
+          "count": "2"
         }
       ],
-      "views_label": "2.41K",
+      "views_label": "8.64K",
       "posted_at": "2026-12-12T23:12:00+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/112129"
@@ -119,22 +350,26 @@
       "reactions": [
         {
           "emoji": "😭",
-          "count": "42"
-        },
-        {
-          "emoji": "😐",
-          "count": "14"
+          "count": "86"
         },
         {
           "emoji": "🤣",
-          "count": "13"
+          "count": "25"
+        },
+        {
+          "emoji": "😐",
+          "count": "18"
+        },
+        {
+          "emoji": "❤",
+          "count": "6"
         },
         {
           "emoji": "😡",
-          "count": "2"
+          "count": "3"
         }
       ],
-      "views_label": "2.63K",
+      "views_label": "8.62K",
       "posted_at": "2026-12-12T23:05:15+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112128"
@@ -150,26 +385,26 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "58"
+          "count": "103"
         },
         {
           "emoji": "🤣",
-          "count": "13"
+          "count": "20"
         },
         {
           "emoji": "💔",
-          "count": "3"
+          "count": "4"
         },
         {
           "emoji": "❤",
-          "count": "1"
+          "count": "2"
         },
         {
           "emoji": "❤‍🔥",
           "count": "1"
         }
       ],
-      "views_label": "3.42K",
+      "views_label": "8.81K",
       "posted_at": "2026-12-12T22:41:57+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112125"
@@ -185,30 +420,30 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "178"
+          "count": "242"
         },
         {
           "emoji": "🤣",
-          "count": "25"
+          "count": "40"
         },
         {
           "emoji": "❤‍🔥",
-          "count": "16"
+          "count": "17"
         },
         {
           "emoji": "❤",
-          "count": "10"
-        },
-        {
-          "emoji": "🔥",
-          "count": "2"
+          "count": "14"
         },
         {
           "emoji": "🤡",
-          "count": "2"
+          "count": "4"
+        },
+        {
+          "emoji": "🔥",
+          "count": "3"
         }
       ],
-      "views_label": "5.6K",
+      "views_label": "9.69K",
       "posted_at": "2026-12-12T21:26:14+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112123"
@@ -252,11 +487,11 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "167"
+          "count": "230"
         },
         {
           "emoji": "🤣",
-          "count": "12"
+          "count": "18"
         },
         {
           "emoji": "❤‍🔥",
@@ -264,10 +499,10 @@
         },
         {
           "emoji": "❤",
-          "count": "2"
+          "count": "4"
         }
       ],
-      "views_label": "6.52K",
+      "views_label": "10.1K",
       "posted_at": "2026-12-12T21:05:43+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112120"
@@ -283,11 +518,11 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "89"
+          "count": "128"
         },
         {
           "emoji": "🤣",
-          "count": "39"
+          "count": "47"
         },
         {
           "emoji": "❤",
@@ -298,7 +533,7 @@
           "count": "2"
         }
       ],
-      "views_label": "6.16K",
+      "views_label": "9.52K",
       "posted_at": "2026-12-12T21:05:17+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112119"
@@ -314,11 +549,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "347"
+          "count": "354"
         },
         {
           "emoji": "❤",
-          "count": "9"
+          "count": "10"
         },
         {
           "emoji": "😭",
@@ -326,10 +561,10 @@
         },
         {
           "emoji": "👎",
-          "count": "1"
+          "count": "2"
         }
       ],
-      "views_label": "8.62K",
+      "views_label": "10.3K",
       "posted_at": "2026-12-12T18:35:58+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112118"
@@ -355,11 +590,11 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "83"
+          "count": "88"
         },
         {
           "emoji": "🤣",
-          "count": "20"
+          "count": "23"
         },
         {
           "emoji": "👍",
@@ -370,7 +605,7 @@
           "count": "3"
         }
       ],
-      "views_label": "9.16K",
+      "views_label": "10.6K",
       "posted_at": "2026-12-12T18:19:25+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/112115"
@@ -386,7 +621,7 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "78"
+          "count": "81"
         },
         {
           "emoji": "❤",
@@ -399,9 +634,13 @@
         {
           "emoji": "👎",
           "count": "1"
+        },
+        {
+          "emoji": "😡",
+          "count": "1"
         }
       ],
-      "views_label": "8.76K",
+      "views_label": "10.2K",
       "posted_at": "2026-12-12T18:19:01+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112114"
@@ -436,15 +675,15 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "91"
+          "count": "96"
         },
         {
           "emoji": "😐",
-          "count": "20"
+          "count": "22"
         },
         {
           "emoji": "🤡",
-          "count": "5"
+          "count": "6"
         },
         {
           "emoji": "❤",
@@ -453,9 +692,13 @@
         {
           "emoji": "😡",
           "count": "2"
+        },
+        {
+          "emoji": "👍",
+          "count": "1"
         }
       ],
-      "views_label": "8.81K",
+      "views_label": "10.1K",
       "posted_at": "2026-12-12T18:05:52+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112109"
@@ -3442,226 +3685,6 @@
       "posted_at": "2026-12-09T19:27:51+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/111867"
-    },
-    {
-      "id": "Media_HB/111865",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/PWOj-5IjJf8LGDw3unkjjwsvtesVdqZmfmfSKc5FlHVMCbmFaG81k74u-JL2-M8s8A2pxBtFy_96LaJdkQJ6U44ErTgnTJ_nvyNDG3xtqnXqaX9u-_5NKzwh_d1F9vQ1CHWrdc-rxjtj3aRQpIOkG5EJSllMa-DigXvw8Hd54mOcQj38wHcHX3nWkn-p8-0Kp2TavJlTrNV7Vu4ituHp_FgxOZGbNz7mVWN2o3HqBa-Jzw7Jvobee8NCC4XXgXpBsSvAmJ_vRhvyLZkl42S8g-tA-93DiIojDbrWkV-WDrF0z5yYG1EDchuzP4X4x2hstb9SEW6ZBwM3mqXuY2RpCQ.jpg",
-      "author_photo_path": "channels/media_hb/media/9c229fa65079137e10f90811.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29D97.png')\"><b>❗️</b></i>تمامی مقاطع تحصیلی مازندران تا پایان آذر ماه مجازی شد",
-      "plain_text": "❗️تمامی مقاطع تحصیلی مازندران تا پایان آذر ماه مجازی شد",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "32"
-        },
-        {
-          "emoji": "❤",
-          "count": "3"
-        },
-        {
-          "emoji": "👀",
-          "count": "1"
-        }
-      ],
-      "views_label": "9.11K",
-      "posted_at": "2026-12-09T19:24:33+00:00",
-      "edited": false,
-      "permalink": "https://t.me/Media_HB/111865"
-    },
-    {
-      "id": "Media_HB/111864",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/PWOj-5IjJf8LGDw3unkjjwsvtesVdqZmfmfSKc5FlHVMCbmFaG81k74u-JL2-M8s8A2pxBtFy_96LaJdkQJ6U44ErTgnTJ_nvyNDG3xtqnXqaX9u-_5NKzwh_d1F9vQ1CHWrdc-rxjtj3aRQpIOkG5EJSllMa-DigXvw8Hd54mOcQj38wHcHX3nWkn-p8-0Kp2TavJlTrNV7Vu4ituHp_FgxOZGbNz7mVWN2o3HqBa-Jzw7Jvobee8NCC4XXgXpBsSvAmJ_vRhvyLZkl42S8g-tA-93DiIojDbrWkV-WDrF0z5yYG1EDchuzP4X4x2hstb9SEW6ZBwM3mqXuY2RpCQ.jpg",
-      "author_photo_path": "channels/media_hb/media/9c229fa65079137e10f90811.jpg",
-      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> ترکیب رئال جلوی آرسنال.</b><br>دبل پیوت پت‌ومت رو دوباره شاهد هستیم. با این دوتا دلقک کنار هم توی زمین که فکرنکنم ولی تو رینگ بوکس برتری ‌داریم.",
-      "plain_text": "🔴 ترکیب رئال جلوی آرسنال. دبل پیوت پت‌ومت رو دوباره شاهد هستیم. با این دوتا دلقک کنار هم توی زمین که فکرنکنم ولی تو رینگ بوکس برتری ‌داریم.",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/Media_HB/111864",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/YzMC6cKM3tcn9I-EoIGxX2Ih5Xdm0o-obSQBPQZqBXcjBjUypNkW6iTwmWqQnru6IH_7l7ee75Ba2u8EpO3OG8M6n8CAliQlGC1IZ7Wyp4P0yz28IqqZh-83fet64Ah5KENzlP9aZwjxj2Ai82-g5K90wdGT2CIKt17Uxge_Ul_qBe2FnwRtX96N2k12q02_dIZGRKbymhKderD71c0ibf6CtMEBbfJBaAxAYNuUpxbXGPvGkV0b6lJtR_r9vKO7JMuwY1QIe5nUtt_MN2ppk2lIbSTZe2I0NJZBQtig2lcHXMYJdyw1_PrCOBLtjR9xu7SknugaWQeEwIcZvoxtHg.jpg",
-          "thumbnail_path": "channels/media_hb/media/242f7dff5d36dd51ba631e08.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "55"
-        },
-        {
-          "emoji": "👎",
-          "count": "8"
-        },
-        {
-          "emoji": "👍",
-          "count": "4"
-        },
-        {
-          "emoji": "❤",
-          "count": "1"
-        }
-      ],
-      "views_label": "9.52K",
-      "posted_at": "2026-12-09T19:01:43+00:00",
-      "edited": false,
-      "permalink": "https://t.me/Media_HB/111864"
-    },
-    {
-      "id": "Media_HB/111863",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/PWOj-5IjJf8LGDw3unkjjwsvtesVdqZmfmfSKc5FlHVMCbmFaG81k74u-JL2-M8s8A2pxBtFy_96LaJdkQJ6U44ErTgnTJ_nvyNDG3xtqnXqaX9u-_5NKzwh_d1F9vQ1CHWrdc-rxjtj3aRQpIOkG5EJSllMa-DigXvw8Hd54mOcQj38wHcHX3nWkn-p8-0Kp2TavJlTrNV7Vu4ituHp_FgxOZGbNz7mVWN2o3HqBa-Jzw7Jvobee8NCC4XXgXpBsSvAmJ_vRhvyLZkl42S8g-tA-93DiIojDbrWkV-WDrF0z5yYG1EDchuzP4X4x2hstb9SEW6ZBwM3mqXuY2RpCQ.jpg",
-      "author_photo_path": "channels/media_hb/media/9c229fa65079137e10f90811.jpg",
-      "body_html": "رفته سراغ بازیگری؟<br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> <b>تریلر تبلیغاتی سریال هری‌پاتر با حضور لیونل مسی‌.</b>",
-      "plain_text": "رفته سراغ بازیگری؟ 🔴 تریلر تبلیغاتی سریال هری‌پاتر با حضور لیونل مسی‌.",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/Media_HB/111863",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/d1gKlo_g_IscxU16TiWf84ZuJC1RTj8pOgfwovd_hxkgc3iIdkllj51WKSI-wOD8FkIqEiDzKS0je70On06x_I5evm9G8JY5ZxpSMDhWMsUDzd6Z5NE98sT_M5Nk4nG63Xc-rBzpHsqubN84eIcQE-1WqKUGhml80uRhUxw_24EOzDdDiUyEDdBJYK3TrMNNJaK11M92j1RFXBViV48cakWyn2z0VGKHxhF4-eI7G_H_4RAYb24pFeA_NQuqTLVh-cwdUztfDIAdDZ4RXPcJ5z2WKxqOulzON5hWfs5j1j9Lox5b63zYNMZ4VMi-n59k6CTmAiUqAxGyCGyNIoXzBg",
-          "thumbnail_path": "channels/media_hb/media/8d29b484726b3ac6936ae078.jpg",
-          "duration_label": "1:26",
-          "aspect_ratio": 1.7777777777777777
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "68"
-        },
-        {
-          "emoji": "🔥",
-          "count": "22"
-        },
-        {
-          "emoji": "❤",
-          "count": "2"
-        },
-        {
-          "emoji": "👍",
-          "count": "1"
-        },
-        {
-          "emoji": "👎",
-          "count": "1"
-        },
-        {
-          "emoji": "🤡",
-          "count": "1"
-        }
-      ],
-      "views_label": "8.68K",
-      "posted_at": "2026-12-09T18:55:42+00:00",
-      "edited": false,
-      "permalink": "https://t.me/Media_HB/111863"
-    },
-    {
-      "id": "Media_HB/111862",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/PWOj-5IjJf8LGDw3unkjjwsvtesVdqZmfmfSKc5FlHVMCbmFaG81k74u-JL2-M8s8A2pxBtFy_96LaJdkQJ6U44ErTgnTJ_nvyNDG3xtqnXqaX9u-_5NKzwh_d1F9vQ1CHWrdc-rxjtj3aRQpIOkG5EJSllMa-DigXvw8Hd54mOcQj38wHcHX3nWkn-p8-0Kp2TavJlTrNV7Vu4ituHp_FgxOZGbNz7mVWN2o3HqBa-Jzw7Jvobee8NCC4XXgXpBsSvAmJ_vRhvyLZkl42S8g-tA-93DiIojDbrWkV-WDrF0z5yYG1EDchuzP4X4x2hstb9SEW6ZBwM3mqXuY2RpCQ.jpg",
-      "author_photo_path": "channels/media_hb/media/9c229fa65079137e10f90811.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i><b>روبیو</b> <b>وزیر امور خارجه آمریکا: <br><br>ما امیدواریم رژیم ایران سقوط کند، اما این لزوماً به این معنی نیست که سیاست ما سرنگونی آن است.</b>",
-      "plain_text": "🔴روبیو وزیر امور خارجه آمریکا: ما امیدواریم رژیم ایران سقوط کند، اما این لزوماً به این معنی نیست که سیاست ما سرنگونی آن است.",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "81"
-        },
-        {
-          "emoji": "🤣",
-          "count": "19"
-        },
-        {
-          "emoji": "💔",
-          "count": "16"
-        },
-        {
-          "emoji": "👎",
-          "count": "2"
-        },
-        {
-          "emoji": "🤡",
-          "count": "2"
-        }
-      ],
-      "views_label": "8.98K",
-      "posted_at": "2026-12-09T18:31:15+00:00",
-      "edited": true,
-      "permalink": "https://t.me/Media_HB/111862"
-    },
-    {
-      "id": "Media_HB/111861",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/PWOj-5IjJf8LGDw3unkjjwsvtesVdqZmfmfSKc5FlHVMCbmFaG81k74u-JL2-M8s8A2pxBtFy_96LaJdkQJ6U44ErTgnTJ_nvyNDG3xtqnXqaX9u-_5NKzwh_d1F9vQ1CHWrdc-rxjtj3aRQpIOkG5EJSllMa-DigXvw8Hd54mOcQj38wHcHX3nWkn-p8-0Kp2TavJlTrNV7Vu4ituHp_FgxOZGbNz7mVWN2o3HqBa-Jzw7Jvobee8NCC4XXgXpBsSvAmJ_vRhvyLZkl42S8g-tA-93DiIojDbrWkV-WDrF0z5yYG1EDchuzP4X4x2hstb9SEW6ZBwM3mqXuY2RpCQ.jpg",
-      "author_photo_path": "channels/media_hb/media/9c229fa65079137e10f90811.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29D97.png')\"><b>❗️</b></i><b>روبیو: <br><br>مردم ایران در صورتی که در آنجا حکومتی وجود نداشت، وضعیت بهتری داشتند<br><br> درحال حاضر عملیات نظامی گسترده ای علیه ایران درحال انجام نیست</b>",
-      "plain_text": "❗️روبیو: مردم ایران در صورتی که در آنجا حکومتی وجود نداشت، وضعیت بهتری داشتند درحال حاضر عملیات نظامی گسترده ای علیه ایران درحال انجام نیست",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "107"
-        },
-        {
-          "emoji": "💔",
-          "count": "31"
-        },
-        {
-          "emoji": "👍",
-          "count": "10"
-        },
-        {
-          "emoji": "👎",
-          "count": "2"
-        }
-      ],
-      "views_label": "8.95K",
-      "posted_at": "2026-12-09T18:23:10+00:00",
-      "edited": false,
-      "permalink": "https://t.me/Media_HB/111861"
-    },
-    {
-      "id": "Media_HB/111859",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/PWOj-5IjJf8LGDw3unkjjwsvtesVdqZmfmfSKc5FlHVMCbmFaG81k74u-JL2-M8s8A2pxBtFy_96LaJdkQJ6U44ErTgnTJ_nvyNDG3xtqnXqaX9u-_5NKzwh_d1F9vQ1CHWrdc-rxjtj3aRQpIOkG5EJSllMa-DigXvw8Hd54mOcQj38wHcHX3nWkn-p8-0Kp2TavJlTrNV7Vu4ituHp_FgxOZGbNz7mVWN2o3HqBa-Jzw7Jvobee8NCC4XXgXpBsSvAmJ_vRhvyLZkl42S8g-tA-93DiIojDbrWkV-WDrF0z5yYG1EDchuzP4X4x2hstb9SEW6ZBwM3mqXuY2RpCQ.jpg",
-      "author_photo_path": "channels/media_hb/media/9c229fa65079137e10f90811.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5816902958930994278\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji><b>دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه!</b><br><tg-emoji emoji-id=\"5818711264716658679\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji><b>با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن!</b><br><br><tg-emoji emoji-id=\"5816716196573091882\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji><b>آفرهای خفن ثبت‌ن</b>ام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن:<br><br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها<br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> پشتیبانی کامل از همه ارزهای دیجیتال<br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> درگاه ریالی و تومنی امن، سریع و بی‌دردسر<br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> برداشت‌های آنی و بدون معطلی<br><tg-emoji emoji-id=\"5818733886309406917\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AC85.png')\"><b>⬅️</b></i></tg-emoji> پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم<br>_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _<br><tg-emoji emoji-id=\"5818928263644322035\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> دربی‌بت؛ بازی کن، ببر، لذت ببر!<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F85B0.png')\"><b>🅰</b></i>g18<br><tg-emoji emoji-id=\"5818711264716658679\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i></tg-emoji> <a href=\"https://DerbyBet.com/\" target=\"_blank\" rel=\"noopener\">https://DerbyBet.com</a><br><tg-emoji emoji-id=\"5818674074594843005\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F93A9.png')\"><b>📩</b></i></tg-emoji> <a href=\"https://t.me/Derbybet\" target=\"_blank\">@Derbybet</a>",
-      "plain_text": "✅دربی‌بت؛ جایی که پیش‌بینی فقط حدس نیست، شروعِ بردهای واقعیه! ✅با لایسنس بین‌المللی معتبر، وارد زمینی شو که حرفه‌ای‌ها بازی می‌کنن! ✅آفرهای خفن ثبت‌نام در دربی‌بت؛ فرصت‌هایی که تکرار نمی‌شن: ⬅️ ۱۰۰٪ بونوس اولین واریز؛ شروع انفجاری مثل قهرمان‌ها ⬅️ پشتیبانی کامل از همه ارزهای دیجیتال ⬅️ درگاه ریالی و تومنی امن، سریع و بی‌دردسر ⬅️ برداشت‌های آنی و بدون معطلی ⬅️ پشتیبانی حرفه‌ای ۲۴ ساعته، همیشه پشتت هستیم _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ✅ دربی‌بت؛ بازی کن، ببر، لذت ببر!🅰g18 ✅ https://DerbyBet.com 📩 @Derbybet",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/Media_HB/111859",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/nD9bPBXU7W12FXZMcWvMM7kq1c2Sc8QBfNb6oP3DOSybOXi1PQaQvb6CTgGZCNK2gQH9ucgej4rh75k1__f01KmwO6I3IwFYqI8mBVuCf0pEMFcdJGGZcRcby5ZFhLnGvClmrH5colG_U9prTI3o-h6VNblQ1RRlq5BHTCTz6GplTOhYS85rxA1BVDz6SP-oXuLBHGOZidzQMpdo_oCYQFU_FEwlyopSKNAISSj4arKN7cpAeYy2n7HEScQaXEruLFqXmY7fUyadLQ7NixUEg2NYRS88f2_AJCGKSDfaldZS56iQCQR3WcUhzQcxOwg-ULA_pLhr3lfjn6YE__-9Kg.jpg",
-          "thumbnail_path": "channels/media_hb/media/cd87264de9d4a257fa4f3f80.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "1"
-        },
-        {
-          "emoji": "👎",
-          "count": "1"
-        },
-        {
-          "emoji": "😭",
-          "count": "1"
-        }
-      ],
-      "views_label": "8.9K",
-      "posted_at": "2026-12-09T18:22:32+00:00",
-      "edited": false,
-      "permalink": "https://t.me/Media_HB/111859"
     }
   ]
 }
