@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-21T13:17:56.854Z",
+  "fetched_at": "2026-12-21T17:19:01.102Z",
   "channel": {
     "username": "filter_watch",
     "title": "فیلتربان",
@@ -28,8 +28,17 @@
           "aspect_ratio": 1
         }
       ],
-      "reactions": [],
-      "views_label": "5",
+      "reactions": [
+        {
+          "emoji": "🕊",
+          "count": "4"
+        },
+        {
+          "emoji": "💔",
+          "count": "1"
+        }
+      ],
+      "views_label": "128",
       "posted_at": "2026-12-21T13:17:08+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1954"
@@ -52,7 +61,7 @@
           "count": "2"
         }
       ],
-      "views_label": "233",
+      "views_label": "271",
       "posted_at": "2026-12-19T18:28:32+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1953"
@@ -79,7 +88,7 @@
           "count": "1"
         }
       ],
-      "views_label": "618",
+      "views_label": "648",
       "posted_at": "2026-12-10T23:33:35+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1952"
@@ -102,7 +111,7 @@
           "count": "1"
         }
       ],
-      "views_label": "610",
+      "views_label": "646",
       "posted_at": "2026-12-10T17:56:57+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1951"
@@ -125,7 +134,7 @@
           "count": "1"
         }
       ],
-      "views_label": "568",
+      "views_label": "589",
       "posted_at": "2026-12-09T15:11:25+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1948"
@@ -142,8 +151,8 @@
           "kind": "video",
           "asset_url": "https://t.me/filter_watch/1947",
           "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/Nd88R6RTO4qsFMQ-pp7wq6n6mM8owG9kDAGeL2KNkycMsMdBkrA65Ui6axL9A4pLlKer0wmA8SHGaxxvOMkOx-DKQtBJkRerKuupiajiwwzgxn3RNZzNhNLbGzTv0CKrqkRuGa-SBgnP4Z0e7WGRKym-0sIFHo-vZGLeWouy9iMlXLmuX_Vj1HU8YU1I7bwOYWPvydbuhCq8DTIW4f__eoFTkVXlruzEyf2hyDUPlnY2bGX5R6jkIs3kyHQvnYRa0HJGOSNmNQub8ydwJ38-brHoIhFxIe-TNHRCbyLH4tYpy6pL6OGBg_l8wfXhdRtLV6J-2y_xIBes6Kjf0KYoaQ",
-          "thumbnail_path": "channels/filter_watch/media/980290e7784c925094d3e5b0.jpg",
+          "thumbnail_url": "https://cdn1.telesco.pe/file/Em5MgI6ydn4l0TyR4sYcOsCKSd50AK_YfKP6Db7BmPyx_XBkZFIGLK9ZH0g8hOyekIBxChUkSR3ZSlgWT-GcvIn_oWt1m2d-LuKWyQ7raHGLXer2UbpSIFn38dNZM24BOOUwnzsWKY_gR-vOpTAC5Y4Yj_8hvP0cBwsP1ibM6ae2zN-OA-UmtsZK2qx372FEqf5E9hlH34VxgM094jSlrTg_pk0UURqSnLLw0D2fpVcYL_iP09Q_ejEIMmZlKAFSMpKGCDhRZdvTogosPFYdaZ3sXA4vmZ387CNeuXMNAI9syMkdugJM1MJqGNrQHNFGlhUcz2S9MnGM_3EJj-JXCQ",
+          "thumbnail_path": "channels/filter_watch/media/369374a37125fdea04d50431.jpg",
           "duration_label": "2:48",
           "aspect_ratio": 0.7500000000000188
         }
@@ -158,7 +167,7 @@
           "count": "3"
         }
       ],
-      "views_label": "633",
+      "views_label": "647",
       "posted_at": "2026-12-08T20:00:32+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1947"
@@ -177,7 +186,7 @@
           "count": "4"
         }
       ],
-      "views_label": "524",
+      "views_label": "530",
       "posted_at": "2026-12-08T19:57:58+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1946"
@@ -196,7 +205,7 @@
           "count": "10"
         }
       ],
-      "views_label": "902",
+      "views_label": "927",
       "posted_at": "2026-12-03T15:31:47+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1945"
@@ -229,7 +238,7 @@
           "count": "4"
         }
       ],
-      "views_label": "842",
+      "views_label": "848",
       "posted_at": "2026-12-02T14:56:39+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1944"
@@ -266,7 +275,7 @@
           "count": "1"
         }
       ],
-      "views_label": "851",
+      "views_label": "853",
       "posted_at": "2026-12-01T18:53:29+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1943"
@@ -293,7 +302,7 @@
           "count": "1"
         }
       ],
-      "views_label": "824",
+      "views_label": "826",
       "posted_at": "2026-12-01T15:43:34+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1942"
@@ -316,7 +325,7 @@
           "count": "1"
         }
       ],
-      "views_label": "831",
+      "views_label": "833",
       "posted_at": "2026-11-30T19:12:09+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1941"
@@ -335,7 +344,7 @@
           "count": "7"
         }
       ],
-      "views_label": "811",
+      "views_label": "842",
       "posted_at": "2026-11-28T12:17:23+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1940"
@@ -358,7 +367,7 @@
           "count": "3"
         }
       ],
-      "views_label": "1.06K",
+      "views_label": "1.07K",
       "posted_at": "2026-11-25T22:52:58+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1939"
