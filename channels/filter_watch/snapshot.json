@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-21T17:19:01.102Z",
+  "fetched_at": "2026-12-21T21:44:06.654Z",
   "channel": {
     "username": "filter_watch",
     "title": "فیلتربان",
@@ -10,6 +10,35 @@
     "subscriber_count": "3.05K"
   },
   "posts": [
+    {
+      "id": "filter_watch/1955",
+      "author_name": "فیلتربان",
+      "author_photo_url": "https://cdn4.telesco.pe/file/XAYOcjjcZxWn1P9iqOlPT8AVUYNmxaIWfiFzqxO_yjkWMwHpAhO-qrafFU5U7_FbLGF_rUwuH8ORYnnFfVbZaMvXZBkMUe0KEIGq3Ikj_6zD0de6W2twXVYhwHJ4r4zYepDOHXLcrG8rbiiHMCIS2o22ppS-_pddz9f67f3dOLoBdjuaUTKKGS7Yx7XVYOhg69TrjT1h22ljlrRFZCQlFoI5EY8qDZN7c6iTfzWsPEw4pgjp9ugLaosUJ7_OEqad0Hwels873u_EWaFjmDIZQR5s79AIEF37UmCiV3SSb2kaO4eLsjTqykHmNqYzUdMCzzI1fwCyU4LBTQ9l5HKBkQ.jpg",
+      "author_photo_path": "channels/filter_watch/media/b2da3903dc0a685fc8165d87.jpg",
+      "body_html": "",
+      "plain_text": "",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/filter_watch/1955",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn1.telesco.pe/file/OOHpvFz3tooKMJQ9GPNWsLX7cT4e0elTXnbrmmpRzSA4nTU5opTgQ6z4tTJDt0yTDz4Bsr_XcQfQPc6xfPX4hg0yvGmr9bkkbog2Cp03N30gmHQtL2VGBVqTFz-cY45d5ec0jrgnNxbSRVPRSCNvjMhY1mxStfAOC93aw7RrSXrfNp3Z4zdgKQZnPa8ZaX2cv8gZzj0p4LTKcWhuRYJAACOKark8N7AGabNsf82NtjNt8ZXu5iThHmBQDYH2alfOoQZtXibcqZLBzNiNjl467Y7i7B3zO_XeXqf0z-znxSl2mA_nJqNvy9U_qs_ZA0oiPF6ZCh29Xu10szRMWlrLTg",
+          "thumbnail_path": "channels/filter_watch/media/9fa1b04b0c6a720cd1908d1b.jpg",
+          "duration_label": "0:20",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "👍",
+          "count": "2"
+        }
+      ],
+      "views_label": "93",
+      "posted_at": "2026-12-21T19:04:28+00:00",
+      "edited": false,
+      "permalink": "https://t.me/filter_watch/1955"
+    },
     {
       "id": "filter_watch/1954",
       "author_name": "فیلتربان",
@@ -34,11 +63,15 @@
           "count": "4"
         },
         {
+          "emoji": "❤",
+          "count": "1"
+        },
+        {
           "emoji": "💔",
           "count": "1"
         }
       ],
-      "views_label": "128",
+      "views_label": "191",
       "posted_at": "2026-12-21T13:17:08+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1954"
@@ -61,7 +94,7 @@
           "count": "2"
         }
       ],
-      "views_label": "271",
+      "views_label": "303",
       "posted_at": "2026-12-19T18:28:32+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1953"
@@ -88,7 +121,7 @@
           "count": "1"
         }
       ],
-      "views_label": "648",
+      "views_label": "677",
       "posted_at": "2026-12-10T23:33:35+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1952"
@@ -111,7 +144,7 @@
           "count": "1"
         }
       ],
-      "views_label": "646",
+      "views_label": "668",
       "posted_at": "2026-12-10T17:56:57+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1951"
@@ -134,7 +167,7 @@
           "count": "1"
         }
       ],
-      "views_label": "589",
+      "views_label": "600",
       "posted_at": "2026-12-09T15:11:25+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1948"
@@ -167,7 +200,7 @@
           "count": "3"
         }
       ],
-      "views_label": "647",
+      "views_label": "657",
       "posted_at": "2026-12-08T20:00:32+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1947"
@@ -186,7 +219,7 @@
           "count": "4"
         }
       ],
-      "views_label": "530",
+      "views_label": "547",
       "posted_at": "2026-12-08T19:57:58+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1946"
@@ -205,7 +238,7 @@
           "count": "10"
         }
       ],
-      "views_label": "927",
+      "views_label": "941",
       "posted_at": "2026-12-03T15:31:47+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1945"
@@ -238,7 +271,7 @@
           "count": "4"
         }
       ],
-      "views_label": "848",
+      "views_label": "858",
       "posted_at": "2026-12-02T14:56:39+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1944"
@@ -275,7 +308,7 @@
           "count": "1"
         }
       ],
-      "views_label": "853",
+      "views_label": "857",
       "posted_at": "2026-12-01T18:53:29+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1943"
@@ -302,7 +335,7 @@
           "count": "1"
         }
       ],
-      "views_label": "826",
+      "views_label": "830",
       "posted_at": "2026-12-01T15:43:34+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1942"
@@ -325,7 +358,7 @@
           "count": "1"
         }
       ],
-      "views_label": "833",
+      "views_label": "861",
       "posted_at": "2026-11-30T19:12:09+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1941"
@@ -344,7 +377,7 @@
           "count": "7"
         }
       ],
-      "views_label": "842",
+      "views_label": "854",
       "posted_at": "2026-11-28T12:17:23+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1940"
@@ -390,7 +423,7 @@
           "count": "2"
         }
       ],
-      "views_label": "1.42K",
+      "views_label": "1.43K",
       "posted_at": "2026-11-19T15:18:55+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1938"
@@ -2866,75 +2899,6 @@
       "posted_at": "2026-05-04T17:46:02+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1827"
-    },
-    {
-      "id": "filter_watch/1821",
-      "author_name": "فیلتربان",
-      "author_photo_url": "https://cdn4.telesco.pe/file/mGAXzkUX8q5Uk7Q5QkjEhoWBLC1kQurM24enVFPd008aLJ71p5wZ9TroiGKhOQo2tcCN_a5fuZvPYuN6HLPkQNInLcjzxAE-0MqteB9cYfVBhC67utklNVxm8eyEhW6OTXXotWtberiQ8Yu6LACOdnynFdERd0tS6jo3z5mQA_jtTbjWbNoHjIp4W57hP8Du9LkOJPhcYzveiukd2A4wnwhy4GYa6eEqW4qpM38aIGcEIV1ZoupdR7xNWccN_HpD4R1x5NmjTECKYVeQVJoIqeXUpPMoN3TsBLESh_yrR9sW31HB7_VEI8FfA_dfmSIo6D1cKC1asRm7Tn00oaQGAQ.jpg",
-      "author_photo_path": "channels/filter_watch/media/c9fede3515cb5792b00ead7a.jpg",
-      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><b>اینترنت «پرو» برخلاف ظاهرش، نه راه‌حلی برای بهبود دسترسی بلکه ادامه همان سیاست محدودسازی و کنترل اینترنت در قالبی جدید است. مهم‌ترین ایراد آن، تبدیل اینترنت از یک حق عمومی به امتیازی گزینشی است؛ دسترسی بهتر نه بر اساس نیاز شهروندی، بلکه بر پایه مجوز، هویت و تأیید حکومتی تعریف می‌شود.<br><br>این مدل به‌طور مستقیم شکاف اجتماعی را عمیق‌تر می‌کند، چون گروهی خاص به اینترنت باکیفیت‌تر دسترسی دارند و اکثریت با اینترنت محدود و مختل باقی می‌مانند. در عین حال، این دسترسی «بهتر» هم آزاد نیست، بلکه کاملاً قابل ردیابی و تحت نظارت شدیدتر قرار دارد.<br><br>از نظر ساختاری نیز اینترنت پرو به تثبیت یک سیستم تبعیض‌آمیز کمک می‌کند؛ همان نهادی که اینترنت عمومی را محدود می‌کند، هم‌زمان تعیین می‌کند چه کسی مستثنا باشد. <br><br>در این میان چندین نهاد و سازمان با دریافت اینترنت پرو مخالفت کرده‌اند از جمله:<br>کانون وکلای دادگستری استان سمنان<br>کانون وکلای اصفهان<br>سازمان نظام پرستاری<br>انجمن صنفی طر</b>احان گرافیک<br><br><a href=\"https://t.me/Filter_Watch\" target=\"_blank\">@Filter_Watch</a></div>",
-      "plain_text": "اینترنت «پرو» برخلاف ظاهرش، نه راه‌حلی برای بهبود دسترسی بلکه ادامه همان سیاست محدودسازی و کنترل اینترنت در قالبی جدید است. مهم‌ترین ایراد آن، تبدیل اینترنت از یک حق عمومی به امتیازی گزینشی است؛ دسترسی بهتر نه بر اساس نیاز شهروندی، بلکه بر پایه مجوز، هویت و تأیید حکومتی تعریف می‌شود. این مدل به‌طور مستقیم شکاف اجتماعی را عمیق‌تر می‌کند، چون گروهی خاص به اینترنت باکیفیت‌تر دسترسی دارند و اکثریت با اینترنت محدود و مختل باقی می‌مانند. در عین حال، این دسترسی «بهتر» هم آزاد نیست، بلکه کاملاً قابل ردیابی و تحت نظارت شدیدتر قرار دارد. از نظر ساختاری نیز اینترنت پرو به تثبیت یک سیستم تبعیض‌آمیز کمک می‌کند؛ همان نهادی که اینترنت عمومی را محدود می‌کند، هم‌زمان تعیین می‌کند چه کسی مستثنا باشد. در این میان چندین نهاد و سازمان با دریافت اینترنت پرو مخالفت کرده‌اند از جمله: کانون وکلای دادگستری استان سمنان کانون وکلای اصفهان سازمان نظام پرستاری انجمن صنفی طراحان گرافیک @Filter_Watch",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/filter_watch/1821?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/IWxExcrgTY75E_vJxT_wGF5zXApGEX1Sef22kyQMyLhFF-ZN8mu6dAriNRpJb8_aLAhYLZKmLZr-R0BqCD09LmFfnlAYSxln3X1r4ARf6uLOs3M6KFI54w7xqzWYCIEcyWdDWuF4sXG2rdfF_4V-vgRg0q-ATL_e-TaKSXNh-g5uI8SBTR7-sC0SWga0TRXX3_d7NNWZl4RMGf3QA8Np-PvCt3M4FC0lvCT_2azKlPYi4lRuxa1clZuklOresqliJB1B2ZrTMuDF1V5_-TWRck5-aJTiDRXJ9ChkKFdyiwcz5Yyh5pRbUwWWQQ8QG4UR6FZwN1CBTjyUt4IXBRLUgg.jpg",
-          "thumbnail_path": "channels/filter_watch/media/0d1106ad628dc357b4e4f547.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/filter_watch/1822?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/jHh_qPcKmyzrdA_WQAUIiOMpMtXc_tOGdEjKg3CJjvnFZGRnAhIOBUxDq6mYzSRQFC29_-n4vwxamwJuerR4xpPMrwRBnABdqAyeUYImyuudKbP1vc8pN09m7XgbBVlOoZq2PWxS9MC6Jx9irFdHE7r1lyHLHpfMLOx-GD4aEgM4YLJk_H2R7B9b1K5-wZICAxz3Rtj-EYwZOrC5qU55b2v_pJW45Ax7nxFj1rGfj91gQMqtIHRJnv9I4kJq9ExYWbR7-n0xChb6ObCcYwASam8l2P04NCXxpLzqbWQ8tBNs-RzYwG3lcBOyNNUHS12oVTS2YZHRvxUcyE4i3rIIoQ.jpg",
-          "thumbnail_path": "channels/filter_watch/media/ecf67b250b2360644e91ac45.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/filter_watch/1823?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/OtVMj13Rr2WRVUmTqoax57hbg5cCoqkp6N60u7V8pm34PIZt03kPtfTf7YgE5tnEDAB6k2R7Fe-s3TKMvmR4WK-oPORCpaipH6onHm35ueYkQ1MtDne_4s4n19OmLF82Na_fNdnU1FLrJozldOZdbKejM1xfF-AfS1hqA4EcGLhuZhpic9OBXhf684-bbv-BtJkrCnbHG89cu9oIgOCpmoxeFJYfzwSWadjrDv7w5XfWQxpvmo2umDsyHwWG3yKYzLXNSSWIU-9ro3jYLwAQYjs2j5m96U3srzoc0mw0NITkH69Lgl39sbtV8ciuBSO5-gLvLALCKUoeQI0gHPDmtA.jpg",
-          "thumbnail_path": "channels/filter_watch/media/668594c6b8ec2ad2bc3206bb.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/filter_watch/1824?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/TuaLFSBPTP-jN83R38N0c4poA3NSJnHn9Ie9NWY13-Npdh7MnJs6fozIE8vue9nWpAS5VPwdudLtokwvghVNGjWi5ZfF_8cymfDunF9rcRW7DDH6iXGAg-QwVwWW9RMXrTZgAdtq7nZJq4pAGIn5Vo9BAhc3yNBwdQKhwV5URKQ0G8N5jmsrWpNeXCz9KEzpzUxg5NVg4XUmi4rMQDImTyfE1Jh7puKBanxR4QP7YNPt0ykshIAMhgvxMZAGtoJ28kxSp4E-Aa0km4vwWq3FZ2N1zxq2plz6ZF9QyUTA2jfGL6kLe7D60v8vtAp_LEyHVd-WF0CWK8NioRz98IJyHQ.jpg",
-          "thumbnail_path": "channels/filter_watch/media/3a9923b770a7f48280ff2659.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/filter_watch/1825?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/FcX9H3OXJBx31vgSEjsbLGKvV6Rf26D2JvdEPJt2PdcCPf00fVpCXEQ6AsU7sTtYIqxflCHm6hpNDChm4duSjqrNv7E-YojCdJbaC7eepoOLKstXu-Rd_nJqbQWR3PZLIg3trnN3JB9lAeUIHucgaHeMlZVbVVjoMqElHbnWOjTZW1-9jX-VGBGXvQWITZa5a58gIYCjF5U5MyiYpXo3M-9AUFP30PUoG_x6V2QDNbU1mFbo1avHR_4R0GwWU3ti_Ijt4fgqoOKFI-clpwYwFUmzWY3ebxrSX33O_U2zn-u2nvNYwr-ATB7X2HlVHoPbp9yKnKH1XOZBwrtxR1HyVw.jpg",
-          "thumbnail_path": "channels/filter_watch/media/c1fe1f474d96acc1e2b00d13.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "8"
-        },
-        {
-          "emoji": "👍",
-          "count": "1"
-        }
-      ],
-      "views_label": "5.45K",
-      "posted_at": "2026-04-29T16:47:01+00:00",
-      "edited": false,
-      "permalink": "https://t.me/filter_watch/1821"
     }
   ]
 }
