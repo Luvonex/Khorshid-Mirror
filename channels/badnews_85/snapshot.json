@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-21T21:44:00.391Z",
+  "fetched_at": "2026-12-21T23:43:32.993Z",
   "channel": {
     "username": "badnews_85",
     "title": "BadNews85 | بدنیوز",
@@ -10,6 +10,41 @@
     "subscriber_count": "218K"
   },
   "posts": [
+    {
+      "id": "BadNews_85/31159",
+      "author_name": "BadNews85 | بدنیوز",
+      "author_photo_url": "https://cdn4.telesco.pe/file/KdElnFoDz0G78XSkuiivmtGt-2_-DmVcTPWHPAIIvDUIUkkXmMRF-x7C3JYBjGpoJZP58apRG2t5QzzAn4ABVLIRNR5ds3ju3_h3b4718-65QouQIJ15rdtRmpSnTQfMDM5jCzLvkoM3m-wP4q0BKGh9l_cUdERCwgSr1tXOsRWl0Fj574X3-lrQJgnNRTXQ_0-YGY1kHbRTnfxx4pJbzqjKpIrDgoCuYnajHALTCVVA97n7eZzzrG9gx_VIOWENAifSpFLq3eTCK0SBc_ph1U5XnTGdRhkYjBUkOxOrj7J8Lm7Rg7XZlu4788LfAubjZFNeuJvLOthUy43kyGcWnw.jpg",
+      "author_photo_path": "channels/badnews_85/media/70578bb0ea4635f6ab9f3b70.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> سپاه به سمت پایگاهای آمریکایی تو کویت حمله ی موشکی‌ کرده.<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
+      "plain_text": "🔴 سپاه به سمت پایگاهای آمریکایی تو کویت حمله ی موشکی‌ کرده. @BadNews_85",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "126"
+        },
+        {
+          "emoji": "❤",
+          "count": "22"
+        },
+        {
+          "emoji": "🔥",
+          "count": "9"
+        },
+        {
+          "emoji": "💔",
+          "count": "2"
+        },
+        {
+          "emoji": "👍",
+          "count": "1"
+        }
+      ],
+      "views_label": "7.28K",
+      "posted_at": "2026-12-21T22:05:03+00:00",
+      "edited": false,
+      "permalink": "https://t.me/BadNews_85/31159"
+    },
     {
       "id": "BadNews_85/31156",
       "author_name": "BadNews85 | بدنیوز",
@@ -49,14 +84,18 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "74"
+          "count": "192"
         },
         {
           "emoji": "❤",
-          "count": "6"
+          "count": "14"
+        },
+        {
+          "emoji": "🤯",
+          "count": "2"
         }
       ],
-      "views_label": "3.18K",
+      "views_label": "10.4K",
       "posted_at": "2026-12-21T21:26:02+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/31156"
@@ -79,8 +118,17 @@
           "aspect_ratio": 1
         }
       ],
-      "reactions": [],
-      "views_label": "3.18K",
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "3"
+        },
+        {
+          "emoji": "💔",
+          "count": "1"
+        }
+      ],
+      "views_label": "10.1K",
       "posted_at": "2026-12-21T21:25:52+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/31155"
@@ -96,22 +144,26 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "418"
+          "count": "527"
         },
         {
           "emoji": "🤣",
-          "count": "42"
+          "count": "55"
         },
         {
           "emoji": "💔",
-          "count": "21"
+          "count": "30"
         },
         {
           "emoji": "❤",
-          "count": "11"
+          "count": "16"
+        },
+        {
+          "emoji": "👍",
+          "count": "1"
         }
       ],
-      "views_label": "8.09K",
+      "views_label": "13.1K",
       "posted_at": "2026-12-21T20:35:11+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/31154"
@@ -127,30 +179,30 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "114"
+          "count": "134"
         },
         {
           "emoji": "💔",
-          "count": "65"
+          "count": "79"
         },
         {
           "emoji": "🤣",
-          "count": "19"
+          "count": "23"
         },
         {
           "emoji": "🤯",
-          "count": "13"
+          "count": "19"
         },
         {
           "emoji": "❤",
-          "count": "6"
+          "count": "11"
         },
         {
           "emoji": "👍",
           "count": "2"
         }
       ],
-      "views_label": "10.3K",
+      "views_label": "15.2K",
       "posted_at": "2026-12-21T20:14:32+00:00",
       "edited": true,
       "permalink": "https://t.me/BadNews_85/31153"
@@ -170,23 +222,23 @@
         },
         {
           "emoji": "❤",
-          "count": "599"
+          "count": "717"
         },
         {
           "emoji": "🤣",
-          "count": "39"
-        },
-        {
-          "emoji": "🔥",
-          "count": "20"
+          "count": "43"
         },
         {
           "emoji": "💔",
-          "count": "16"
+          "count": "22"
+        },
+        {
+          "emoji": "🔥",
+          "count": "21"
         },
         {
           "emoji": "😭",
-          "count": "7"
+          "count": "8"
         },
         {
           "emoji": "👍",
@@ -201,7 +253,7 @@
           "count": "1"
         }
       ],
-      "views_label": "7.23K",
+      "views_label": "9.62K",
       "posted_at": "2026-12-21T19:55:06+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/31152"
@@ -236,22 +288,26 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "208"
+          "count": "241"
         },
         {
           "emoji": "❤",
-          "count": "14"
+          "count": "15"
         },
         {
           "emoji": "🤯",
-          "count": "7"
+          "count": "8"
+        },
+        {
+          "emoji": "🔥",
+          "count": "1"
         },
         {
           "emoji": "🍓",
           "count": "1"
         }
       ],
-      "views_label": "12.7K",
+      "views_label": "16K",
       "posted_at": "2026-12-21T19:34:51+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/31150"
@@ -286,11 +342,11 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "175"
+          "count": "196"
         },
         {
           "emoji": "🤣",
-          "count": "10"
+          "count": "14"
         },
         {
           "emoji": "🤯",
@@ -302,10 +358,14 @@
         },
         {
           "emoji": "👍",
+          "count": "2"
+        },
+        {
+          "emoji": "😭",
           "count": "1"
         }
       ],
-      "views_label": "13.9K",
+      "views_label": "16.7K",
       "posted_at": "2026-12-21T18:28:14+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/31148"
@@ -340,26 +400,26 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "337"
+          "count": "368"
         },
         {
           "emoji": "🔥",
-          "count": "25"
+          "count": "26"
         },
         {
           "emoji": "❤",
-          "count": "10"
+          "count": "11"
         },
         {
           "emoji": "🤯",
-          "count": "4"
+          "count": "5"
         },
         {
           "emoji": "💔",
           "count": "3"
         }
       ],
-      "views_label": "15.2K",
+      "views_label": "17.6K",
       "posted_at": "2026-12-21T17:06:04+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/31146"
@@ -385,23 +445,23 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "284"
+          "count": "301"
         },
         {
           "emoji": "🔥",
-          "count": "143"
+          "count": "154"
         },
         {
           "emoji": "🤣",
-          "count": "25"
+          "count": "26"
         },
         {
           "emoji": "💔",
-          "count": "18"
+          "count": "23"
         },
         {
           "emoji": "❤",
-          "count": "12"
+          "count": "14"
         },
         {
           "emoji": "❤‍🔥",
@@ -412,7 +472,7 @@
           "count": "6"
         }
       ],
-      "views_label": "15.7K",
+      "views_label": "17.8K",
       "posted_at": "2026-12-21T16:32:19+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/31145"
@@ -465,19 +525,19 @@
       "reactions": [
         {
           "emoji": "😭",
-          "count": "82"
+          "count": "92"
         },
         {
           "emoji": "❤",
-          "count": "53"
+          "count": "54"
         },
         {
           "emoji": "❤‍🔥",
-          "count": "12"
+          "count": "13"
         },
         {
           "emoji": "🤣",
-          "count": "6"
+          "count": "7"
         },
         {
           "emoji": "🍓",
@@ -492,7 +552,7 @@
           "count": "1"
         }
       ],
-      "views_label": "14.7K",
+      "views_label": "16.4K",
       "posted_at": "2026-12-21T16:06:50+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/31141"
@@ -521,7 +581,7 @@
           "count": "3"
         }
       ],
-      "views_label": "14.5K",
+      "views_label": "16.3K",
       "posted_at": "2026-12-21T16:06:49+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/31140"
@@ -4666,59 +4726,6 @@
       "posted_at": "2026-12-16T11:13:32+00:00",
       "edited": false,
       "permalink": "https://t.me/BadNews_85/31019"
-    },
-    {
-      "id": "BadNews_85/31018",
-      "author_name": "BadNews85 | بدنیوز",
-      "author_photo_url": "https://cdn4.telesco.pe/file/eSySt2AIDHtyPBGFo0K3mNYls7L91l4fSMkFhfGUNiM5m5J3gf8eiWODXsqmVvrEBhwTCi0zcc-C4NlUErbEksa8J9Zx_dGOM4FqjrrwH_6V1LuDYsWG4FlNh4CLiCUZEcW64KN6ofVIE8EYB5CAXkdcgzyrVVJ29sl67NLXWja9_e7cHrxTiy-3VJRgZ8IXcZGRwjrfK2hAyXwUj8hCX8z7jbraiuvLMv3VXNXXOJmDvGuwdcPSh9sx4HP1HXsjErDeC9JTet2NiG3dhYwzzVA63C72g8Ht0nUnL03Tv1gM80ooA9lAQ3KhsteJk8G71emRyNnPmfTYlhVJ6wsvlQ.jpg",
-      "author_photo_path": "channels/badnews_85/media/8e9487100edb252d380e31ac.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>این چی‌بود من خوندم <br><br> دختره فروردین امسال یکی از کلیه هاشو به دوست پسرش اهدا کرد الان دوس پسرش رفته با یکی دیگه ازدواج کرده و کارت دعوت هم برای دختره فرستاده....<br><br><a href=\"https://t.me/BadNews_85\" target=\"_blank\">@BadNews_85</a>",
-      "plain_text": "🔴این چی‌بود من خوندم دختره فروردین امسال یکی از کلیه هاشو به دوست پسرش اهدا کرد الان دوس پسرش رفته با یکی دیگه ازدواج کرده و کارت دعوت هم برای دختره فرستاده.... @BadNews_85",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/BadNews_85/31018",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/fP0XiAnddpe1DPTuF1GW_PBqLmg9OEW2woBbzsUifi8yekDrW919mCLENylC0f4PVStM4byexQsUeZmf1EQ32cOLxd9uxzjDLzWZWL0Wsm58PYGgF1pBEHXcaBel5T_m5d80e8TvW7H_4HSdXEigSwsTfG1mDzwpM13ZuxXUSCftKRYowu_gsQW83lqBxsUqKvXPOBrATxuZXMvMlVwaT9JkG5SRctL4SJKUaUb5GO0lAQdMBv4alyABuXYDCuHQh3XkI285wBkj2ll_n-OgzKarlXSeLKQ6hP3_oEm4q-yziiw_JkamRhR_zA252Go_U2h2KMq_Edy4Ia21a4Y-6Q.jpg",
-          "thumbnail_path": "channels/badnews_85/media/eca13d26fe10661b8b0b1ee0.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8212499999999731
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤯",
-          "count": "533"
-        },
-        {
-          "emoji": "💔",
-          "count": "202"
-        },
-        {
-          "emoji": "🤣",
-          "count": "33"
-        },
-        {
-          "emoji": "😭",
-          "count": "6"
-        },
-        {
-          "emoji": "❤",
-          "count": "4"
-        },
-        {
-          "emoji": "🥰",
-          "count": "1"
-        },
-        {
-          "emoji": "🍓",
-          "count": "1"
-        }
-      ],
-      "views_label": "16.6K",
-      "posted_at": "2026-12-16T10:22:07+00:00",
-      "edited": false,
-      "permalink": "https://t.me/BadNews_85/31018"
     }
   ]
 }
