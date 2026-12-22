@@ -1,33 +1,33 @@
 {
   "schema": 2,
-  "generated_at": "2026-12-22T11:58:01.789Z",
+  "generated_at": "2026-12-22T17:17:02.168Z",
   "channels": [
     {
       "username": "alonews",
       "title": "اخبار جنگ الونیوز AloNews",
-      "last_fetched_at": "2026-12-22T11:57:36.210Z",
+      "last_fetched_at": "2026-12-22T17:16:30.840Z",
       "post_count": 100,
-      "media_count": 41,
+      "media_count": 43,
       "snapshot_path": "channels/alonews/snapshot.json",
       "avatar_url": "channels/alonews/media/8dbd359f1f2d1726ef9f5cf0.jpg",
-      "subscriber_count": "891K"
+      "subscriber_count": "890K"
     },
     {
       "username": "badnews_85",
       "title": "BadNews85 | بدنیوز",
-      "last_fetched_at": "2026-12-22T11:57:36.149Z",
+      "last_fetched_at": "2026-12-22T17:16:29.675Z",
       "post_count": 100,
-      "media_count": 130,
+      "media_count": 128,
       "snapshot_path": "channels/badnews_85/snapshot.json",
-      "avatar_url": "channels/badnews_85/media/70578bb0ea4635f6ab9f3b70.jpg",
+      "avatar_url": "channels/badnews_85/media/ff12219a86503ece13ae18df.jpg",
       "subscriber_count": "218K"
     },
     {
       "username": "bbcpersian",
       "title": "BBCPersian",
-      "last_fetched_at": "2026-12-22T11:57:36.080Z",
+      "last_fetched_at": "2026-12-22T17:16:29.043Z",
       "post_count": 100,
-      "media_count": 117,
+      "media_count": 118,
       "snapshot_path": "channels/bbcpersian/snapshot.json",
       "avatar_url": "channels/bbcpersian/media/edddba5451b3b88fd8ae112b.jpg",
       "subscriber_count": "766K"
@@ -35,7 +35,7 @@
     {
       "username": "bidarzani",
       "title": "بيدارزنى",
-      "last_fetched_at": "2026-12-22T11:57:38.367Z",
+      "last_fetched_at": "2026-12-22T17:16:31.968Z",
       "post_count": 61,
       "media_count": 30,
       "snapshot_path": "channels/bidarzani/snapshot.json",
@@ -45,9 +45,9 @@
     {
       "username": "daadbaan2021",
       "title": "دادبان؛ مرکز مشاوره و آموزش حقوقی ویژه کنش‌گران",
-      "last_fetched_at": "2026-12-22T11:57:38.216Z",
+      "last_fetched_at": "2026-12-22T17:16:32.365Z",
       "post_count": 100,
-      "media_count": 106,
+      "media_count": 104,
       "snapshot_path": "channels/daadbaan2021/snapshot.json",
       "avatar_url": "channels/daadbaan2021/media/2ed4c992423ba21f528999d0.jpg",
       "subscriber_count": "5.29K"
@@ -55,7 +55,7 @@
     {
       "username": "dejradio",
       "title": "DEJ",
-      "last_fetched_at": "2026-12-22T11:57:39.193Z",
+      "last_fetched_at": "2026-12-22T17:16:32.922Z",
       "post_count": 100,
       "media_count": 102,
       "snapshot_path": "channels/dejradio/snapshot.json",
@@ -65,9 +65,9 @@
     {
       "username": "drtel",
       "title": "𝐃𝐫 𝐓𝐞𝐥",
-      "last_fetched_at": "2026-12-22T11:57:40.922Z",
+      "last_fetched_at": "2026-12-22T17:16:33.818Z",
       "post_count": 100,
-      "media_count": 110,
+      "media_count": 109,
       "snapshot_path": "channels/drtel/snapshot.json",
       "avatar_url": "channels/drtel/media/bca23f0b1174886f7e0322d2.jpg",
       "subscriber_count": "812K"
@@ -75,7 +75,7 @@
     {
       "username": "farsi_iranwire",
       "title": "Iranwire",
-      "last_fetched_at": "2026-12-22T11:57:40.140Z",
+      "last_fetched_at": "2026-12-22T17:16:36.066Z",
       "post_count": 100,
       "media_count": 100,
       "snapshot_path": "channels/farsi_iranwire/snapshot.json",
@@ -85,9 +85,9 @@
     {
       "username": "farsivoa",
       "title": "Farsi VOA",
-      "last_fetched_at": "2026-12-22T11:57:41.807Z",
+      "last_fetched_at": "2026-12-22T17:16:34.909Z",
       "post_count": 100,
-      "media_count": 66,
+      "media_count": 67,
       "snapshot_path": "channels/farsivoa/snapshot.json",
       "avatar_url": "channels/farsivoa/media/d71b43b2d69fe3d74c42a755.jpg",
       "subscriber_count": "134K"
@@ -95,7 +95,7 @@
     {
       "username": "filter_watch",
       "title": "فیلتربان",
-      "last_fetched_at": "2026-12-22T11:57:42.153Z",
+      "last_fetched_at": "2026-12-22T17:16:35.679Z",
       "post_count": 100,
       "media_count": 61,
       "snapshot_path": "channels/filter_watch/snapshot.json",
@@ -105,29 +105,29 @@
     {
       "username": "followupiran",
       "title": "کمیته پیگیری وضعیت بازداشت‌شدگان",
-      "last_fetched_at": "2026-12-22T11:57:43.128Z",
+      "last_fetched_at": "2026-12-22T17:16:37.341Z",
       "post_count": 60,
       "media_count": 52,
       "snapshot_path": "channels/followupiran/snapshot.json",
-      "avatar_url": "channels/followupiran/media/5ae3c23222316b7fd55492ee.jpg",
+      "avatar_url": "channels/followupiran/media/e77df71808a8d683b6a3aa4f.jpg",
       "subscriber_count": "6.42K"
     },
     {
       "username": "futballi18",
       "title": "𝗙𝗨𝗧𝗕𝗔𝗟𝗟𝗜 𝟭𝟴+",
-      "last_fetched_at": "2026-12-22T11:57:43.927Z",
+      "last_fetched_at": "2026-12-22T17:16:38.143Z",
       "post_count": 100,
-      "media_count": 85,
+      "media_count": 93,
       "snapshot_path": "channels/futballi18/snapshot.json",
       "avatar_url": "channels/futballi18/media/061f3d6a387e8a6a5b81d8cd.jpg",
-      "subscriber_count": "519K"
+      "subscriber_count": "520K"
     },
     {
       "username": "hranews",
       "title": "خبرگزاری هرانا",
-      "last_fetched_at": "2026-12-22T11:57:44.094Z",
+      "last_fetched_at": "2026-12-22T17:16:38.293Z",
       "post_count": 100,
-      "media_count": 53,
+      "media_count": 54,
       "snapshot_path": "channels/hranews/snapshot.json",
       "avatar_url": "channels/hranews/media/812d9f8b96e286936ecd60be.jpg",
       "subscriber_count": "29.6K"
@@ -135,9 +135,9 @@
     {
       "username": "indypersian",
       "title": "IndyPersian",
-      "last_fetched_at": "2026-12-22T11:57:44.594Z",
+      "last_fetched_at": "2026-12-22T17:16:39.290Z",
       "post_count": 100,
-      "media_count": 85,
+      "media_count": 86,
       "snapshot_path": "channels/indypersian/snapshot.json",
       "avatar_url": "channels/indypersian/media/2efe463e79c3deaf917e9373.jpg",
       "subscriber_count": "72.8K"
@@ -145,17 +145,17 @@
     {
       "username": "iranianminds",
       "title": "Iranian Minds",
-      "last_fetched_at": "2026-12-22T11:57:46.186Z",
+      "last_fetched_at": "2026-12-22T17:16:40.066Z",
       "post_count": 100,
-      "media_count": 64,
+      "media_count": 50,
       "snapshot_path": "channels/iranianminds/snapshot.json",
-      "avatar_url": "channels/iranianminds/media/304a416602565ca252f02a16.jpg",
+      "avatar_url": "channels/iranianminds/media/e97b301c6df5bafddbbf465d.jpg",
       "subscriber_count": "226K"
     },
     {
       "username": "iranintltv",
       "title": "Iran International ایران اینترنشنال",
-      "last_fetched_at": "2026-12-22T11:57:46.583Z",
+      "last_fetched_at": "2026-12-22T17:16:41.999Z",
       "post_count": 100,
       "media_count": 96,
       "snapshot_path": "channels/iranintltv/snapshot.json",
@@ -165,7 +165,7 @@
     {
       "username": "iranlix",
       "title": "ایرانلیکس",
-      "last_fetched_at": "2026-12-22T11:57:46.928Z",
+      "last_fetched_at": "2026-12-22T17:16:42.800Z",
       "post_count": 100,
       "media_count": 103,
       "snapshot_path": "channels/iranlix/snapshot.json",
@@ -175,19 +175,19 @@
     {
       "username": "kianmeli1",
       "title": "کیان ملی 1",
-      "last_fetched_at": "2026-12-22T11:57:48.431Z",
+      "last_fetched_at": "2026-12-22T17:16:42.334Z",
       "post_count": 100,
       "media_count": 70,
       "snapshot_path": "channels/kianmeli1/snapshot.json",
-      "avatar_url": "channels/kianmeli1/media/846587ec2b6c7f3beb0e14b2.jpg",
+      "avatar_url": "channels/kianmeli1/media/a06f149686c0e75d16ede19c.jpg",
       "subscriber_count": "310K"
     },
     {
       "username": "mamlekate",
       "title": "مملکته",
-      "last_fetched_at": "2026-12-22T11:57:49.232Z",
+      "last_fetched_at": "2026-12-22T17:16:46.631Z",
       "post_count": 100,
-      "media_count": 69,
+      "media_count": 76,
       "snapshot_path": "channels/mamlekate/snapshot.json",
       "avatar_url": "channels/mamlekate/media/9ee9dfb4c02f5c62593bed5f.jpg",
       "subscriber_count": "553K"
@@ -195,17 +195,17 @@
     {
       "username": "manototv",
       "title": "تلویزیون منوتو",
-      "last_fetched_at": "2026-12-22T11:57:49.263Z",
+      "last_fetched_at": "2026-12-22T17:16:44.808Z",
       "post_count": 100,
-      "media_count": 310,
+      "media_count": 301,
       "snapshot_path": "channels/manototv/snapshot.json",
       "avatar_url": "channels/manototv/media/efba058d0feb11c942343e27.jpg",
-      "subscriber_count": "366K"
+      "subscriber_count": "365K"
     },
     {
       "username": "media_hb",
       "title": "مدیا هاب | اخبار جنگ",
-      "last_fetched_at": "2026-12-22T11:57:52.667Z",
+      "last_fetched_at": "2026-12-22T17:16:47.145Z",
       "post_count": 100,
       "media_count": 34,
       "snapshot_path": "channels/media_hb/snapshot.json",
@@ -215,9 +215,9 @@
     {
       "username": "mizangorup",
       "title": "💻 MIZAN | میزان 💻",
-      "last_fetched_at": "2026-12-22T11:57:51.208Z",
+      "last_fetched_at": "2026-12-22T17:16:47.231Z",
       "post_count": 100,
-      "media_count": 70,
+      "media_count": 71,
       "snapshot_path": "channels/mizangorup/snapshot.json",
       "avatar_url": "channels/mizangorup/media/e35a58fd7615577a3f760dfb.jpg",
       "subscriber_count": "240K"
@@ -225,7 +225,7 @@
     {
       "username": "mwarmonitor",
       "title": "نظامی - سیاسی",
-      "last_fetched_at": "2026-12-22T11:57:51.805Z",
+      "last_fetched_at": "2026-12-22T17:16:48.928Z",
       "post_count": 100,
       "media_count": 27,
       "snapshot_path": "channels/mwarmonitor/snapshot.json",
@@ -235,29 +235,29 @@
     {
       "username": "netblocks",
       "title": "NetBlocks",
-      "last_fetched_at": "2026-12-22T11:57:52.983Z",
+      "last_fetched_at": "2026-12-22T17:16:49.221Z",
       "post_count": 100,
       "media_count": 98,
       "snapshot_path": "channels/netblocks/snapshot.json",
       "avatar_url": "channels/netblocks/media/9fd34c2ed569c06fc8530f33.jpg",
-      "subscriber_count": "46.2K"
+      "subscriber_count": "46.1K"
     },
     {
       "username": "officialrezapahlavi",
       "title": "Reza Pahlavi | رضا پهلوی",
-      "last_fetched_at": "2026-12-22T11:57:53.871Z",
+      "last_fetched_at": "2026-12-22T17:16:52.140Z",
       "post_count": 71,
       "media_count": 108,
       "snapshot_path": "channels/officialrezapahlavi/snapshot.json",
-      "avatar_url": "channels/officialrezapahlavi/media/71d1507690d00b11c2c8b1dc.jpg",
+      "avatar_url": "channels/officialrezapahlavi/media/6dbf8efa1cf7757a15586564.jpg",
       "subscriber_count": "363K"
     },
     {
       "username": "persian_trend_official",
       "title": "کانال رسمی پرشین ترند",
-      "last_fetched_at": "2026-12-22T11:57:54.906Z",
+      "last_fetched_at": "2026-12-22T17:16:50.819Z",
       "post_count": 100,
-      "media_count": 87,
+      "media_count": 88,
       "snapshot_path": "channels/persian_trend_official/snapshot.json",
       "avatar_url": "channels/persian_trend_official/media/7cb240c38e6a568276e7e856.jpg",
       "subscriber_count": "75.9K"
@@ -265,7 +265,7 @@
     {
       "username": "persianvpnhub",
       "title": "VPNhub | فیلترشکن رایگان",
-      "last_fetched_at": "2026-12-22T11:57:55.538Z",
+      "last_fetched_at": "2026-12-22T17:16:51.718Z",
       "post_count": 100,
       "media_count": 0,
       "snapshot_path": "channels/persianvpnhub/snapshot.json",
@@ -275,7 +275,7 @@
     {
       "username": "pm_afshaa",
       "title": "PMTV NEWS 🦁☀️",
-      "last_fetched_at": "2026-12-22T11:57:55.922Z",
+      "last_fetched_at": "2026-12-22T17:16:53.038Z",
       "post_count": 100,
       "media_count": 22,
       "snapshot_path": "channels/pm_afshaa/snapshot.json",
@@ -285,9 +285,9 @@
     {
       "username": "radiofarda",
       "title": "RadioFarda",
-      "last_fetched_at": "2026-12-22T11:57:56.912Z",
+      "last_fetched_at": "2026-12-22T17:16:55.433Z",
       "post_count": 100,
-      "media_count": 59,
+      "media_count": 61,
       "snapshot_path": "channels/radiofarda/snapshot.json",
       "avatar_url": "channels/radiofarda/media/274922e51da72fed6913baa4.jpg",
       "subscriber_count": "109K"
@@ -295,9 +295,9 @@
     {
       "username": "rodast_omiddana",
       "title": "omid dana امید دانا",
-      "last_fetched_at": "2026-12-22T11:57:56.880Z",
+      "last_fetched_at": "2026-12-22T17:16:54.366Z",
       "post_count": 100,
-      "media_count": 82,
+      "media_count": 80,
       "snapshot_path": "channels/rodast_omiddana/snapshot.json",
       "avatar_url": "channels/rodast_omiddana/media/2bc34d9333528596394faa42.jpg",
       "subscriber_count": "260K"
@@ -305,9 +305,9 @@
     {
       "username": "sahamnewsorg",
       "title": "سهام نیوز",
-      "last_fetched_at": "2026-12-22T11:57:57.822Z",
+      "last_fetched_at": "2026-12-22T17:16:55.326Z",
       "post_count": 100,
-      "media_count": 58,
+      "media_count": 56,
       "snapshot_path": "channels/sahamnewsorg/snapshot.json",
       "avatar_url": "channels/sahamnewsorg/media/b2918b8cdc9e0478d7e01ff6.jpg",
       "subscriber_count": "219K"
@@ -315,9 +315,9 @@
     {
       "username": "stop_qeshmm",
       "title": "STOP_QESHM",
-      "last_fetched_at": "2026-12-22T11:57:58.644Z",
+      "last_fetched_at": "2026-12-22T17:16:56.914Z",
       "post_count": 100,
-      "media_count": 124,
+      "media_count": 142,
       "snapshot_path": "channels/stop_qeshmm/snapshot.json",
       "avatar_url": "channels/stop_qeshmm/media/7034634c9247e76b4cf382cf.jpg",
       "subscriber_count": "91.2K"
@@ -325,32 +325,32 @@
     {
       "username": "tavaana_tavaanatech",
       "title": "آموزشکده توانا",
-      "last_fetched_at": "2026-12-22T11:57:58.819Z",
+      "last_fetched_at": "2026-12-22T17:16:57.283Z",
       "post_count": 100,
-      "media_count": 189,
+      "media_count": 183,
       "snapshot_path": "channels/tavaana_tavaanatech/snapshot.json",
-      "avatar_url": "channels/tavaana_tavaanatech/media/da15700b40a22306a2f662db.jpg",
+      "avatar_url": "channels/tavaana_tavaanatech/media/1de6e146a9740cefec60362b.jpg",
       "subscriber_count": "47K"
     },
     {
       "username": "vahidonline",
       "title": "Vahid Online وحید آنلاین",
-      "last_fetched_at": "2026-12-22T11:57:59.433Z",
+      "last_fetched_at": "2026-12-22T17:16:58.984Z",
       "post_count": 100,
       "media_count": 122,
       "snapshot_path": "channels/vahidonline/snapshot.json",
-      "avatar_url": "channels/vahidonline/media/f7a3de0766068a626b3ca8a6.jpg",
+      "avatar_url": "channels/vahidonline/media/b01500b187fa3491d8a0d9b5.jpg",
       "subscriber_count": "1.36M"
     },
     {
       "username": "withyashar",
       "title": "WarRoom with YASHAR",
-      "last_fetched_at": "2026-12-22T11:58:00.334Z",
+      "last_fetched_at": "2026-12-22T17:16:59.984Z",
       "post_count": 100,
-      "media_count": 33,
+      "media_count": 36,
       "snapshot_path": "channels/withyashar/snapshot.json",
       "avatar_url": "channels/withyashar/media/a93bfc887710d2c9cdbce3e2.jpg",
-      "subscriber_count": "513K"
+      "subscriber_count": "515K"
     }
   ]
 }
