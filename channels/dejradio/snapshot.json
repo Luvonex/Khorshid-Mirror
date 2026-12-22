@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-22T17:16:32.922Z",
+  "fetched_at": "2026-12-22T18:44:47.764Z",
   "channel": {
     "username": "dejradio",
     "title": "DEJ",
@@ -10,6 +10,39 @@
     "subscriber_count": "15.8K"
   },
   "posts": [
+    {
+      "id": "DEJradio/10101",
+      "author_name": "DEJ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/X7DWZnQ0PNvu47j-Tmy0GoNkKmFXJqxs3QeIjebBHA-XtQdXVt0J0ZdmbM7AW4VfaGpGyndXykdm0vO5Kr3AH8Q-qyn57ZY3ybrzbSk6BXsryz2yNzMkDigM_dXGcU2ACndnk2vZEqr8uVqW_zvDRNQy6oH2lw_XmyDZ9HtN5EMZIaH-JM4jigcmheKkpqedjgHoVE-e1jU-BdQgh0_nQaR-w04h-ZfrgYyMJCQ5gLSIz0QB4NkDBMjN-okN1hWnRf-L4btPIpKZ2Ja5hg8MQUBMwI6rX7aEYf53xj3F-r4j2ChrqBmYyQM0eOGgMpacbZa7GphZGpuON0wAOp_xkA.jpg",
+      "author_photo_path": "channels/dejradio/media/7fde703de2fee0b49a59e654.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5949286409478082944\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AD95.png')\"><b>⭕️</b></i></tg-emoji><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9598.png')\"><b>🕘</b></i> خبر ۲۱<br><br>سه‌شنبه یکم دی‌ماه ۱۴۰۵<br><br><a href=\"?q=%23%D8%AE%D8%A8%D8%B1%DB%B2%DB%B1\">#خبر۲۱</a><br><a href=\"https://t.me/DEJradio\" target=\"_blank\">@DEJradio</a>",
+      "plain_text": "⭕️🕘 خبر ۲۱ سه‌شنبه یکم دی‌ماه ۱۴۰۵ #خبر۲۱ @DEJradio",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/DEJradio/10101",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/mZ-0TkNXTUajWw2YK7V5ef_QzkjcqOmWWp3Wc7CkURLQGpawoluiJW9tfZ61WAxJgtFXhUVAEEw7B6L6WWLi0wM-RDwmjq6LQdPdM_3rmGqCHaa2VXiaIUK4fCVRUhdCX5LBWq4hU7v4VStjnl0agWB7swMJPM04WcjTokQbL8kC2ZUGdp9JrC2jWLJy133aWDggtVZxrS5EHj3z4hlaKWdLb98m56gP1M0YxySNPyJf2Y4mlr6HbUjrPb3-NmEOcO9TObWSxuc3AMmCAHCuN0pgOjCcIJvBGCmjJTRxgUw3HZbD66ET1PIJUsHbc5SUZbir_uVPV12E4EnAbF9fWA",
+          "thumbnail_path": "channels/dejradio/media/957fea0da142036502486148.jpg",
+          "duration_label": "3:20",
+          "aspect_ratio": 1.7777777777777777
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "13"
+        },
+        {
+          "emoji": "👍",
+          "count": "3"
+        }
+      ],
+      "views_label": "516",
+      "posted_at": "2026-12-22T17:55:12+00:00",
+      "edited": false,
+      "permalink": "https://t.me/DEJradio/10101"
+    },
     {
       "id": "DEJradio/10100",
       "author_name": "DEJ",
@@ -31,18 +64,18 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "31"
+          "count": "43"
         },
         {
           "emoji": "👏",
-          "count": "13"
+          "count": "16"
         },
         {
           "emoji": "❤",
-          "count": "2"
+          "count": "5"
         }
       ],
-      "views_label": "1.59K",
+      "views_label": "2.26K",
       "posted_at": "2026-12-22T15:37:37+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10100"
@@ -68,11 +101,11 @@
       "reactions": [
         {
           "emoji": "🤬",
-          "count": "22"
+          "count": "30"
         },
         {
           "emoji": "😢",
-          "count": "5"
+          "count": "6"
         },
         {
           "emoji": "💔",
@@ -83,7 +116,7 @@
           "count": "1"
         }
       ],
-      "views_label": "919",
+      "views_label": "1.2K",
       "posted_at": "2026-12-22T14:46:37+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10099"
@@ -109,14 +142,18 @@
       "reactions": [
         {
           "emoji": "🤮",
-          "count": "38"
+          "count": "44"
         },
         {
           "emoji": "🤬",
-          "count": "15"
+          "count": "18"
+        },
+        {
+          "emoji": "❤",
+          "count": "1"
         }
       ],
-      "views_label": "1.04K",
+      "views_label": "1.33K",
       "posted_at": "2026-12-22T14:30:55+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10098"
@@ -142,14 +179,14 @@
       "reactions": [
         {
           "emoji": "🖕",
-          "count": "31"
+          "count": "35"
         },
         {
           "emoji": "😁",
-          "count": "6"
+          "count": "10"
         }
       ],
-      "views_label": "1.85K",
+      "views_label": "2.27K",
       "posted_at": "2026-12-22T14:18:21+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10097"
@@ -175,18 +212,18 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "31"
+          "count": "34"
         },
         {
           "emoji": "👍",
-          "count": "7"
+          "count": "8"
         },
         {
           "emoji": "🔥",
           "count": "2"
         }
       ],
-      "views_label": "1.93K",
+      "views_label": "2.34K",
       "posted_at": "2026-12-22T13:57:04+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10096"
@@ -212,11 +249,11 @@
       "reactions": [
         {
           "emoji": "🤬",
-          "count": "35"
+          "count": "38"
         },
         {
           "emoji": "😢",
-          "count": "9"
+          "count": "12"
         },
         {
           "emoji": "👍",
@@ -231,7 +268,7 @@
           "count": "1"
         }
       ],
-      "views_label": "1.11K",
+      "views_label": "1.29K",
       "posted_at": "2026-12-22T13:48:45+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10095"
@@ -257,7 +294,7 @@
       "reactions": [
         {
           "emoji": "🤬",
-          "count": "44"
+          "count": "49"
         },
         {
           "emoji": "👍",
@@ -268,7 +305,7 @@
           "count": "2"
         }
       ],
-      "views_label": "1.14K",
+      "views_label": "1.32K",
       "posted_at": "2026-12-22T13:39:10+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10094"
@@ -294,10 +331,14 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "53"
+          "count": "54"
+        },
+        {
+          "emoji": "👍",
+          "count": "1"
         }
       ],
-      "views_label": "1.29K",
+      "views_label": "1.41K",
       "posted_at": "2026-12-22T12:25:48+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10093"
@@ -323,14 +364,14 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "46"
+          "count": "48"
         },
         {
           "emoji": "👏",
           "count": "2"
         }
       ],
-      "views_label": "1.37K",
+      "views_label": "1.49K",
       "posted_at": "2026-12-22T12:08:37+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10092"
@@ -356,7 +397,7 @@
       "reactions": [
         {
           "emoji": "👏",
-          "count": "56"
+          "count": "59"
         },
         {
           "emoji": "👍",
@@ -364,7 +405,7 @@
         },
         {
           "emoji": "😁",
-          "count": "13"
+          "count": "14"
         },
         {
           "emoji": "❤",
@@ -375,7 +416,7 @@
           "count": "1"
         }
       ],
-      "views_label": "1.5K",
+      "views_label": "1.64K",
       "posted_at": "2026-12-22T11:46:49+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10091"
@@ -401,7 +442,7 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "32"
+          "count": "33"
         },
         {
           "emoji": "👍",
@@ -409,6 +450,10 @@
         },
         {
           "emoji": "🔥",
+          "count": "1"
+        },
+        {
+          "emoji": "🤬",
           "count": "1"
         },
         {
@@ -424,7 +469,7 @@
           "count": "1"
         }
       ],
-      "views_label": "1.89K",
+      "views_label": "1.99K",
       "posted_at": "2026-12-22T09:43:40+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10090"
@@ -450,11 +495,11 @@
       "reactions": [
         {
           "emoji": "🤬",
-          "count": "70"
+          "count": "71"
         },
         {
           "emoji": "💔",
-          "count": "14"
+          "count": "15"
         },
         {
           "emoji": "❤",
@@ -465,7 +510,7 @@
           "count": "1"
         }
       ],
-      "views_label": "1.93K",
+      "views_label": "2.02K",
       "posted_at": "2026-12-22T09:09:50+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10089"
@@ -491,7 +536,7 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "45"
+          "count": "47"
         },
         {
           "emoji": "🔥",
@@ -502,7 +547,7 @@
           "count": "1"
         }
       ],
-      "views_label": "1.77K",
+      "views_label": "1.84K",
       "posted_at": "2026-12-22T08:59:46+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10088"
@@ -528,7 +573,7 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "44"
+          "count": "45"
         },
         {
           "emoji": "🔥",
@@ -543,7 +588,7 @@
           "count": "1"
         }
       ],
-      "views_label": "1.62K",
+      "views_label": "1.67K",
       "posted_at": "2026-12-22T08:48:02+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10087"
@@ -569,7 +614,7 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "54"
+          "count": "55"
         },
         {
           "emoji": "👏",
@@ -588,7 +633,7 @@
           "count": "1"
         }
       ],
-      "views_label": "1.7K",
+      "views_label": "1.75K",
       "posted_at": "2026-12-22T08:23:34+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10086"
@@ -614,7 +659,7 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "63"
+          "count": "66"
         },
         {
           "emoji": "👍",
@@ -629,7 +674,7 @@
           "count": "1"
         }
       ],
-      "views_label": "1.62K",
+      "views_label": "1.66K",
       "posted_at": "2026-12-22T08:13:17+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10085"
@@ -655,7 +700,7 @@
       "reactions": [
         {
           "emoji": "😁",
-          "count": "68"
+          "count": "69"
         },
         {
           "emoji": "🔥",
@@ -674,7 +719,7 @@
           "count": "1"
         }
       ],
-      "views_label": "1.65K",
+      "views_label": "1.7K",
       "posted_at": "2026-12-22T08:06:22+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10084"
@@ -700,7 +745,7 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "49"
+          "count": "50"
         },
         {
           "emoji": "❤",
@@ -723,7 +768,7 @@
           "count": "1"
         }
       ],
-      "views_label": "1.87K",
+      "views_label": "1.94K",
       "posted_at": "2026-12-22T07:48:50+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10083"
@@ -749,7 +794,7 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "182"
+          "count": "183"
         },
         {
           "emoji": "🫡",
@@ -760,7 +805,7 @@
           "count": "1"
         }
       ],
-      "views_label": "2.5K",
+      "views_label": "2.55K",
       "posted_at": "2026-12-22T00:30:28+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10082"
@@ -4185,55 +4230,6 @@
       "posted_at": "2026-12-18T08:30:14+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/9999"
-    },
-    {
-      "id": "DEJradio/9998",
-      "author_name": "DEJ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/dC-d9FevTIXzbupNV6DiYDhQFyofxBSvacwur6B2L_4d7nmFPzMjrRBUl7j67MyL1gPpeKb0QDXZruxa5ZrgVJFhAqiS5b08VBM03djrpgxYID0oGLT28JhzOd4y3bAkG9mUoIUH9M4-PVpAo2PaIbl4v4DpV-YXmUF_NvNo9-Ir0-1KNJzAsKs91ge2_9xxgBSTCgw3N99ndxSwXpyXy9mkNjoiy4Xx--6J6fCUGd2etDwlvkgTRhEm3cdbB1c6QkzlCJUplx4hGC3l0t_QEctspDZbZdZwePZAR2m8eeOqeP3kojDC7dXycSQg2cICinaPuyD-VNQ7rRB0z6K5ug.jpg",
-      "author_photo_path": "channels/dejradio/media/8ffcf0eaf252f4d7f87d11c5.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5828025979334823630\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BA.png')\"><b>🔺</b></i></tg-emoji><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8EA5.png')\"><b>🎥</b></i> عوامل حـ.ـزب‌الله در بیروت بامداد آدینه ۲۶ آذرماه ۱۴۰۵ متجمع «سرای بزرگ» مقر نخست‌وزیر و دولت لبنان را با پرتاب ترقه و مواد آتش‌بازی به آتش کشیدند. <br><br>اوباش حامی حـ.ـزب‌الله ۱۶ شب است که که در بیروت و حومه آن آشوب به راه انداختند.<br><br><a href=\"?q=%23%D8%A8%DB%8C%D8%B1%D9%88%D8%AA\">#بیروت</a><br><a href=\"https://t.me/DEJradio\" target=\"_blank\">@DEJradio</a>",
-      "plain_text": "🔺🎥 عوامل حـ.ـزب‌الله در بیروت بامداد آدینه ۲۶ آذرماه ۱۴۰۵ متجمع «سرای بزرگ» مقر نخست‌وزیر و دولت لبنان را با پرتاب ترقه و مواد آتش‌بازی به آتش کشیدند. اوباش حامی حـ.ـزب‌الله ۱۶ شب است که که در بیروت و حومه آن آشوب به راه انداختند. #بیروت @DEJradio",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/DEJradio/9998",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/gUKeIIvPnQLAwBxsq0_i_mXxbliIEtOVNhK1H4IETWCmnZfuchN49Q1EwTqe_FIkqVxWF6MFBg8e6dDukG7kS8y7ookoRODLAMnmJ72TWtisZMWBoR4ze-BlQ1PmAPgUBdHAY0hGHUdALUx-hRNgq0UXwPxjDb2H6f1KPjzI4mpQXlH-eVelDk58qfBR8KOFJJWTtxnCk1R4Aj_4a9u0Fl0Xao_qC6xUfrac6-KVtNX0PG5k6aGdhxe68KcCzooBmwlPALklJ2uvj_I02ZbXZMC5DljH8QAI8vi3LqD6K7_o9YzAv46wdqrJd1ITDecEECIVJ66T80me4dLv0oEG1Q",
-          "thumbnail_path": "channels/dejradio/media/da4d667995aba06d404233bd.jpg",
-          "duration_label": "0:19",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤬",
-          "count": "42"
-        },
-        {
-          "emoji": "❤",
-          "count": "13"
-        },
-        {
-          "emoji": "🤮",
-          "count": "5"
-        },
-        {
-          "emoji": "😁",
-          "count": "4"
-        },
-        {
-          "emoji": "🔥",
-          "count": "2"
-        },
-        {
-          "emoji": "💔",
-          "count": "1"
-        }
-      ],
-      "views_label": "3.68K",
-      "posted_at": "2026-12-18T08:06:44+00:00",
-      "edited": false,
-      "permalink": "https://t.me/DEJradio/9998"
     }
   ]
 }
