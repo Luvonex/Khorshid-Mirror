@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-25T12:41:07.711Z",
+  "fetched_at": "2026-12-25T16:52:38.939Z",
   "channel": {
     "username": "media_hb",
     "title": "مدیا هاب | اخبار جنگ",
@@ -10,6 +10,216 @@
     "subscriber_count": "121K"
   },
   "posts": [
+    {
+      "id": "Media_HB/112653",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/V33W51Mzlu-utCLMJKdw9F3kPjhR_5DwfeJSrodyqAVPxW_VZbS6GIpFycdJQ1_EJ96NQCsC3mwKCQwymgZ52NFQPNstpn5sQt9dOxbRbFpK3rnO2DW1DWsHlj4X0vyGoKJZK23WWHFYGksWxDd8UzZVgrXA3kFMuoU-TOPXe9k4n3QtwTjYoEDT4-UZiHbJc5DKTMQrNyFye73Al3USul90Kt2WEfIgHeWL-DtG9WWEx7Uzc8MHovjSdJSxhslTpfSiatTckyFK1kjJ3ntQs3r73Go5blFYSXVy7ohAAD70qnXQBSFl7ooI43sSgO7MhS2S_JdboMN2L02dnKODDQ.jpg",
+      "author_photo_path": "channels/media_hb/media/8435abde94eb77cabccb5554.jpg",
+      "body_html": "<b>این صحبتای خانوم معلمی که ریاضی تدریس میکنه و ترکی صحبت میکنه خیلی وایرال شده<br><br></b><a href=\"?q=%23behdad\"><b>#behdad</b></a>",
+      "plain_text": "این صحبتای خانوم معلمی که ریاضی تدریس میکنه و ترکی صحبت میکنه خیلی وایرال شده #behdad",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/Media_HB/112653",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/PvsTexF5TFdthrdFs5iJ8I18x0BEDZOfQBxVcZr6LWbHYCsgkjsMU9-n9xKMDG6Y6dZgNA9nAUC5eefX8B975TZ-0jJ0lU8Lk5qONe75B-VbxkdWAmfS84stH3w5Re_jyZj6gWSKiIWzmwkl-RHpQHnIta66fFLfF3Okg159UByDa8t6sLQ1poyD8VpQtGOVnAgb7SXvk9SI8JE783NSyBY-OKiA3jTfAg-TnVQhkevt4I5TJwolO9BCZgFWdS0M6Z7V3vandTa2oMu4C1ld9dFmy56uv7ACVOkvjQoNyz3ObUT6zEcySyHx9K8q-Sgico7ebVs0dHzGSaaqbA0M7w",
+          "thumbnail_path": "channels/media_hb/media/5e0eb06d1a37fd09ad2648bd.jpg",
+          "duration_label": "1:27",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "63"
+        },
+        {
+          "emoji": "🤣",
+          "count": "8"
+        },
+        {
+          "emoji": "🦄",
+          "count": "3"
+        },
+        {
+          "emoji": "👍",
+          "count": "1"
+        },
+        {
+          "emoji": "👎",
+          "count": "1"
+        },
+        {
+          "emoji": "😁",
+          "count": "1"
+        }
+      ],
+      "views_label": "2.73K",
+      "posted_at": "2026-12-25T16:12:01+00:00",
+      "edited": true,
+      "permalink": "https://t.me/Media_HB/112653"
+    },
+    {
+      "id": "Media_HB/112649",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/V33W51Mzlu-utCLMJKdw9F3kPjhR_5DwfeJSrodyqAVPxW_VZbS6GIpFycdJQ1_EJ96NQCsC3mwKCQwymgZ52NFQPNstpn5sQt9dOxbRbFpK3rnO2DW1DWsHlj4X0vyGoKJZK23WWHFYGksWxDd8UzZVgrXA3kFMuoU-TOPXe9k4n3QtwTjYoEDT4-UZiHbJc5DKTMQrNyFye73Al3USul90Kt2WEfIgHeWL-DtG9WWEx7Uzc8MHovjSdJSxhslTpfSiatTckyFK1kjJ3ntQs3r73Go5blFYSXVy7ohAAD70qnXQBSFl7ooI43sSgO7MhS2S_JdboMN2L02dnKODDQ.jpg",
+      "author_photo_path": "channels/media_hb/media/8435abde94eb77cabccb5554.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> <b>العربیه به نقل از منابع آگاه:<br><br>معاون وزیر امور خارجه ایران، محمدرضا بهرامی، مذاکراتی غیرعلنی در پاکستان انجام می‌دهد.</b>",
+      "plain_text": "🔴 العربیه به نقل از منابع آگاه: معاون وزیر امور خارجه ایران، محمدرضا بهرامی، مذاکراتی غیرعلنی در پاکستان انجام می‌دهد.",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "32"
+        },
+        {
+          "emoji": "❤",
+          "count": "2"
+        }
+      ],
+      "views_label": "4.08K",
+      "posted_at": "2026-12-25T15:50:28+00:00",
+      "edited": false,
+      "permalink": "https://t.me/Media_HB/112649"
+    },
+    {
+      "id": "Media_HB/112648",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/V33W51Mzlu-utCLMJKdw9F3kPjhR_5DwfeJSrodyqAVPxW_VZbS6GIpFycdJQ1_EJ96NQCsC3mwKCQwymgZ52NFQPNstpn5sQt9dOxbRbFpK3rnO2DW1DWsHlj4X0vyGoKJZK23WWHFYGksWxDd8UzZVgrXA3kFMuoU-TOPXe9k4n3QtwTjYoEDT4-UZiHbJc5DKTMQrNyFye73Al3USul90Kt2WEfIgHeWL-DtG9WWEx7Uzc8MHovjSdJSxhslTpfSiatTckyFK1kjJ3ntQs3r73Go5blFYSXVy7ohAAD70qnXQBSFl7ooI43sSgO7MhS2S_JdboMN2L02dnKODDQ.jpg",
+      "author_photo_path": "channels/media_hb/media/8435abde94eb77cabccb5554.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i><b>نخست‌وزیر پاکستان، شهباز شریف، درباره برقراری آتش‌بس در خلیج فارس:<br><br>«امیدوارم سال نو میلادی خبر خوشی را به همراه داشته باشد که مدت‌ها در انتظار آن بوده‌ایم؛ برقراری آتش‌بس در منطقه خلیج فارس.<br><br>این اتفاقی بسیار مهم و تاریخی خواهد بود؛ نه‌تنها برای این منطقه، بلکه برای تمام جهان؛ جهانی که در صلح و آرامش زندگی خواهد کرد.</b>",
+      "plain_text": "🔴نخست‌وزیر پاکستان، شهباز شریف، درباره برقراری آتش‌بس در خلیج فارس: «امیدوارم سال نو میلادی خبر خوشی را به همراه داشته باشد که مدت‌ها در انتظار آن بوده‌ایم؛ برقراری آتش‌بس در منطقه خلیج فارس. این اتفاقی بسیار مهم و تاریخی خواهد بود؛ نه‌تنها برای این منطقه، بلکه برای تمام جهان؛ جهانی که در صلح و آرامش زندگی خواهد کرد.",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "🤡",
+          "count": "48"
+        },
+        {
+          "emoji": "🤣",
+          "count": "6"
+        },
+        {
+          "emoji": "😭",
+          "count": "3"
+        },
+        {
+          "emoji": "❤",
+          "count": "1"
+        }
+      ],
+      "views_label": "4.25K",
+      "posted_at": "2026-12-25T15:45:43+00:00",
+      "edited": false,
+      "permalink": "https://t.me/Media_HB/112648"
+    },
+    {
+      "id": "Media_HB/112647",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/V33W51Mzlu-utCLMJKdw9F3kPjhR_5DwfeJSrodyqAVPxW_VZbS6GIpFycdJQ1_EJ96NQCsC3mwKCQwymgZ52NFQPNstpn5sQt9dOxbRbFpK3rnO2DW1DWsHlj4X0vyGoKJZK23WWHFYGksWxDd8UzZVgrXA3kFMuoU-TOPXe9k4n3QtwTjYoEDT4-UZiHbJc5DKTMQrNyFye73Al3USul90Kt2WEfIgHeWL-DtG9WWEx7Uzc8MHovjSdJSxhslTpfSiatTckyFK1kjJ3ntQs3r73Go5blFYSXVy7ohAAD70qnXQBSFl7ooI43sSgO7MhS2S_JdboMN2L02dnKODDQ.jpg",
+      "author_photo_path": "channels/media_hb/media/8435abde94eb77cabccb5554.jpg",
+      "body_html": "حاجی این شهرابادی مهاجم آینده تیم ملیه واقعا بمب استعداده این بشر<br><br><a href=\"?q=%23behdad\">#behdad</a>",
+      "plain_text": "حاجی این شهرابادی مهاجم آینده تیم ملیه واقعا بمب استعداده این بشر #behdad",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/Media_HB/112647",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/SZSbaxCLd_oUETo9qSoHBFdwFFmJrOq4ABBxd08lrAkByBoYl8s1b-uTX6iwYRC42UHOySc330hUk9EiqjBClGFOmd1_F4kIoaN1MuSoDuVTkMhwQzB9vqXTebZaK_uPn-ldp-5_cDQnT22-FFMpuZFCNPFY06jjab9hPeMQFfyp7flSEfaUbomkelXbSJfv2YvExuVXRneMi4cZmtHN4govpwmXywMNWgkDvHrSrOvvAEbpLkzRU-AU159MySJjcNQOweYubpRgT-MvHqHVGB4jPV5mINExbpxwMBvIQbE5LMHOIQDEiEQ_Ek7Pq6Pznd_ac5eHRa8iuPPPU2Fvwg",
+          "thumbnail_path": "channels/media_hb/media/88683370f2c22c871e6830ef.jpg",
+          "duration_label": "0:09",
+          "aspect_ratio": 1.7791666666666741
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "194"
+        },
+        {
+          "emoji": "💔",
+          "count": "7"
+        },
+        {
+          "emoji": "❤",
+          "count": "4"
+        },
+        {
+          "emoji": "😁",
+          "count": "3"
+        }
+      ],
+      "views_label": "6.59K",
+      "posted_at": "2026-12-25T13:29:52+00:00",
+      "edited": true,
+      "permalink": "https://t.me/Media_HB/112647"
+    },
+    {
+      "id": "Media_HB/112646",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/V33W51Mzlu-utCLMJKdw9F3kPjhR_5DwfeJSrodyqAVPxW_VZbS6GIpFycdJQ1_EJ96NQCsC3mwKCQwymgZ52NFQPNstpn5sQt9dOxbRbFpK3rnO2DW1DWsHlj4X0vyGoKJZK23WWHFYGksWxDd8UzZVgrXA3kFMuoU-TOPXe9k4n3QtwTjYoEDT4-UZiHbJc5DKTMQrNyFye73Al3USul90Kt2WEfIgHeWL-DtG9WWEx7Uzc8MHovjSdJSxhslTpfSiatTckyFK1kjJ3ntQs3r73Go5blFYSXVy7ohAAD70qnXQBSFl7ooI43sSgO7MhS2S_JdboMN2L02dnKODDQ.jpg",
+      "author_photo_path": "channels/media_hb/media/8435abde94eb77cabccb5554.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> <b>گوجه‌فرنگی ۵۳۰ و پیاز ۳۲۲ هزار تومان.</b>",
+      "plain_text": "🔴 گوجه‌فرنگی ۵۳۰ و پیاز ۳۲۲ هزار تومان.",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "💔",
+          "count": "123"
+        },
+        {
+          "emoji": "🤣",
+          "count": "12"
+        },
+        {
+          "emoji": "😡",
+          "count": "8"
+        },
+        {
+          "emoji": "❤",
+          "count": "1"
+        },
+        {
+          "emoji": "👀",
+          "count": "1"
+        }
+      ],
+      "views_label": "6.69K",
+      "posted_at": "2026-12-25T13:27:13+00:00",
+      "edited": false,
+      "permalink": "https://t.me/Media_HB/112646"
+    },
+    {
+      "id": "Media_HB/112645",
+      "author_name": "مدیا هاب | اخبار جنگ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/V33W51Mzlu-utCLMJKdw9F3kPjhR_5DwfeJSrodyqAVPxW_VZbS6GIpFycdJQ1_EJ96NQCsC3mwKCQwymgZ52NFQPNstpn5sQt9dOxbRbFpK3rnO2DW1DWsHlj4X0vyGoKJZK23WWHFYGksWxDd8UzZVgrXA3kFMuoU-TOPXe9k4n3QtwTjYoEDT4-UZiHbJc5DKTMQrNyFye73Al3USul90Kt2WEfIgHeWL-DtG9WWEx7Uzc8MHovjSdJSxhslTpfSiatTckyFK1kjJ3ntQs3r73Go5blFYSXVy7ohAAD70qnXQBSFl7ooI43sSgO7MhS2S_JdboMN2L02dnKODDQ.jpg",
+      "author_photo_path": "channels/media_hb/media/8435abde94eb77cabccb5554.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9AA8.png')\"><b>🚨</b></i><b>شاباک:<br><br>یک شهرک‌نشین در کرانه باختری به اتهام برنامه‌ریزی برای ترور یک مقام سیاسی بلندپایه بازداشت شد.</b>",
+      "plain_text": "🚨شاباک: یک شهرک‌نشین در کرانه باختری به اتهام برنامه‌ریزی برای ترور یک مقام سیاسی بلندپایه بازداشت شد.",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "👍",
+          "count": "52"
+        },
+        {
+          "emoji": "🔥",
+          "count": "4"
+        },
+        {
+          "emoji": "💔",
+          "count": "3"
+        },
+        {
+          "emoji": "🤣",
+          "count": "2"
+        }
+      ],
+      "views_label": "7.01K",
+      "posted_at": "2026-12-25T13:00:17+00:00",
+      "edited": false,
+      "permalink": "https://t.me/Media_HB/112645"
+    },
     {
       "id": "Media_HB/112643",
       "author_name": "مدیا هاب | اخبار جنگ",
@@ -31,22 +241,22 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "184"
+          "count": "290"
         },
         {
           "emoji": "🤡",
-          "count": "32"
+          "count": "44"
         },
         {
           "emoji": "❤",
-          "count": "18"
+          "count": "31"
         },
         {
           "emoji": "😐",
-          "count": "3"
+          "count": "6"
         }
       ],
-      "views_label": "4.19K",
+      "views_label": "8.51K",
       "posted_at": "2026-12-25T11:20:52+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/112643"
@@ -72,22 +282,26 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "65"
+          "count": "102"
         },
         {
           "emoji": "👍",
-          "count": "10"
+          "count": "16"
         },
         {
           "emoji": "😡",
-          "count": "6"
+          "count": "8"
         },
         {
           "emoji": "🔥",
           "count": "2"
+        },
+        {
+          "emoji": "🤣",
+          "count": "1"
         }
       ],
-      "views_label": "4.17K",
+      "views_label": "7.91K",
       "posted_at": "2026-12-25T11:16:36+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/112642"
@@ -103,22 +317,22 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "113"
+          "count": "141"
         },
         {
           "emoji": "👍",
-          "count": "4"
-        },
-        {
-          "emoji": "🤡",
-          "count": "2"
+          "count": "6"
         },
         {
           "emoji": "❤",
-          "count": "1"
+          "count": "5"
+        },
+        {
+          "emoji": "🤡",
+          "count": "3"
         }
       ],
-      "views_label": "4.74K",
+      "views_label": "7.93K",
       "posted_at": "2026-12-25T11:02:10+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/112641"
@@ -144,11 +358,11 @@
       "reactions": [
         {
           "emoji": "👀",
-          "count": "31"
+          "count": "42"
         },
         {
           "emoji": "👍",
-          "count": "4"
+          "count": "5"
         },
         {
           "emoji": "❤",
@@ -159,7 +373,7 @@
           "count": "1"
         }
       ],
-      "views_label": "4.92K",
+      "views_label": "8.01K",
       "posted_at": "2026-12-25T10:57:01+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/112640"
@@ -185,11 +399,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "89"
+          "count": "103"
         },
         {
           "emoji": "❤",
-          "count": "2"
+          "count": "3"
         },
         {
           "emoji": "👍",
@@ -197,7 +411,7 @@
         },
         {
           "emoji": "🔥",
-          "count": "1"
+          "count": "2"
         },
         {
           "emoji": "🤡",
@@ -208,7 +422,7 @@
           "count": "1"
         }
       ],
-      "views_label": "6.29K",
+      "views_label": "8.52K",
       "posted_at": "2026-12-25T09:51:02+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112639"
@@ -243,15 +457,15 @@
       "reactions": [
         {
           "emoji": "🤡",
-          "count": "85"
+          "count": "93"
         },
         {
           "emoji": "🤣",
-          "count": "40"
+          "count": "44"
         },
         {
           "emoji": "👍",
-          "count": "23"
+          "count": "25"
         },
         {
           "emoji": "❤",
@@ -270,7 +484,7 @@
           "count": "1"
         }
       ],
-      "views_label": "7.42K",
+      "views_label": "8.96K",
       "posted_at": "2026-12-25T08:37:01+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112637"
@@ -286,11 +500,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "149"
+          "count": "161"
         },
         {
           "emoji": "🤡",
-          "count": "21"
+          "count": "22"
         },
         {
           "emoji": "🔥",
@@ -309,7 +523,7 @@
           "count": "1"
         }
       ],
-      "views_label": "8.19K",
+      "views_label": "9.29K",
       "posted_at": "2026-12-25T07:02:01+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112636"
@@ -335,30 +549,30 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "349"
+          "count": "369"
         },
         {
           "emoji": "🤡",
-          "count": "62"
+          "count": "67"
         },
         {
           "emoji": "❤",
-          "count": "34"
+          "count": "36"
         },
         {
           "emoji": "👎",
           "count": "7"
         },
         {
-          "emoji": "👍",
-          "count": "1"
+          "emoji": "🔥",
+          "count": "2"
         },
         {
-          "emoji": "🔥",
+          "emoji": "👍",
           "count": "1"
         }
       ],
-      "views_label": "8.65K",
+      "views_label": "9.6K",
       "posted_at": "2026-12-25T05:34:35+00:00",
       "edited": true,
       "permalink": "https://t.me/Media_HB/112635"
@@ -384,7 +598,7 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "103"
+          "count": "112"
         },
         {
           "emoji": "💔",
@@ -395,7 +609,7 @@
           "count": "5"
         }
       ],
-      "views_label": "8.27K",
+      "views_label": "9.12K",
       "posted_at": "2026-12-25T05:32:16+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112634"
@@ -421,7 +635,7 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "2"
+          "count": "3"
         },
         {
           "emoji": "😭",
@@ -432,7 +646,7 @@
           "count": "1"
         }
       ],
-      "views_label": "8.35K",
+      "views_label": "9.6K",
       "posted_at": "2026-12-25T05:31:14+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112632"
@@ -455,11 +669,15 @@
           "count": "2"
         },
         {
+          "emoji": "❤",
+          "count": "1"
+        },
+        {
           "emoji": "😡",
           "count": "1"
         }
       ],
-      "views_label": "7.89K",
+      "views_label": "8.78K",
       "posted_at": "2026-12-25T05:31:14+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112633"
@@ -475,15 +693,15 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "119"
+          "count": "122"
         },
         {
           "emoji": "🤡",
-          "count": "47"
+          "count": "48"
         },
         {
           "emoji": "🤣",
-          "count": "12"
+          "count": "15"
         },
         {
           "emoji": "❤",
@@ -498,7 +716,7 @@
           "count": "1"
         }
       ],
-      "views_label": "9.78K",
+      "views_label": "10.4K",
       "posted_at": "2026-12-24T23:20:10+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112631"
@@ -514,15 +732,15 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "135"
+          "count": "139"
         },
         {
           "emoji": "🔥",
-          "count": "24"
+          "count": "25"
         },
         {
           "emoji": "🤡",
-          "count": "7"
+          "count": "8"
         },
         {
           "emoji": "❤",
@@ -533,7 +751,7 @@
           "count": "2"
         }
       ],
-      "views_label": "10.2K",
+      "views_label": "10.9K",
       "posted_at": "2026-12-24T22:53:20+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112630"
@@ -3445,236 +3663,6 @@
       "posted_at": "2026-12-22T19:24:43+00:00",
       "edited": false,
       "permalink": "https://t.me/Media_HB/112522"
-    },
-    {
-      "id": "Media_HB/112520",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/In0cfnQY1UXr8Cmm-UflRtISRMtXg2leM5JugX6XCFzKx3hCSDlbRfQCZ-LVsaRW-w3ud2UdwtL6vgITuFGZGKI3dfYGzOf-P7_o9tH_x2CPKELoq3aKa6q-tVg5KY80IYIvT9_iwwspLEL1Byag3L1SSeuobPq1B-4acw7zqi8wcrwDzxSfYD8jUvabRRGcKMjXV29Ev7IlQae4l1K2e48M3pHw8s3pSahEjAyyXOZaNiY43g0ZxpWo6uLQoIqzzZmd4Dy24Woc2GEqP-AK4ceLNiVHKVZO_PbwWcj42cLrVmHYnTiq6Wb2Rzg8BNpISFhUTEu0byndk50MBSdDog.jpg",
-      "author_photo_path": "channels/media_hb/media/524fe905a272302c007feefc.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i><b>ترامپ:<br><br>آیزنکوت درقبال ایران بسیار سخت گیر است</b>",
-      "plain_text": "🔴ترامپ: آیزنکوت درقبال ایران بسیار سخت گیر است",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🔥",
-          "count": "139"
-        },
-        {
-          "emoji": "🤡",
-          "count": "22"
-        },
-        {
-          "emoji": "🤣",
-          "count": "13"
-        },
-        {
-          "emoji": "❤",
-          "count": "4"
-        },
-        {
-          "emoji": "👍",
-          "count": "1"
-        }
-      ],
-      "views_label": "10.8K",
-      "posted_at": "2026-12-22T18:28:07+00:00",
-      "edited": false,
-      "permalink": "https://t.me/Media_HB/112520"
-    },
-    {
-      "id": "Media_HB/112519",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/In0cfnQY1UXr8Cmm-UflRtISRMtXg2leM5JugX6XCFzKx3hCSDlbRfQCZ-LVsaRW-w3ud2UdwtL6vgITuFGZGKI3dfYGzOf-P7_o9tH_x2CPKELoq3aKa6q-tVg5KY80IYIvT9_iwwspLEL1Byag3L1SSeuobPq1B-4acw7zqi8wcrwDzxSfYD8jUvabRRGcKMjXV29Ev7IlQae4l1K2e48M3pHw8s3pSahEjAyyXOZaNiY43g0ZxpWo6uLQoIqzzZmd4Dy24Woc2GEqP-AK4ceLNiVHKVZO_PbwWcj42cLrVmHYnTiq6Wb2Rzg8BNpISFhUTEu0byndk50MBSdDog.jpg",
-      "author_photo_path": "channels/media_hb/media/524fe905a272302c007feefc.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> <b>ترامپ به شبکه ۱۲ اسرائیل:<br><br> درباره دیدار با آیزنکوت احساس خوبی دارم. می‌دانم که نتانیاهو می‌خواهد دولت جدید را تخریب کند.</b>",
-      "plain_text": "🔴 ترامپ به شبکه ۱۲ اسرائیل: درباره دیدار با آیزنکوت احساس خوبی دارم. می‌دانم که نتانیاهو می‌خواهد دولت جدید را تخریب کند.",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "💔",
-          "count": "111"
-        },
-        {
-          "emoji": "🤣",
-          "count": "34"
-        },
-        {
-          "emoji": "❤",
-          "count": "7"
-        }
-      ],
-      "views_label": "10.9K",
-      "posted_at": "2026-12-22T18:25:33+00:00",
-      "edited": false,
-      "permalink": "https://t.me/Media_HB/112519"
-    },
-    {
-      "id": "Media_HB/112518",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/In0cfnQY1UXr8Cmm-UflRtISRMtXg2leM5JugX6XCFzKx3hCSDlbRfQCZ-LVsaRW-w3ud2UdwtL6vgITuFGZGKI3dfYGzOf-P7_o9tH_x2CPKELoq3aKa6q-tVg5KY80IYIvT9_iwwspLEL1Byag3L1SSeuobPq1B-4acw7zqi8wcrwDzxSfYD8jUvabRRGcKMjXV29Ev7IlQae4l1K2e48M3pHw8s3pSahEjAyyXOZaNiY43g0ZxpWo6uLQoIqzzZmd4Dy24Woc2GEqP-AK4ceLNiVHKVZO_PbwWcj42cLrVmHYnTiq6Wb2Rzg8BNpISFhUTEu0byndk50MBSdDog.jpg",
-      "author_photo_path": "channels/media_hb/media/524fe905a272302c007feefc.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i><b>اکسیوس:<br><br>ترامپ گفت: «تغییر رژیم کار دشواری است. حتی نمی‌توان دقیقاً تعریف کرد که منظور از آن چیست.»</b>",
-      "plain_text": "🔴اکسیوس: ترامپ گفت: «تغییر رژیم کار دشواری است. حتی نمی‌توان دقیقاً تعریف کرد که منظور از آن چیست.»",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "98"
-        },
-        {
-          "emoji": "💔",
-          "count": "14"
-        },
-        {
-          "emoji": "🤡",
-          "count": "7"
-        },
-        {
-          "emoji": "❤",
-          "count": "5"
-        }
-      ],
-      "views_label": "10.5K",
-      "posted_at": "2026-12-22T18:25:10+00:00",
-      "edited": false,
-      "permalink": "https://t.me/Media_HB/112518"
-    },
-    {
-      "id": "Media_HB/112517",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/In0cfnQY1UXr8Cmm-UflRtISRMtXg2leM5JugX6XCFzKx3hCSDlbRfQCZ-LVsaRW-w3ud2UdwtL6vgITuFGZGKI3dfYGzOf-P7_o9tH_x2CPKELoq3aKa6q-tVg5KY80IYIvT9_iwwspLEL1Byag3L1SSeuobPq1B-4acw7zqi8wcrwDzxSfYD8jUvabRRGcKMjXV29Ev7IlQae4l1K2e48M3pHw8s3pSahEjAyyXOZaNiY43g0ZxpWo6uLQoIqzzZmd4Dy24Woc2GEqP-AK4ceLNiVHKVZO_PbwWcj42cLrVmHYnTiq6Wb2Rzg8BNpISFhUTEu0byndk50MBSdDog.jpg",
-      "author_photo_path": "channels/media_hb/media/524fe905a272302c007feefc.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i><b>وزارت خارجه آمریکا از آمریکایی‌های حاضر در ایران خواست فورا کشور را ترک کنند.</b>",
-      "plain_text": "🔴وزارت خارجه آمریکا از آمریکایی‌های حاضر در ایران خواست فورا کشور را ترک کنند.",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "164"
-        },
-        {
-          "emoji": "🔥",
-          "count": "37"
-        },
-        {
-          "emoji": "🤡",
-          "count": "6"
-        },
-        {
-          "emoji": "👀",
-          "count": "2"
-        },
-        {
-          "emoji": "❤",
-          "count": "1"
-        },
-        {
-          "emoji": "👎",
-          "count": "1"
-        }
-      ],
-      "views_label": "11.2K",
-      "posted_at": "2026-12-22T17:37:12+00:00",
-      "edited": false,
-      "permalink": "https://t.me/Media_HB/112517"
-    },
-    {
-      "id": "Media_HB/112516",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/In0cfnQY1UXr8Cmm-UflRtISRMtXg2leM5JugX6XCFzKx3hCSDlbRfQCZ-LVsaRW-w3ud2UdwtL6vgITuFGZGKI3dfYGzOf-P7_o9tH_x2CPKELoq3aKa6q-tVg5KY80IYIvT9_iwwspLEL1Byag3L1SSeuobPq1B-4acw7zqi8wcrwDzxSfYD8jUvabRRGcKMjXV29Ev7IlQae4l1K2e48M3pHw8s3pSahEjAyyXOZaNiY43g0ZxpWo6uLQoIqzzZmd4Dy24Woc2GEqP-AK4ceLNiVHKVZO_PbwWcj42cLrVmHYnTiq6Wb2Rzg8BNpISFhUTEu0byndk50MBSdDog.jpg",
-      "author_photo_path": "channels/media_hb/media/524fe905a272302c007feefc.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29D97.png')\"><b>❗️</b></i><b>صدا و سیما پشت صحنه روز اعلام خبر کشته شدن سید علی خامنه ای رو منتشر کرد</b>",
-      "plain_text": "❗️صدا و سیما پشت صحنه روز اعلام خبر کشته شدن سید علی خامنه ای رو منتشر کرد",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/Media_HB/112516",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/Ur8LxZtTyNpkvZQU5HM2LCs6v71J4wgcthdadjqcDff7exrOPI3BaHGZ5rcYBEfIjQBnoso_DE80NvsY07rGTjcZ-YxeWJD832VbAyqX0C92tnEY9UmhFsjK7A5phTvjvmlMd9iS1-Z9VakIFgEfBFbQ4LgvXsxS3WRRDE6SyTt5ra3yEHB9XtWmJu5WGtX4__bjPR3PFDFFEjyACRTiM-bxnVYugxWEes6Dg4K1zyT0fhw-q2hQK0gs_Km8U1z2LpE-sfvVKIwvWIr-tzSsvkkZJXymUXqjon5rlHeqgTf9LjbDattajj9r5AV-TiWlp74FUj5OaYQPFDvlgUAifQ",
-          "thumbnail_path": "channels/media_hb/media/76ae1bf015e48f08fbb8cda7.jpg",
-          "duration_label": "0:43",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "⭐",
-          "count": "1"
-        },
-        {
-          "emoji": "😭",
-          "count": "1.06K"
-        },
-        {
-          "emoji": "🤣",
-          "count": "886"
-        },
-        {
-          "emoji": "💔",
-          "count": "723"
-        },
-        {
-          "emoji": "❤",
-          "count": "11"
-        },
-        {
-          "emoji": "🔥",
-          "count": "7"
-        },
-        {
-          "emoji": "😁",
-          "count": "5"
-        },
-        {
-          "emoji": "🤡",
-          "count": "1"
-        }
-      ],
-      "views_label": "13.7K",
-      "posted_at": "2026-12-22T13:52:57+00:00",
-      "edited": true,
-      "permalink": "https://t.me/Media_HB/112516"
-    },
-    {
-      "id": "Media_HB/112515",
-      "author_name": "مدیا هاب | اخبار جنگ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/In0cfnQY1UXr8Cmm-UflRtISRMtXg2leM5JugX6XCFzKx3hCSDlbRfQCZ-LVsaRW-w3ud2UdwtL6vgITuFGZGKI3dfYGzOf-P7_o9tH_x2CPKELoq3aKa6q-tVg5KY80IYIvT9_iwwspLEL1Byag3L1SSeuobPq1B-4acw7zqi8wcrwDzxSfYD8jUvabRRGcKMjXV29Ev7IlQae4l1K2e48M3pHw8s3pSahEjAyyXOZaNiY43g0ZxpWo6uLQoIqzzZmd4Dy24Woc2GEqP-AK4ceLNiVHKVZO_PbwWcj42cLrVmHYnTiq6Wb2Rzg8BNpISFhUTEu0byndk50MBSdDog.jpg",
-      "author_photo_path": "channels/media_hb/media/524fe905a272302c007feefc.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29D97.png')\"><b>❗️</b></i><b>لحظه فرود بال صهیون در آمریکا</b>",
-      "plain_text": "❗️لحظه فرود بال صهیون در آمریکا",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/Media_HB/112515",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/uXp85Z-IHZbl_a_GON2AdeGn84e7ejayO-JxhmWyOCJ1Ws_QU3uzd8f8L9tx9KqO9OM5PvsBBxpbQlBdbMDYZiOHGfp0ClkTXUsOD1d8GVN0qL5o6ZXsENBgkJNPYOQFiafmyNOrf1hwjI_AkLe1_5HNq-2LzEeQCl6lB8vBdU9a9xj06KtQbXrMHp6mg2WAzBBLahCua2xk5oFzD5hN67AGzonp3sGpsBZ93eeF9C9hHABRNHcK9FDmcopP4Viyhebz4DpxD5tT66_BHsMoNOzHvAn8glM8r7h493UMsl3mPCgm52GLCoOSNclsBgS5UEgeqGqfZJyp3ahH9Nkfpg",
-          "thumbnail_path": "channels/media_hb/media/8877cb7b57f8f677d41e7e3c.jpg",
-          "duration_label": "0:24",
-          "aspect_ratio": 1.7777777777777777
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "71"
-        },
-        {
-          "emoji": "😁",
-          "count": "7"
-        },
-        {
-          "emoji": "🤡",
-          "count": "4"
-        },
-        {
-          "emoji": "🔥",
-          "count": "3"
-        }
-      ],
-      "views_label": "11.3K",
-      "posted_at": "2026-12-22T13:35:22+00:00",
-      "edited": true,
-      "permalink": "https://t.me/Media_HB/112515"
     }
   ]
 }
