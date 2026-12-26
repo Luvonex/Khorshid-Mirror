@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-26T19:19:10.303Z",
+  "fetched_at": "2026-12-26T19:51:52.724Z",
   "channel": {
     "username": "iranianminds",
     "title": "Iranian Minds",
@@ -10,6 +10,64 @@
     "subscriber_count": "226K"
   },
   "posts": [
+    {
+      "id": "IranianMinds/34833",
+      "author_name": "Iranian Minds",
+      "author_photo_url": "https://cdn4.telesco.pe/file/cOtrYlFVDT2a4khloOrl9kHf7iDGuaUGcy5mSRe04cf0nsEhHIjsmnup1bIGYrBYSXNh45chpjnvx-O3wihSEhKDAZzxpqyC53H9cXA0qJQKjdSBz7QiXDbl3z2EvrGJmk5qG-Jfn1LBq3WjgUhJSTeTOdhDFJsyTE8d4n9VYrzC9LhrckpScFrYOrcG2Sv6gXdkxkIegK8Kv4WVC8VhBD6g5TJFbqxFS-kNBbOH7yk8S5mygQ_PlHQRD7Y3GzUwhUMFvEwoo5FIzL0Xk-P5ncrzIE7KmNOUFiws_MaQwasV_Tzo5fDN538pu8YSVfPtom-8LrnOB3wKDLqA2qXCnQ.jpg",
+      "author_photo_path": "channels/iranianminds/media/8c6760b802b5e11348ea0d5a.jpg",
+      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> ایران عالیه؛ توی دیوار گوشی ای که دزدی شده رو راحت خرید و فروش میکنن:<br><br><a href=\"https://t.me/IranianMinds\" target=\"_blank\">@IranianMinds</a></div>",
+      "plain_text": "🔴 ایران عالیه؛ توی دیوار گوشی ای که دزدی شده رو راحت خرید و فروش میکنن: @IranianMinds",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/IranianMinds/34833?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn1.telesco.pe/file/j98Qotst-MRR9eNVpmrugU-U0yGWWL6luBT0Z9X9Q11wpXSVgQCejf2-ZtSUkX5HbUturNDNnfzTMK-ktatrU67FIySFqeVCf0gLKbP7374kodAqWwSKMwtUdz44lqSLemN8jgNgMUfwY8QWOD_7N26Z_T94r-uRyR20BkCwO46mRI---NEQG1emfEgj9oAC0yX6M82m6MfU3_6X1zgATxL60bEin11hTjOFv5to4qhwaReOJo35lBYy5UwMo3cbm4xaRbcuxrdlbRDUvBLWR1ZjNMqtLptrMBa6GE8U4-Y5uRSyNBk4di0eLWH0ev1AcqUCrCXjKFhKuOM7rScXpg.jpg",
+          "thumbnail_path": "channels/iranianminds/media/8b77f456a9cb96bfec146bbf.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.57125
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/IranianMinds/34834?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn1.telesco.pe/file/M4iiUAG1GHNyo0ogei_cA9bXGgOmXTWOWxZ2_-3TkksEpQxzLsczx6ycovs1qoZeERUmB6edy8d39y25NhMvyGXi31fYcs2nPuqiifvS-05JaqTb8GDNqiNTNNZbvo4S5ZLun_wnLQENrdHAY_IUC4z32fBNqKMtTIrpExGodIEKJT7S2WCkmctZrgKlnEiddHO4HSY0x2C1S8yT97ZeMmk1ZscQl-a1Fz6ValSjamXgQ_q76br_V1IZCb-u_XfMDOZuDZhlyl15MX9Nbqb9W_OH3oY7HFQV7b2byw8FRyjbmHymBrvGPGDNGV9l4lMYHOJqpkZ3vWGIhYcMG-pYRQ.jpg",
+          "thumbnail_path": "channels/iranianminds/media/7b3b65feeea6a9a5439c853f.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.59125
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤣",
+          "count": "255"
+        },
+        {
+          "emoji": "🖕",
+          "count": "32"
+        },
+        {
+          "emoji": "❤",
+          "count": "15"
+        },
+        {
+          "emoji": "💔",
+          "count": "7"
+        },
+        {
+          "emoji": "👍",
+          "count": "1"
+        },
+        {
+          "emoji": "🔥",
+          "count": "1"
+        }
+      ],
+      "views_label": "9.47K",
+      "posted_at": "2026-12-26T19:29:02+00:00",
+      "edited": false,
+      "permalink": "https://t.me/IranianMinds/34833"
+    },
     {
       "id": "IranianMinds/34832",
       "author_name": "Iranian Minds",
@@ -31,30 +89,30 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "234"
+          "count": "460"
         },
         {
           "emoji": "🖕",
-          "count": "42"
+          "count": "73"
         },
         {
           "emoji": "🤣",
-          "count": "23"
+          "count": "39"
         },
         {
           "emoji": "👍",
-          "count": "17"
+          "count": "22"
+        },
+        {
+          "emoji": "❤",
+          "count": "3"
         },
         {
           "emoji": "👏",
           "count": "3"
-        },
-        {
-          "emoji": "❤",
-          "count": "2"
         }
       ],
-      "views_label": "7.65K",
+      "views_label": "16.2K",
       "posted_at": "2026-12-26T18:59:12+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34832"
@@ -80,18 +138,18 @@
       "reactions": [
         {
           "emoji": "🖕",
-          "count": "592"
+          "count": "764"
         },
         {
           "emoji": "🤣",
-          "count": "22"
+          "count": "29"
         },
         {
           "emoji": "❤",
-          "count": "9"
+          "count": "10"
         }
       ],
-      "views_label": "12.8K",
+      "views_label": "19.2K",
       "posted_at": "2026-12-26T18:35:45+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34831"
@@ -107,30 +165,30 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "536"
+          "count": "624"
         },
         {
           "emoji": "❤",
-          "count": "57"
+          "count": "62"
         },
         {
           "emoji": "👏",
-          "count": "48"
+          "count": "55"
         },
         {
           "emoji": "🤣",
-          "count": "12"
+          "count": "13"
+        },
+        {
+          "emoji": "💔",
+          "count": "3"
         },
         {
           "emoji": "👍",
           "count": "2"
-        },
-        {
-          "emoji": "💔",
-          "count": "2"
         }
       ],
-      "views_label": "18.7K",
+      "views_label": "23.2K",
       "posted_at": "2026-12-26T17:59:09+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34830"
@@ -146,26 +204,26 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "643"
+          "count": "738"
         },
         {
           "emoji": "❤",
-          "count": "67"
+          "count": "71"
         },
         {
           "emoji": "👏",
-          "count": "34"
+          "count": "40"
         },
         {
           "emoji": "🤣",
-          "count": "27"
+          "count": "28"
         },
         {
           "emoji": "👍",
           "count": "11"
         }
       ],
-      "views_label": "20.4K",
+      "views_label": "24.6K",
       "posted_at": "2026-12-26T17:54:54+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34829"
@@ -191,15 +249,15 @@
       "reactions": [
         {
           "emoji": "🖕",
-          "count": "946"
+          "count": "1.06K"
         },
         {
           "emoji": "🤣",
-          "count": "54"
+          "count": "56"
         },
         {
           "emoji": "❤",
-          "count": "4"
+          "count": "6"
         },
         {
           "emoji": "💔",
@@ -212,9 +270,13 @@
         {
           "emoji": "🔥",
           "count": "1"
+        },
+        {
+          "emoji": "👏",
+          "count": "1"
         }
       ],
-      "views_label": "22K",
+      "views_label": "25.3K",
       "posted_at": "2026-12-26T17:39:44+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34828"
@@ -240,15 +302,15 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "718"
+          "count": "795"
         },
         {
           "emoji": "💔",
-          "count": "219"
+          "count": "245"
         },
         {
           "emoji": "🖕",
-          "count": "24"
+          "count": "25"
         },
         {
           "emoji": "❤",
@@ -263,7 +325,7 @@
           "count": "1"
         }
       ],
-      "views_label": "23.6K",
+      "views_label": "26.9K",
       "posted_at": "2026-12-26T17:34:25+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34827"
@@ -279,11 +341,11 @@
       "reactions": [
         {
           "emoji": "🖕",
-          "count": "469"
+          "count": "515"
         },
         {
           "emoji": "🤣",
-          "count": "15"
+          "count": "17"
         },
         {
           "emoji": "❤",
@@ -292,9 +354,13 @@
         {
           "emoji": "💔",
           "count": "5"
+        },
+        {
+          "emoji": "👏",
+          "count": "1"
         }
       ],
-      "views_label": "25.2K",
+      "views_label": "27.6K",
       "posted_at": "2026-12-26T17:04:22+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34826"
@@ -310,11 +376,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "443"
+          "count": "469"
         },
         {
           "emoji": "❤",
-          "count": "11"
+          "count": "14"
         },
         {
           "emoji": "🖕",
@@ -325,7 +391,7 @@
           "count": "2"
         }
       ],
-      "views_label": "26.6K",
+      "views_label": "28.8K",
       "posted_at": "2026-12-26T16:47:50+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34825"
@@ -355,11 +421,11 @@
         },
         {
           "emoji": "💔",
-          "count": "431"
+          "count": "457"
         },
         {
           "emoji": "🤣",
-          "count": "77"
+          "count": "81"
         },
         {
           "emoji": "❤",
@@ -370,7 +436,7 @@
           "count": "2"
         }
       ],
-      "views_label": "28.3K",
+      "views_label": "30.4K",
       "posted_at": "2026-12-26T16:27:53+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34824"
@@ -396,14 +462,14 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "4"
+          "count": "5"
         },
         {
           "emoji": "🖕",
           "count": "2"
         }
       ],
-      "views_label": "26.5K",
+      "views_label": "28.7K",
       "posted_at": "2026-12-26T16:27:39+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34822"
@@ -426,7 +492,7 @@
           "count": "2"
         }
       ],
-      "views_label": "26.2K",
+      "views_label": "27.7K",
       "posted_at": "2026-12-26T16:27:39+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34823"
@@ -442,11 +508,11 @@
       "reactions": [
         {
           "emoji": "🖕",
-          "count": "718"
+          "count": "739"
         },
         {
           "emoji": "🤣",
-          "count": "149"
+          "count": "151"
         },
         {
           "emoji": "❤",
@@ -465,7 +531,7 @@
           "count": "1"
         }
       ],
-      "views_label": "29.7K",
+      "views_label": "31.5K",
       "posted_at": "2026-12-26T15:54:08+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34821"
@@ -481,11 +547,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "669"
+          "count": "686"
         },
         {
           "emoji": "🖕",
-          "count": "150"
+          "count": "153"
         },
         {
           "emoji": "👏",
@@ -496,7 +562,7 @@
           "count": "1"
         }
       ],
-      "views_label": "29.7K",
+      "views_label": "31.3K",
       "posted_at": "2026-12-26T15:16:31+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34820"
@@ -522,11 +588,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "392"
+          "count": "402"
         },
         {
           "emoji": "💔",
-          "count": "17"
+          "count": "19"
         },
         {
           "emoji": "❤",
@@ -541,7 +607,7 @@
           "count": "2"
         }
       ],
-      "views_label": "31.3K",
+      "views_label": "32.5K",
       "posted_at": "2026-12-26T15:10:33+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34819"
@@ -557,11 +623,11 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "437"
+          "count": "448"
         },
         {
           "emoji": "🔥",
-          "count": "96"
+          "count": "97"
         },
         {
           "emoji": "👏",
@@ -584,7 +650,7 @@
           "count": "1"
         }
       ],
-      "views_label": "31.1K",
+      "views_label": "32.3K",
       "posted_at": "2026-12-26T14:34:15+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34818"
@@ -610,15 +676,15 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "865"
+          "count": "884"
         },
         {
           "emoji": "🖕",
-          "count": "139"
+          "count": "144"
         },
         {
           "emoji": "❤",
-          "count": "12"
+          "count": "13"
         },
         {
           "emoji": "🤣",
@@ -630,10 +696,10 @@
         },
         {
           "emoji": "🔥",
-          "count": "3"
+          "count": "4"
         }
       ],
-      "views_label": "34.6K",
+      "views_label": "35.5K",
       "posted_at": "2026-12-26T13:54:30+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34817"
@@ -649,11 +715,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "584"
+          "count": "594"
         },
         {
           "emoji": "💔",
-          "count": "237"
+          "count": "243"
         },
         {
           "emoji": "👍",
@@ -668,7 +734,7 @@
           "count": "5"
         }
       ],
-      "views_label": "32.7K",
+      "views_label": "33.6K",
       "posted_at": "2026-12-26T13:45:34+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34816"
@@ -694,11 +760,11 @@
       "reactions": [
         {
           "emoji": "🤣",
-          "count": "1.01K"
+          "count": "1.05K"
         },
         {
           "emoji": "🖕",
-          "count": "64"
+          "count": "66"
         },
         {
           "emoji": "❤",
@@ -717,7 +783,7 @@
           "count": "1"
         }
       ],
-      "views_label": "33.2K",
+      "views_label": "34.1K",
       "posted_at": "2026-12-26T13:43:46+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34815"
@@ -4009,33 +4075,6 @@
       "posted_at": "2026-12-24T20:49:49+00:00",
       "edited": false,
       "permalink": "https://t.me/IranianMinds/34719"
-    },
-    {
-      "id": "IranianMinds/34718",
-      "author_name": "Iranian Minds",
-      "author_photo_url": "https://cdn4.telesco.pe/file/SohxNdv3zG_vccyX8Ft7ZEZ88PW5jsaoOvNVJNt6Ekj8geHYtTU4K-F6ObrqZOIcwSJS2hnqe-GCISzP70Jngu8orDvoyd6TPGGxfYJVItonqXtSKcL6e8UEN9YXU1Xt1WUTlYwGs7L2T2-L2FT3itqUio2PoF7jeHTMQsdbe0QoDTXrMvnIIqfnYI29sOmaf3yqALwLLI40upW6UgkxWEcoLEGIPUP1a5hK43n1TmpL6uof5ZHImCA5Ph7DIRiGKc6OnbYoakGfZTZlLrBcqVVYQz1SdLTNS5IGxa0hunaJscdkVgdDBKlrdp_9Mnd-PS1EDG90NZHq4SW49VP0rg.jpg",
-      "author_photo_path": "channels/iranianminds/media/f7f73d871f30d2f75bbe9e2e.jpg",
-      "body_html": "<blockquote>امریکا: ما نزدیم</blockquote><br><blockquote>سپاه: خودش ترکیده</blockquote><br><blockquote>اسرائیل: نتانیاهو با سپاه هم دسته</blockquote><br><blockquote>بابانوئل: کار من بود.</blockquote><br><br><a href=\"https://t.me/IranianMinds\" target=\"_blank\">@IranianMinds</a>",
-      "plain_text": "امریکا: ما نزدیم سپاه: خودش ترکیده اسرائیل: نتانیاهو با سپاه هم دسته بابانوئل: کار من بود. @IranianMinds",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🤣",
-          "count": "1.14K"
-        },
-        {
-          "emoji": "❤",
-          "count": "15"
-        },
-        {
-          "emoji": "🖕",
-          "count": "3"
-        }
-      ],
-      "views_label": "32K",
-      "posted_at": "2026-12-24T20:03:06+00:00",
-      "edited": false,
-      "permalink": "https://t.me/IranianMinds/34718"
     }
   ]
 }
