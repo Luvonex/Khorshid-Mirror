@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-29T12:07:14.370Z",
+  "fetched_at": "2026-12-29T16:51:45.248Z",
   "channel": {
     "username": "filter_watch",
     "title": "فیلتربان",
@@ -10,6 +10,20 @@
     "subscriber_count": "3.04K"
   },
   "posts": [
+    {
+      "id": "filter_watch/1959",
+      "author_name": "فیلتربان",
+      "author_photo_url": "https://cdn4.telesco.pe/file/lfE-O69akffqKNoDWdOJNlbpHUaxndaxKO88xl1d5LFX9Y1jcTKRQrZu7G8cX2cptSVQkU1N8GQ8JdguARXpoztT-w6gSf69GK1RepgcAa0yf6BkJgRLfyOjWDTN6ZKwmMLebNROv2xs58umEWdWbzYAhOSls5DfaKUQeJQRs6-u7QZWBUN-TwKXzhT2pV2AZn4UIuxNxgYumjWWgeW0chIUXsMIikEflcf7oe4k6LoJCj7U7LcGMRjCJGsl6J6AGddLPwQFYWEtrtEbqjGUu0dru9ce_w6cxSuVJOeWtm_fBQ3inF0sMf7dk5_wl-RH5YBVR6TgdEiWaPpeRWjrWQ.jpg",
+      "author_photo_path": "channels/filter_watch/media/3862deb98f961dbf8248590d.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9AA8.png')\"><b>🚨</b></i> هشدار امنیتی برای کاربران اندروید<br>بدافزار جدیدی با ترفند «فایل منیجر» شناسایی شده که تروجان دسترسی از راه دور (RAT) دارد؛ می‌تواند صفحه‌نمایش را زنده ببیند، از دوربین جاسوسی کند، پیامک‌ها را بخواند و با سوءاستفاده از Accessibility حتی جای شما کلیک کند. خطر اصلی: هم صفحه پرداخت را می‌بیند هم رمز پویا را.<br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F948D.png')\"><b>🔍</b></i> نشانه‌ها: <br>• شناسه بسته در نمونه بررسی‌شده: <code>com.core.services</code> <br>• قابلیت مخفی کردن آیکون و تغییر نام/شکل برنامه <br>• گزارش به سرور هر ۲۰ ثانیه از طریق WebSocket<br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9BA0.png')\"><b>🛠</b></i> چطور بررسی کنیم؟<br>1.  اول Settings &gt; Apps &gt; See all apps ← دسترسی دوربین و پیامک فایل‌منیجرهای ناشناس را چک کنید.<br>2. در Accessibility دسترسی مشکوک را ببندید و بعد برنامه را حذف کنید.<br>3. درGoogle Play Protect و آپدیت‌های امنیتی اندروید را روشن نگه دارید.<br><a href=\"?q=%23%D8%A7%D9%85%D9%86%DB%8C%D8%AA_%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C\">#امنیت_سایبری</a> <a href=\"?q=%23%D8%A7%D9%86%D8%AF%D8%B1%D9%88%DB%8C%D8%AF\">#اندروید</a> <a href=\"?q=%23%D8%A8%D8%AF%D8%A7%D9%81%D8%B2%D8%A7%D8%B1\">#بدافزار</a> <a href=\"?q=%23%D8%AD%D8%B1%DB%8C%D9%85_%D8%AE%D8%B5%D9%88%D8%B5%DB%8C\">#حریم_خصوصی</a> <a href=\"?q=%23RAT\">#RAT</a><br><a href=\"https://t.me/Filter_Watch\" target=\"_blank\">@Filter_Watch</a>",
+      "plain_text": "🚨 هشدار امنیتی برای کاربران اندروید بدافزار جدیدی با ترفند «فایل منیجر» شناسایی شده که تروجان دسترسی از راه دور (RAT) دارد؛ می‌تواند صفحه‌نمایش را زنده ببیند، از دوربین جاسوسی کند، پیامک‌ها را بخواند و با سوءاستفاده از Accessibility حتی جای شما کلیک کند. خطر اصلی: هم صفحه پرداخت را می‌بیند هم رمز پویا را. 🔍 نشانه‌ها: • شناسه بسته در نمونه بررسی‌شده: com.core.services • قابلیت مخفی کردن آیکون و تغییر نام/شکل برنامه • گزارش به سرور هر ۲۰ ثانیه از طریق WebSocket 🛠 چطور بررسی کنیم؟ 1. اول Settings > Apps > See all apps ← دسترسی دوربین و پیامک فایل‌منیجرهای ناشناس را چک کنید. 2. در Accessibility دسترسی مشکوک را ببندید و بعد برنامه را حذف کنید. 3. درGoogle Play Protect و آپدیت‌های امنیتی اندروید را روشن نگه دارید. #امنیت_سایبری #اندروید #بدافزار #حریم_خصوصی #RAT @Filter_Watch",
+      "media": [],
+      "reactions": [],
+      "views_label": "36",
+      "posted_at": "2026-12-29T16:41:26+00:00",
+      "edited": true,
+      "permalink": "https://t.me/filter_watch/1959"
+    },
     {
       "id": "filter_watch/1958",
       "author_name": "فیلتربان",
@@ -22,8 +36,8 @@
           "kind": "photo",
           "asset_url": "https://t.me/filter_watch/1958",
           "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/p8D8rc7Ymj48J3euXmDC2AKr8cFe5VbSnXknfMHNTpN3ZSoFvH6MIc367ERKn7DNOcIDvqFWNkh_MHZJRdeLt9uqX0F0XNB23GiJFxZ4wwpjfHicraK6ZkXLTjMa_Fj0w94tiwR6fhRTTVNb7T5Nr57kLLfKHgOtmhpmVF9tHPb0RqDadNcccAT96vEcBF_gop5Kr6keBYrCfrEtZIGGu-xkdibTxbGG6X2hOnUvEmSfBahm2tOEBnEE2vXvzn3RQi-mpxsGfKqUqvJmuYjo6hzkvdQ-vcphCwU0uVnO_PswPzTArlff-Rt7isMoYl_JE60hFSHtJb4zCDD90IgFwg.jpg",
-          "thumbnail_path": "channels/filter_watch/media/84d2d160c4c79e1bd9e28ce4.jpg",
+          "thumbnail_url": "https://cdn1.telesco.pe/file/oBzKYdvtzO0i2S4D07wgqwISl6_kjkLF11fH5FxGCI5ntvLZHutTuMxQjYIOXcHdiD80hAMbq--At8R3vt-UvRghX2_7BndRnuZHR95NlvwFtBlrtni-wufCDLFBJxQK4MBzTZTUSqfbsFY-ixJhNGwXAarZUAtOkgJt1odUF8qPg3d05eKPZrWtuwHBLp1wwvH5FyMF9i77AQg1Ui7gpuXRLKg_3ZjTX05EyBOuJKjysDD8vYER2QYM0Wh-OGH_Nepgu8rLYSUabwV-Gyw72KpZYncdPdDfBvGz4Sk554nmYrIlZ3iahmVi257TB2YCoFPEjIu69RRDm-Y21lCapw.jpg",
+          "thumbnail_path": "channels/filter_watch/media/c653f49faf73fb486c0c4a85.jpg",
           "duration_label": null,
           "aspect_ratio": 0.8
         }
@@ -34,7 +48,7 @@
           "count": "1"
         }
       ],
-      "views_label": "347",
+      "views_label": "382",
       "posted_at": "2026-12-23T15:02:48+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1958"
@@ -51,8 +65,8 @@
           "kind": "video",
           "asset_url": "https://t.me/filter_watch/1957",
           "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/TKXW252CoGGOQWJzXKMRyaFUz7C9hugqUa-xPMKOJNnYkwB94Dj1SBCKrDPm8B5IdFCM8WuyJrXenk7bq_L5s8H60KVn2fXRWZPVPpN5dJjKPbCFk6CzeUMPocCbsuTnIUYmOaBdufEEcUMpbvT6JLUvCso_Q6Wdwf-ePxm1ovhZHtYSYJvMGSZaIggCGWDHB4I1PT6wAbPUAjav9VctYYjGslMSvuHQG0-obfS2VjaROSB7vXm88atjmo1zxZYT8ie5GvVsptDsFOZ2cKbAdrK6fKnOmlkC9OlNi4OqQ-2DcWrK4wAXpuomAZzGPiBVjbDoROIqfPdVBNYoVodZjQ",
-          "thumbnail_path": "channels/filter_watch/media/a4add879d37931415781ab57.jpg",
+          "thumbnail_url": "https://cdn1.telesco.pe/file/AwPr43JRuNUEu4MFY_hBrGPM13K-Xec0FY81D9nb0_ei4TDnXHbjJgzkZjy7M6eTAuQCXjvuACyFFFgraBZTDNqTvH5YFe3o9VkTMZd_6hOAGN_ZKsI9Fb4PftWHd-EshkxhcobbNwE4gUswcwGSegxBx2VvaPoU8TUdTD2e5oYDxTa_C-oll8PHHtEY2CZd6mN_QjDWPNpxvjpM4w0N0SkC9Y0OW1KCbPdY9ymNuAfzZEyaHegVULxDpTgw15u-hPTupZZyWYIkm_ksjoJRyX8ozLsKrH8g3HJ08HHLGPwLhHoswN4ULeZ8TSQk0Or0Ihm8E3D85eCbhEXox36Lgw",
+          "thumbnail_path": "channels/filter_watch/media/e7adcf4ed310666d2c04f4a1.jpg",
           "duration_label": "0:36",
           "aspect_ratio": 0.7500000000000188
         }
@@ -63,7 +77,7 @@
           "count": "1"
         }
       ],
-      "views_label": "344",
+      "views_label": "367",
       "posted_at": "2026-12-23T14:07:03+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1957"
@@ -80,14 +94,14 @@
           "kind": "video",
           "asset_url": "https://t.me/filter_watch/1956",
           "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/VyjKP_TxcDODCNneTVSR9AqI6mP2t7aSjs4V1E29FukMd345Wkf9Wr-bV98nd5H-CDs2-7vgYzw7OYwkY0W72Pn41Pu_nzkIfPyd964sMqnDLGtx_EXWWYl01s9FnjFjbDFsTtLTK6d9oQ3-5l77yD2DHURCeEsU-F_dKW8XXwkBZYFOBLtJ9ITWez-U5Vv5TPWLcXqXgv7fM5PLLjn9Br_1FqviWxuq582Er6WbjBGf8ueGPYGx7AXdg-6r2TzHOKFCXBJ63JXSmxGADJNdSZYWJ1TpdXrZjsJ9KamrSHBzsQddkw8mIVDIaYxqndCUO8xY0NmNjM0c4czDsVUGpQ",
-          "thumbnail_path": "channels/filter_watch/media/9ef8122d6987f84c92352ace.jpg",
+          "thumbnail_url": "https://cdn1.telesco.pe/file/G-NzQ4Bw-whaO6rWuo7KWwgavZoXgt1S0k0RRH3Z1zjZ7LabcYYxlnvtPuy8VE7zgFhPny2w6fSpgv2Ex1UdLR2Q70kZX0-HU-L8-dL-rbk3pzbh9n2BZcq7aDUsZ6h5A1y4TBzuU6lLbC-zfW1O1wQa6U58nEz59uhA81qWSTwaX4kh0Ip1fYVwmoT4PG6V31tTdy9_oHK6_RmiPq-yFCCdblviN2bKYHx8QgQ36dlBzd2SR-24wdBZ516iq4eBsYb3pZtf5oqCX_xx3pelmvvSIT1mmy8trNwtUe9zHkgX78wEWg5QGRohyfAv7OTRcF58jjhhJIFKArHr5CMHfQ",
+          "thumbnail_path": "channels/filter_watch/media/5833e0a597d563a04fb19a67.jpg",
           "duration_label": "1:23",
           "aspect_ratio": 0.7500000000000188
         }
       ],
       "reactions": [],
-      "views_label": "391",
+      "views_label": "402",
       "posted_at": "2026-12-22T14:03:35+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1956"
@@ -153,7 +167,7 @@
           "count": "2"
         }
       ],
-      "views_label": "441",
+      "views_label": "447",
       "posted_at": "2026-12-21T13:17:08+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1954"
@@ -176,7 +190,7 @@
           "count": "2"
         }
       ],
-      "views_label": "493",
+      "views_label": "499",
       "posted_at": "2026-12-19T18:28:32+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1953"
@@ -203,7 +217,7 @@
           "count": "1"
         }
       ],
-      "views_label": "797",
+      "views_label": "801",
       "posted_at": "2026-12-10T23:33:35+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1952"
@@ -226,7 +240,7 @@
           "count": "1"
         }
       ],
-      "views_label": "781",
+      "views_label": "791",
       "posted_at": "2026-12-10T17:56:57+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1951"
@@ -249,7 +263,7 @@
           "count": "1"
         }
       ],
-      "views_label": "694",
+      "views_label": "699",
       "posted_at": "2026-12-09T15:11:25+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1948"
@@ -266,8 +280,8 @@
           "kind": "video",
           "asset_url": "https://t.me/filter_watch/1947",
           "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/IMgH5fui-_SacVoQ2nTefDnpWKUiME5GY32bOTaBQRn-hnyjUO3bYGhsm4wWieoCANOKBcA_PBLqUsBc8IdT7PGkETJgnKEXG5yjo5BFCD0_B96V-vgxda1qZLZdfcQHq0_OWUZAuQ4bplGRzBoKsERHgK3R1CFfttPagqdQkwowSPOpuV5rdk04hpzb0osii0FrcG--U628cz2RuCiTgj1gjMgDxUE2JhM7cHCnIStK1kW1Cdu6SefNbjulp5eYHqFv604cfxojchajXEoPi7lFfU98XI__0DOzBuoBo9hN552udE4OjZRkXEjPM1F49YyIutSCOBBUmvEdO1je-Q",
-          "thumbnail_path": "channels/filter_watch/media/67f647e12fbb3e27f754089a.jpg",
+          "thumbnail_url": "https://cdn1.telesco.pe/file/NcxQ2TJtky9VIzbdNV6tbINRT77KDw7-3Wqf_X6CNbkmMIlbBRUolgLpgXnWKKlLfloDlIYOS-9Zu7Rpucw63oYoVYqzX7VZhlwqQKralu3CyghrzE-L4RdljzV46OxZI3pO8W1oghpfJa-xRWb0J3bWpQwGvAuFFLtCLEToKLwIv-u57x37O48z3VKVMOTDiR_sPWg32D9G74pak_26AM8Ha17-qE9OufaR0wucKBpsrHWFhjZWgP7_lshwUYuHzqndQ-oSHATH7sVkuONEaTPsZdUCPcSsCGjpHjWuBm-YYPL-t5xSRLoPXSLXEUqObRynSTn3f4VbO4-zp7lUgA",
+          "thumbnail_path": "channels/filter_watch/media/58aa084af62895eac980c234.jpg",
           "duration_label": "2:48",
           "aspect_ratio": 0.7500000000000188
         }
@@ -282,7 +296,7 @@
           "count": "3"
         }
       ],
-      "views_label": "779",
+      "views_label": "786",
       "posted_at": "2026-12-08T20:00:32+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1947"
@@ -301,7 +315,7 @@
           "count": "4"
         }
       ],
-      "views_label": "618",
+      "views_label": "619",
       "posted_at": "2026-12-08T19:57:58+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1946"
@@ -337,8 +351,8 @@
           "kind": "video",
           "asset_url": "https://t.me/filter_watch/1944",
           "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/GIgys0N_Wye08wI11Say6blyqPV6jLtppM11wwh6CRxoTiROJEpgYQqguNZ3Bajw9L5uwfFRm2hk40CeJ3SSymdKqKCyTFM7b0W5PaSZzI70atv-118H9SjFieLSiK-OGHGKPi6DAfjT9hX5gC79QnYjBC1nyoOIwxu4O1yA3TdSL9w0OBrD6hP6n5oG6UuCbroQTc4U6Tw2CSWouC9G7vXoAbrl4eJhiqM8Qt2qf0gUBXc9xmlXPx6eo1rr-88FX6v2ODl_PUFtWorsecHmSpNnOwFbxheIAHR8BfbJ6WvZDk9BiNT6k_1voM_7G8m3yQ9NoNKfS-EdZOIvbKUBOg",
-          "thumbnail_path": "channels/filter_watch/media/bbac3c6586601ffee9a7756d.jpg",
+          "thumbnail_url": "https://cdn1.telesco.pe/file/CHwz-VsGKyu7OCw04Uy3nDLaAnN_ETHpv9RlAhaohzYE4XSnrZJrApW3j6QVIcgpHy_Irj18WaZqoeZe2q40J2615f9eLVoENoC6BEgR5c0I3NbrcguBrgV28XE4aaEQfcuEG5rws0qJJjMzKGqVHJsvoWMr_FC75t6NNBEkFLCCLG3hrKPAQyLBNIyfC43tz0f5af459zMyMi5xRPf8m-hqpn1sUvov4KAxin133EQz4TfQw8f2z6tFbKJ9W9DjySZbom-PRob-Mu-e3WRuBTLi3fViXjfbu-w0SXK_BqlrbgeEP4YKELaoK_QVsiC2PiOx1w6AaCFaWIZ0hqEagg",
+          "thumbnail_path": "channels/filter_watch/media/ef236b9bc6139580852c948b.jpg",
           "duration_label": "3:28",
           "aspect_ratio": 0.7500000000000188
         }
@@ -353,7 +367,7 @@
           "count": "4"
         }
       ],
-      "views_label": "908",
+      "views_label": "915",
       "posted_at": "2026-12-02T14:56:39+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1944"
@@ -390,7 +404,7 @@
           "count": "1"
         }
       ],
-      "views_label": "909",
+      "views_label": "911",
       "posted_at": "2026-12-01T18:53:29+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1943"
@@ -417,7 +431,7 @@
           "count": "1"
         }
       ],
-      "views_label": "919",
+      "views_label": "920",
       "posted_at": "2026-12-01T15:43:34+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1942"
@@ -440,7 +454,7 @@
           "count": "1"
         }
       ],
-      "views_label": "945",
+      "views_label": "947",
       "posted_at": "2026-11-30T19:12:09+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1941"
@@ -459,7 +473,7 @@
           "count": "7"
         }
       ],
-      "views_label": "905",
+      "views_label": "908",
       "posted_at": "2026-11-28T12:17:23+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1940"
@@ -2862,44 +2876,6 @@
       "posted_at": "2026-05-14T12:28:31+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1834"
-    },
-    {
-      "id": "filter_watch/1832",
-      "author_name": "فیلتربان",
-      "author_photo_url": "https://cdn4.telesco.pe/file/Nfiu_8daobSwGA3eMQ4Y0wMiSZCm0A2XbuQPWSPt3FEPSPfT7ZD0Lif2L76CuEqJBMlyvetadqHvsdojMVgqXcj8otAKl0JbXePK-5WEvh0yMwzsHi-XQuqMGhHLq6ieA1IqVsuFJqQnThLZl3gv55Dtzi5fZcv_Zt-eb0SpQtoSyIeqpRryqBkO8VvM4K0VafwiGn5O1AQNd0YUGwDYMLl3DofHl4q4_aOoVlK-IBdYOZsY7Nd8KeMmW29zQ4cft8zmZdeeR0Ztpu9WrYHMWEyao4orHQkpNa28kIQrLyuXACx4DEsmFHmxTID2WsF6yQIqrhSb5VcG_EQNxZPtDA.jpg",
-      "author_photo_path": "channels/filter_watch/media/03665d7b88790872290ea1ef.jpg",
-      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">این روزها تو فضای مجازی پر شده از تبلیغات پیام‌رسان‌های  داخلی. «بله»‌هم پیشتاز این تبلیغات. اگر مجبورید از بله استفاده کنید یادتون باشه که این پیام‌رسان اصلا امن نیست. حتما و حتما  دسترسی این پیامرسان رو به دوربین و میکروفن، مکان و مخاطبین‌تون غیرفعال کنید .   به طور منظم داده‌ها رو پاکسازی کنید و اگر می‌تونین روی یک گوشی <br>دیگه این پیامرسان رو فعال کنین!<br><br><a href=\"https://t.me/Filter_Watch\" target=\"_blank\">@Filter_Watch</a></div>",
-      "plain_text": "این روزها تو فضای مجازی پر شده از تبلیغات پیام‌رسان‌های داخلی. «بله»‌هم پیشتاز این تبلیغات. اگر مجبورید از بله استفاده کنید یادتون باشه که این پیام‌رسان اصلا امن نیست. حتما و حتما دسترسی این پیامرسان رو به دوربین و میکروفن، مکان و مخاطبین‌تون غیرفعال کنید . به طور منظم داده‌ها رو پاکسازی کنید و اگر می‌تونین روی یک گوشی دیگه این پیامرسان رو فعال کنین! @Filter_Watch",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/filter_watch/1832?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/ctVtfhuxFqH4-GB7F6zyUL838Z3Xya_oIgvfFHz6VtMuzSzp2IQvxkSrpw7Dg7MKi9YzobCt2dwaIwP-QkBB88wsvWMDl-rxsrV2KwocMyj_7n_gVtgCZTQEOyXWJoVyP_1WfEW5Nk3OsglzAJRb6Szu_MeMz-im0qjmJSTQkRpWlfOXeQN6VFPCj53VI9-oklbNmtP_tajNBYkqbYuSonIaKvVZrsof7SdOThdnFE9Juvag7ROHwTp-zQ1doLh8h_v3tkNPCUUbtE4WBh4IfVt0115FGtG8cCCEEdMxpmqEdbIeyxGnrs_85pUdYVDa6q6Q-C6d4BLXEnlhHzbDyA.jpg",
-          "thumbnail_path": "channels/filter_watch/media/9002b64d6f5a1210ce69452e.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.5575
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/filter_watch/1833?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/PnK-mt10rWF2vNP9-WwY2ptk9Rjc5kfxb763-Qn0EUTCBCam3Lyo5Kl6F4lae4HLFTUp18CW55GvpnPcwv-b0_zvp7JcP2dzQ3L4Tkf_l5S3vqGx8jRNaRXk0bFA-OwYZ25-poqeliLp1iMJeGYWdTEl62-G9gDmVwhrzYaiJwH9ignRftWMQLFhumFOsnKlHMbZoHVz0xNeIDwAfaqeofzwvM0cpJxJrXnIlfYBDuZGaey3_qZ2dZ46JIl5YLkCjRe1jhyA3JJQbGVWJRRhFJPoWQgNWlVQoUJpbrvS_TVOfa_79Agy0YOJVAV433OZBdDxT1I3POdgBKDdTJHn6w.jpg",
-          "thumbnail_path": "channels/filter_watch/media/6ce729f898c43afdb7b4d9fe.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.5575
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "👍",
-          "count": "10"
-        }
-      ],
-      "views_label": "1.11K",
-      "posted_at": "2026-05-13T18:49:29+00:00",
-      "edited": false,
-      "permalink": "https://t.me/filter_watch/1832"
     }
   ]
 }
