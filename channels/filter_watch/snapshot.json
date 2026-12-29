@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-29T16:51:45.248Z",
+  "fetched_at": "2026-12-29T19:49:57.495Z",
   "channel": {
     "username": "filter_watch",
     "title": "فیلتربان",
@@ -18,8 +18,17 @@
       "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9AA8.png')\"><b>🚨</b></i> هشدار امنیتی برای کاربران اندروید<br>بدافزار جدیدی با ترفند «فایل منیجر» شناسایی شده که تروجان دسترسی از راه دور (RAT) دارد؛ می‌تواند صفحه‌نمایش را زنده ببیند، از دوربین جاسوسی کند، پیامک‌ها را بخواند و با سوءاستفاده از Accessibility حتی جای شما کلیک کند. خطر اصلی: هم صفحه پرداخت را می‌بیند هم رمز پویا را.<br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F948D.png')\"><b>🔍</b></i> نشانه‌ها: <br>• شناسه بسته در نمونه بررسی‌شده: <code>com.core.services</code> <br>• قابلیت مخفی کردن آیکون و تغییر نام/شکل برنامه <br>• گزارش به سرور هر ۲۰ ثانیه از طریق WebSocket<br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9BA0.png')\"><b>🛠</b></i> چطور بررسی کنیم؟<br>1.  اول Settings &gt; Apps &gt; See all apps ← دسترسی دوربین و پیامک فایل‌منیجرهای ناشناس را چک کنید.<br>2. در Accessibility دسترسی مشکوک را ببندید و بعد برنامه را حذف کنید.<br>3. درGoogle Play Protect و آپدیت‌های امنیتی اندروید را روشن نگه دارید.<br><a href=\"?q=%23%D8%A7%D9%85%D9%86%DB%8C%D8%AA_%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C\">#امنیت_سایبری</a> <a href=\"?q=%23%D8%A7%D9%86%D8%AF%D8%B1%D9%88%DB%8C%D8%AF\">#اندروید</a> <a href=\"?q=%23%D8%A8%D8%AF%D8%A7%D9%81%D8%B2%D8%A7%D8%B1\">#بدافزار</a> <a href=\"?q=%23%D8%AD%D8%B1%DB%8C%D9%85_%D8%AE%D8%B5%D9%88%D8%B5%DB%8C\">#حریم_خصوصی</a> <a href=\"?q=%23RAT\">#RAT</a><br><a href=\"https://t.me/Filter_Watch\" target=\"_blank\">@Filter_Watch</a>",
       "plain_text": "🚨 هشدار امنیتی برای کاربران اندروید بدافزار جدیدی با ترفند «فایل منیجر» شناسایی شده که تروجان دسترسی از راه دور (RAT) دارد؛ می‌تواند صفحه‌نمایش را زنده ببیند، از دوربین جاسوسی کند، پیامک‌ها را بخواند و با سوءاستفاده از Accessibility حتی جای شما کلیک کند. خطر اصلی: هم صفحه پرداخت را می‌بیند هم رمز پویا را. 🔍 نشانه‌ها: • شناسه بسته در نمونه بررسی‌شده: com.core.services • قابلیت مخفی کردن آیکون و تغییر نام/شکل برنامه • گزارش به سرور هر ۲۰ ثانیه از طریق WebSocket 🛠 چطور بررسی کنیم؟ 1. اول Settings > Apps > See all apps ← دسترسی دوربین و پیامک فایل‌منیجرهای ناشناس را چک کنید. 2. در Accessibility دسترسی مشکوک را ببندید و بعد برنامه را حذف کنید. 3. درGoogle Play Protect و آپدیت‌های امنیتی اندروید را روشن نگه دارید. #امنیت_سایبری #اندروید #بدافزار #حریم_خصوصی #RAT @Filter_Watch",
       "media": [],
-      "reactions": [],
-      "views_label": "36",
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "1"
+        },
+        {
+          "emoji": "👍",
+          "count": "1"
+        }
+      ],
+      "views_label": "176",
       "posted_at": "2026-12-29T16:41:26+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1959"
@@ -48,7 +57,7 @@
           "count": "1"
         }
       ],
-      "views_label": "382",
+      "views_label": "492",
       "posted_at": "2026-12-23T15:02:48+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1958"
@@ -77,7 +86,7 @@
           "count": "1"
         }
       ],
-      "views_label": "367",
+      "views_label": "448",
       "posted_at": "2026-12-23T14:07:03+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1957"
@@ -101,7 +110,7 @@
         }
       ],
       "reactions": [],
-      "views_label": "402",
+      "views_label": "437",
       "posted_at": "2026-12-22T14:03:35+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1956"
@@ -167,7 +176,7 @@
           "count": "2"
         }
       ],
-      "views_label": "447",
+      "views_label": "464",
       "posted_at": "2026-12-21T13:17:08+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1954"
@@ -190,7 +199,7 @@
           "count": "2"
         }
       ],
-      "views_label": "499",
+      "views_label": "511",
       "posted_at": "2026-12-19T18:28:32+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1953"
@@ -217,7 +226,7 @@
           "count": "1"
         }
       ],
-      "views_label": "801",
+      "views_label": "811",
       "posted_at": "2026-12-10T23:33:35+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1952"
@@ -240,7 +249,7 @@
           "count": "1"
         }
       ],
-      "views_label": "791",
+      "views_label": "824",
       "posted_at": "2026-12-10T17:56:57+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1951"
@@ -263,7 +272,7 @@
           "count": "1"
         }
       ],
-      "views_label": "699",
+      "views_label": "714",
       "posted_at": "2026-12-09T15:11:25+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1948"
@@ -296,7 +305,7 @@
           "count": "3"
         }
       ],
-      "views_label": "786",
+      "views_label": "804",
       "posted_at": "2026-12-08T20:00:32+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1947"
@@ -315,7 +324,7 @@
           "count": "4"
         }
       ],
-      "views_label": "619",
+      "views_label": "631",
       "posted_at": "2026-12-08T19:57:58+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1946"
@@ -334,7 +343,7 @@
           "count": "10"
         }
       ],
-      "views_label": "1.01K",
+      "views_label": "1.02K",
       "posted_at": "2026-12-03T15:31:47+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1945"
@@ -367,7 +376,7 @@
           "count": "4"
         }
       ],
-      "views_label": "915",
+      "views_label": "956",
       "posted_at": "2026-12-02T14:56:39+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1944"
@@ -404,7 +413,7 @@
           "count": "1"
         }
       ],
-      "views_label": "911",
+      "views_label": "926",
       "posted_at": "2026-12-01T18:53:29+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1943"
@@ -431,7 +440,7 @@
           "count": "1"
         }
       ],
-      "views_label": "920",
+      "views_label": "935",
       "posted_at": "2026-12-01T15:43:34+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1942"
@@ -454,7 +463,7 @@
           "count": "1"
         }
       ],
-      "views_label": "947",
+      "views_label": "956",
       "posted_at": "2026-11-30T19:12:09+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1941"
@@ -473,7 +482,7 @@
           "count": "7"
         }
       ],
-      "views_label": "908",
+      "views_label": "912",
       "posted_at": "2026-11-28T12:17:23+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1940"
@@ -496,7 +505,7 @@
           "count": "3"
         }
       ],
-      "views_label": "1.11K",
+      "views_label": "1.12K",
       "posted_at": "2026-11-25T22:52:58+00:00",
       "edited": false,
       "permalink": "https://t.me/filter_watch/1939"
@@ -519,7 +528,7 @@
           "count": "2"
         }
       ],
-      "views_label": "1.46K",
+      "views_label": "1.47K",
       "posted_at": "2026-11-19T15:18:55+00:00",
       "edited": true,
       "permalink": "https://t.me/filter_watch/1938"
