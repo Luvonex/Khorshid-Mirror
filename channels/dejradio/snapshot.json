@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2026-12-31T16:48:37.709Z",
+  "fetched_at": "2026-12-31T19:31:38.255Z",
   "channel": {
     "username": "dejradio",
     "title": "DEJ",
@@ -10,6 +10,76 @@
     "subscriber_count": "16K"
   },
   "posts": [
+    {
+      "id": "DEJradio/10281",
+      "author_name": "DEJ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/F2GI-9kSG0i3-w098i_0PrQy5kFQpddQmmLpHWrS3Q2nd2SoH7eTNv0ZcgWNMotYmtZmoseFyKP3qvdHm1cvAgMDpu6ZqNzTVY2eZI1vPl_0c7O5jruwqYIQPB-TEMWyVCYndyqGUT7Eu07xoP_Hzhv_P48bT8ghaJcY41gKIarU8kMSkD5ebKEYOUzUFolJ7sTehrzfOpCc38s0CEG1udfb-UrvfU8bDK3Aypj7sa3P0D0dcWdcp3TtKXC-El8ZndmxhrlVDDmtW-sK768r5fK71rtjmeFs4N4ug7-lAooB8U5c6CR7i_3UGT2DOdq7yh73PFfr6HRGe0A8THMcUQ.jpg",
+      "author_photo_path": "channels/dejradio/media/2eac9d63c9ffe5d95645157a.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5949286409478082944\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E2AD95.png')\"><b>⭕️</b></i></tg-emoji><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9598.png')\"><b>🕘</b></i> خبر ۲۱<br><br>پنجشنبه ۱۰ دی‌‌ماه ۱۴۰۵<br><br><a href=\"?q=%23%D8%AE%D8%A8%D8%B1%DB%B2%DB%B1\">#خبر۲۱</a><br><a href=\"https://t.me/DEJradio\" target=\"_blank\">@DEJradio</a>",
+      "plain_text": "⭕️🕘 خبر ۲۱ پنجشنبه ۱۰ دی‌‌ماه ۱۴۰۵ #خبر۲۱ @DEJradio",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/DEJradio/10281",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/bQaGNKqHMaPupRI8haM0DJfoNkMsQ627JCOUdBbBndawcbd_4TKKOZnuQd0LKgNd6GiDq1sFV93Is1DBr7MORII5s5BVC6WManiSrBi8Ewn2S-032YGAmnR9BgydaqOQku_3ER59rQvk0WOsUO1hod5DosO_dO5zKGHGTlElzY-xVzlb4b2DFsenV8zdm1EwsCWvv0mH37foVVM_K109Bu_UTsYdD2oxtWAVSWTOh7w8UbEExkYErTHKQ6_aDitAmQlSHg_p4EAJh-7P5pUrSIur2JOURxbku5sCqNvHYirMztpUdVTCOkM7XewyU5vfavv24AMkEj8CqkyYGCObNg",
+          "thumbnail_path": "channels/dejradio/media/05c76c7a71abdf5e2bfdbfbf.jpg",
+          "duration_label": "3:43",
+          "aspect_ratio": 1.7777777777777777
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "👍",
+          "count": "3"
+        },
+        {
+          "emoji": "❤",
+          "count": "2"
+        }
+      ],
+      "views_label": "751",
+      "posted_at": "2026-12-31T18:03:52+00:00",
+      "edited": false,
+      "permalink": "https://t.me/DEJradio/10281"
+    },
+    {
+      "id": "DEJradio/10280",
+      "author_name": "DEJ",
+      "author_photo_url": "https://cdn4.telesco.pe/file/F2GI-9kSG0i3-w098i_0PrQy5kFQpddQmmLpHWrS3Q2nd2SoH7eTNv0ZcgWNMotYmtZmoseFyKP3qvdHm1cvAgMDpu6ZqNzTVY2eZI1vPl_0c7O5jruwqYIQPB-TEMWyVCYndyqGUT7Eu07xoP_Hzhv_P48bT8ghaJcY41gKIarU8kMSkD5ebKEYOUzUFolJ7sTehrzfOpCc38s0CEG1udfb-UrvfU8bDK3Aypj7sa3P0D0dcWdcp3TtKXC-El8ZndmxhrlVDDmtW-sK768r5fK71rtjmeFs4N4ug7-lAooB8U5c6CR7i_3UGT2DOdq7yh73PFfr6HRGe0A8THMcUQ.jpg",
+      "author_photo_path": "channels/dejradio/media/2eac9d63c9ffe5d95645157a.jpg",
+      "body_html": "<tg-emoji emoji-id=\"5828025979334823630\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BA.png')\"><b>🔺</b></i></tg-emoji><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F93A2.png')\"><b>📢</b></i> سال ۲۰۲۶، سال فروپاشی دروغ امنیت جمهوری اسلامی بود؛ جنگ به تهران رسید، خامنه‌ای و فرماندهان ارشد کشته شدند، پدافند و نیروی دریایی زیر ضرب رفتند و محاصره دریایی، صادرات نفت ایران را به نزدیک صفر رساند. <br><br>حکومتی که چهار دهه ثروت مردم را خرج موشک و نیابتی‌ها کرد تا جنگ را از مرزها دور نگه دارد، امروز با آسمانی ناامن، اقتصادی فروپاشیده و مردمی گرفتار تورم و خاموشی، سال را در جنگ به پایان می‌برد؛ در حالی که نفت برخلاف محاسبات تهران به ۳۰۰ دلار نرسید و جهان با نفت ۹۰ دلاری به تعطیلات سال نو می‌رود.<br><br>گزارش: هانا نامداری<br><br><a href=\"?q=%23%D8%AC%D9%86%DA%AF\">#جنگ</a> <a href=\"?q=%23%D9%86%D9%81%D8%AA\">#نفت</a><br><a href=\"https://t.me/DEJradio\" target=\"_blank\">@DEJradio</a>",
+      "plain_text": "🔺📢 سال ۲۰۲۶، سال فروپاشی دروغ امنیت جمهوری اسلامی بود؛ جنگ به تهران رسید، خامنه‌ای و فرماندهان ارشد کشته شدند، پدافند و نیروی دریایی زیر ضرب رفتند و محاصره دریایی، صادرات نفت ایران را به نزدیک صفر رساند. حکومتی که چهار دهه ثروت مردم را خرج موشک و نیابتی‌ها کرد تا جنگ را از مرزها دور نگه دارد، امروز با آسمانی ناامن، اقتصادی فروپاشیده و مردمی گرفتار تورم و خاموشی، سال را در جنگ به پایان می‌برد؛ در حالی که نفت برخلاف محاسبات تهران به ۳۰۰ دلار نرسید و جهان با نفت ۹۰ دلاری به تعطیلات سال نو می‌رود. گزارش: هانا نامداری #جنگ #نفت @DEJradio",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/DEJradio/10280",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/D0HTh8af0qbhJxIe8ITWkYy9TwsKNOfhTc9RSu2qsuDyiNDHecc1pZANuI0DFQBg7_Xc9oNCQJtpWVDKr1MTdgIMH2eZArYEC8oi-NAla51lMCrPQ5bKlJRE5djYkKBPT7hOoGbYAcEg8m2ywi1QMZF0pDzqxu-dCha0RTIaiaMbbVR4kxD3QfqsUc1j2bvvcguzGz7zru2wBaMgSTFudNiioRwOdntX2c0hfBY76YNqp4_JZ71v8V4L83DAPuEeZbg5mbMs1sjJQN2ILPiZA4QmCr7HF8QjIYUT8ByPhX0EJIM0t1VgfUR6w7IfuRVE5PhS4FEYlhfeXyNw-Cw84Q",
+          "thumbnail_path": "channels/dejradio/media/fbbe2b25b075744bd562e256.jpg",
+          "duration_label": "5:00",
+          "aspect_ratio": 1.7824267782426628
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "👍",
+          "count": "26"
+        },
+        {
+          "emoji": "❤",
+          "count": "4"
+        },
+        {
+          "emoji": "😁",
+          "count": "3"
+        }
+      ],
+      "views_label": "1.15K",
+      "posted_at": "2026-12-31T17:13:11+00:00",
+      "edited": false,
+      "permalink": "https://t.me/DEJradio/10280"
+    },
     {
       "id": "DEJradio/10279",
       "author_name": "DEJ",
@@ -31,14 +101,14 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "22"
+          "count": "57"
         },
         {
           "emoji": "👍",
-          "count": "3"
+          "count": "9"
         }
       ],
-      "views_label": "332",
+      "views_label": "1.37K",
       "posted_at": "2026-12-31T16:24:54+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10279"
@@ -64,18 +134,22 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "33"
+          "count": "51"
         },
         {
           "emoji": "👍",
-          "count": "3"
+          "count": "5"
         },
         {
           "emoji": "👏",
-          "count": "2"
+          "count": "5"
+        },
+        {
+          "emoji": "😁",
+          "count": "1"
         }
       ],
-      "views_label": "697",
+      "views_label": "1.39K",
       "posted_at": "2026-12-31T15:27:13+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10278"
@@ -101,10 +175,14 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "50"
+          "count": "64"
+        },
+        {
+          "emoji": "👏",
+          "count": "1"
         }
       ],
-      "views_label": "1.02K",
+      "views_label": "1.5K",
       "posted_at": "2026-12-31T14:23:44+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10277"
@@ -130,22 +208,26 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "34"
+          "count": "42"
         },
         {
           "emoji": "🖕",
-          "count": "10"
+          "count": "11"
         },
         {
           "emoji": "😁",
-          "count": "4"
+          "count": "6"
         },
         {
           "emoji": "❤",
+          "count": "2"
+        },
+        {
+          "emoji": "🤮",
           "count": "1"
         }
       ],
-      "views_label": "2.47K",
+      "views_label": "3.19K",
       "posted_at": "2026-12-31T14:01:42+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10276"
@@ -171,18 +253,18 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "22"
+          "count": "26"
         },
         {
           "emoji": "👏",
-          "count": "14"
+          "count": "19"
         },
         {
           "emoji": "👍",
           "count": "6"
         }
       ],
-      "views_label": "1.54K",
+      "views_label": "1.96K",
       "posted_at": "2026-12-31T13:24:01+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10275"
@@ -208,18 +290,18 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "34"
+          "count": "39"
         },
         {
           "emoji": "💔",
-          "count": "14"
+          "count": "18"
         },
         {
           "emoji": "🫡",
           "count": "6"
         }
       ],
-      "views_label": "1.31K",
+      "views_label": "1.58K",
       "posted_at": "2026-12-31T13:14:39+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10274"
@@ -263,7 +345,7 @@
       "reactions": [
         {
           "emoji": "😁",
-          "count": "44"
+          "count": "55"
         },
         {
           "emoji": "💯",
@@ -274,7 +356,7 @@
           "count": "1"
         }
       ],
-      "views_label": "3.07K",
+      "views_label": "3.69K",
       "posted_at": "2026-12-31T12:17:01+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10271"
@@ -300,7 +382,7 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "51"
+          "count": "55"
         },
         {
           "emoji": "👍",
@@ -319,11 +401,15 @@
           "count": "1"
         },
         {
+          "emoji": "🤬",
+          "count": "1"
+        },
+        {
           "emoji": "💯",
           "count": "1"
         }
       ],
-      "views_label": "3.45K",
+      "views_label": "4.12K",
       "posted_at": "2026-12-31T10:58:02+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10270"
@@ -349,7 +435,7 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "47"
+          "count": "52"
         },
         {
           "emoji": "👍",
@@ -360,15 +446,15 @@
           "count": "4"
         },
         {
-          "emoji": "😁",
-          "count": "1"
+          "emoji": "🖕",
+          "count": "2"
         },
         {
-          "emoji": "🖕",
+          "emoji": "😁",
           "count": "1"
         }
       ],
-      "views_label": "1.78K",
+      "views_label": "1.99K",
       "posted_at": "2026-12-31T10:08:08+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10269"
@@ -394,18 +480,18 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "47"
+          "count": "48"
         },
         {
           "emoji": "💔",
-          "count": "15"
+          "count": "16"
         },
         {
           "emoji": "🫡",
           "count": "4"
         }
       ],
-      "views_label": "3.66K",
+      "views_label": "3.92K",
       "posted_at": "2026-12-31T08:50:30+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10268"
@@ -431,7 +517,7 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "47"
+          "count": "52"
         },
         {
           "emoji": "👏",
@@ -462,7 +548,7 @@
           "count": "1"
         }
       ],
-      "views_label": "3.5K",
+      "views_label": "3.8K",
       "posted_at": "2026-12-31T08:46:55+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10267"
@@ -488,7 +574,7 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "30"
+          "count": "33"
         },
         {
           "emoji": "🔥",
@@ -507,7 +593,7 @@
           "count": "1"
         }
       ],
-      "views_label": "1.83K",
+      "views_label": "1.95K",
       "posted_at": "2026-12-31T08:11:30+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10266"
@@ -578,18 +664,18 @@
       "reactions": [
         {
           "emoji": "🤬",
-          "count": "77"
+          "count": "81"
         },
         {
           "emoji": "🤮",
-          "count": "13"
-        },
-        {
-          "emoji": "👍",
-          "count": "3"
+          "count": "14"
         },
         {
           "emoji": "👌",
+          "count": "4"
+        },
+        {
+          "emoji": "👍",
           "count": "3"
         },
         {
@@ -601,7 +687,7 @@
           "count": "1"
         }
       ],
-      "views_label": "3.69K",
+      "views_label": "3.93K",
       "posted_at": "2026-12-31T07:15:59+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10260"
@@ -4277,92 +4363,6 @@
       "posted_at": "2026-12-26T14:28:11+00:00",
       "edited": false,
       "permalink": "https://t.me/DEJradio/10172"
-    },
-    {
-      "id": "DEJradio/10171",
-      "author_name": "DEJ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/GkF3JYEZ4RPfpFzQkPiwynGWySBGVPqbmMs4E0Rowj2smTrWiUTlf3o5bBjSbQlPtMRHQspxUzIPsP-AmvvVHIaGT1DGzZc7PCIhmE4BhQgvefVgrq8sHriehGSJHHM0AKlwZqOkylRFHYPfgcR9ZTncVijAnpHmrdjnontmOPSd5kCV0G0p2BSoZOIRQnD0LPFO_rh4IXbwb0Qc7IuTxXmtLyfUwOdn5UCD7qE1rGw3-I5aq8k5i6_0wnH1owpuJJ5WIgswGgFafMtLM_37OzyqxUnZ0Wu7DGLmhRTMY0RJHkye60aCbktW6FS-XcmfwFtE6sKbpNE1CiKZlHFv3g.jpg",
-      "author_photo_path": "channels/dejradio/media/979d566d796a9a695835a210.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5828025979334823630\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BA.png')\"><b>🔺</b></i></tg-emoji><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8EA5.png')\"><b>🎥</b></i> یکی از مخاطبان دژ، ویدیویی از دیوارنویسی خود در مشهد برای ما ارسال کرده که در آن روی دیوار «نور پیروز است» و «جاوید شاه» نوشته شده.<br><br><a href=\"?q=%23%D9%85%D8%B4%D9%87%D8%AF\">#مشهد</a><br><a href=\"https://t.me/DEJradio\" target=\"_blank\">@DEJradio</a>",
-      "plain_text": "🔺🎥 یکی از مخاطبان دژ، ویدیویی از دیوارنویسی خود در مشهد برای ما ارسال کرده که در آن روی دیوار «نور پیروز است» و «جاوید شاه» نوشته شده. #مشهد @DEJradio",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/DEJradio/10171",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/FWLgs_TRsYydfisprjVtsgS062lobPwtRmubZ6KnG8p25_UOySiNoNTx8xJ860FSb0C5xuakZIruz_IQ1b6cCFGYfbAZnshhfDAPcQ2CHPICeCnkE7B9WRVoVksCuY0_8OMvdP5RMu3toZ1qNTDPYUC4eVDwOcLguYdS1G_ohEPHSTvmrxuB82oW_HU4aVqRVwhHixzMdYb6up2R8XnRM3nj_hfBIRF5UU59f53U0kFUGT0KWryXt77H24nC913Zfp4VJdasobkS9Vu_pJ5Ted-Fhnr_xqH8nZYrek-XZkoX4-FkrsfHdL-noxiYwHK4aoZZ6cviiLI70C3L0wsSOA",
-          "thumbnail_path": "channels/dejradio/media/34f47570681e00244479f4cd.jpg",
-          "duration_label": "0:14",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "80"
-        },
-        {
-          "emoji": "👏",
-          "count": "16"
-        },
-        {
-          "emoji": "🤝",
-          "count": "2"
-        },
-        {
-          "emoji": "😍",
-          "count": "1"
-        }
-      ],
-      "views_label": "4.17K",
-      "posted_at": "2026-12-26T13:22:01+00:00",
-      "edited": false,
-      "permalink": "https://t.me/DEJradio/10171"
-    },
-    {
-      "id": "DEJradio/10170",
-      "author_name": "DEJ",
-      "author_photo_url": "https://cdn4.telesco.pe/file/GkF3JYEZ4RPfpFzQkPiwynGWySBGVPqbmMs4E0Rowj2smTrWiUTlf3o5bBjSbQlPtMRHQspxUzIPsP-AmvvVHIaGT1DGzZc7PCIhmE4BhQgvefVgrq8sHriehGSJHHM0AKlwZqOkylRFHYPfgcR9ZTncVijAnpHmrdjnontmOPSd5kCV0G0p2BSoZOIRQnD0LPFO_rh4IXbwb0Qc7IuTxXmtLyfUwOdn5UCD7qE1rGw3-I5aq8k5i6_0wnH1owpuJJ5WIgswGgFafMtLM_37OzyqxUnZ0Wu7DGLmhRTMY0RJHkye60aCbktW6FS-XcmfwFtE6sKbpNE1CiKZlHFv3g.jpg",
-      "author_photo_path": "channels/dejradio/media/979d566d796a9a695835a210.jpg",
-      "body_html": "<tg-emoji emoji-id=\"5828025979334823630\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BA.png')\"><b>🔺</b></i></tg-emoji><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F8EA5.png')\"><b>🎥</b></i> منابع منطقه‌ای گزارش دادند بیش از ۱۰ نفر از فرماندهان و از اعضای «کتائب حزب‌الله» عراق در بغداد دستگیر شدند.<br><br>پیش‌تر نیز کانال تلگرامی صابرین‌نیوز، نزدیک به نیروی قدس سپاه، به نقل از یک منبع در کتائب حزب‌الله عراق نوشته بود که دولت این کشور شماری از فرماندهان و نیروهای «مقاومت اسلامی» را در بغداد بازداشت کرده است.<br><br>در پی این بازداشت‌ها، مسئول امنیتی کتائب حزب‌الله در عراق، اعلام کرد علی الزیدی، نخست وزیر عراق با بازداشت «برادرانی که عراق را از چنگال آمریکا و داعش آزاد کردند»، از «خطوط خونی» عبور کرده است.<br><br><a href=\"?q=%23%D8%B9%D8%B1%D8%A7%D9%82\">#عراق</a><br><a href=\"https://t.me/DEJradio\" target=\"_blank\">@DEJradio</a>",
-      "plain_text": "🔺🎥 منابع منطقه‌ای گزارش دادند بیش از ۱۰ نفر از فرماندهان و از اعضای «کتائب حزب‌الله» عراق در بغداد دستگیر شدند. پیش‌تر نیز کانال تلگرامی صابرین‌نیوز، نزدیک به نیروی قدس سپاه، به نقل از یک منبع در کتائب حزب‌الله عراق نوشته بود که دولت این کشور شماری از فرماندهان و نیروهای «مقاومت اسلامی» را در بغداد بازداشت کرده است. در پی این بازداشت‌ها، مسئول امنیتی کتائب حزب‌الله در عراق، اعلام کرد علی الزیدی، نخست وزیر عراق با بازداشت «برادرانی که عراق را از چنگال آمریکا و داعش آزاد کردند»، از «خطوط خونی» عبور کرده است. #عراق @DEJradio",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/DEJradio/10170",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/pwHmFFW-DlqRdwkAH2r9fkkkPV1bodwuRChrMH_bvR-MQpM_7Cld_QxyBZX_p-Bo16KAbWJrfPwcesBgu_PM67Bmn71odLPXoYH0nIDMKbtgswU2m5x7vfMguZiqZZWbW6xXrxfj5BP28R0lPJ3FD6RBWhNbQ6BrF5F_c_OFe9y7wEUmb78LcXALSCOizi7eKp1_FwLuzGVHXwSsuWCwCACE10mJFDwRncIEf2JHGFvXtUQ7F3bNLwbmJ-pIY0237OZatpdeHx4v5XWzOvPXg8iJyp0C9IwKsRj-u9I_urI9aMTQBYZXfBNfj-qergAob14iMElaYYlvyxzuksg6Tw",
-          "thumbnail_path": "channels/dejradio/media/72bea4834cffc6ce59ad0743.jpg",
-          "duration_label": "0:20",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "👏",
-          "count": "70"
-        },
-        {
-          "emoji": "👍",
-          "count": "7"
-        },
-        {
-          "emoji": "❤",
-          "count": "4"
-        },
-        {
-          "emoji": "🔥",
-          "count": "1"
-        },
-        {
-          "emoji": "👌",
-          "count": "1"
-        }
-      ],
-      "views_label": "4.34K",
-      "posted_at": "2026-12-26T13:14:23+00:00",
-      "edited": false,
-      "permalink": "https://t.me/DEJradio/10170"
     }
   ]
 }
