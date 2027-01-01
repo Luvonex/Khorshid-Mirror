@@ -1,15 +1,345 @@
 {
   "schema": 2,
-  "fetched_at": "2027-01-01T22:31:14.352Z",
+  "fetched_at": "2027-01-01T23:37:12.986Z",
   "channel": {
     "username": "sahamnewsorg",
     "title": "سهام نیوز",
     "description_html": "پایگاه خبری سهام نیوز <br><a href=\"http://www.sahamnews.org/\" target=\"_blank\" rel=\"noopener\">www.sahamnews.org</a><br>info@sahamnews.org<br><a href=\"http://www.fb.com/sahamnews.org\" target=\"_blank\" rel=\"noopener\">www.fb.com/sahamnews.org</a><br><a href=\"http://www.instagram.com/sahamnewsorg\" target=\"_blank\" rel=\"noopener\">www.instagram.com/sahamnewsorg</a>",
     "photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
     "photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
-    "subscriber_count": "219K"
+    "subscriber_count": "220K"
   },
   "posts": [
+    {
+      "id": "sahamnewsorg/152709",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>شنیده‌ شدن چندین صدای انفجار دیگر در تهران </b><br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅شنیده‌ شدن چندین صدای انفجار دیگر در تهران @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "7.29K",
+      "posted_at": "2027-01-01T23:35:10+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152709"
+    },
+    {
+      "id": "sahamnewsorg/152708",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "‏<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i> میدان انقلاب در شهر کرج<br>‎ <a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "‏✅ میدان انقلاب در شهر کرج ‎ @Sahamnewsorg",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/sahamnewsorg/152708",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/NwXz0Pn4wczjrNrzhrDMx9G26_Cre36wkecMQVvCEPuOy6C_mFH4Rj-jwWMpGecYgxNTSTeC29x9B8e2aka-FFtjc8PsVgA4kqOdxuRTJGW9pJ5gFV7WfBIbxbc6WyulnHrUAug4Q98XTluKGx88akAlgwWJT9If1vW-R0bNmoIg5wgtqAJAQr8g5GRqLtDS_VcG4SFXC3BOTQoUTrmXCxCnc8BN1c0tXF12mmQELfMrIC6ot2NxJ5pYLyYYdv4nXfDf1s7KxDewXJ9R2FMd5FYqJc9SpRE1m7ti_ekGWNYgWhw6Y9o7_6lmfiYDEpTfbGY_MsxuECw-EgN66fdY2A.jpg",
+          "thumbnail_path": "channels/sahamnewsorg/media/b3d7a145c1549ef8ebf721bd.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [],
+      "views_label": "9.39K",
+      "posted_at": "2027-01-01T23:33:59+00:00",
+      "edited": true,
+      "permalink": "https://t.me/sahamnewsorg/152708"
+    },
+    {
+      "id": "sahamnewsorg/152707",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>صداوسیما: تکذیب حمله به پتروشیمی سنندج</b><br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅صداوسیما: تکذیب حمله به پتروشیمی سنندج @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "17.7K",
+      "posted_at": "2027-01-01T23:29:14+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152707"
+    },
+    {
+      "id": "sahamnewsorg/152706",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>مقرهای حشد الشعبی در عراق زیر بمباران شدید آمریکا قرار گرفت</b><br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\"><b>@Sahamnewsorg</b></a>",
+      "plain_text": "✅مقرهای حشد الشعبی در عراق زیر بمباران شدید آمریکا قرار گرفت @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "20.9K",
+      "posted_at": "2027-01-01T23:28:16+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152706"
+    },
+    {
+      "id": "sahamnewsorg/152705",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>ترامپ</b>: ما به ایران با موشک‌ها، هواپیماها و پهپادها حمله کردیم<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅ترامپ: ما به ایران با موشک‌ها، هواپیماها و پهپادها حمله کردیم @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "22.9K",
+      "posted_at": "2027-01-01T23:25:32+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152705"
+    },
+    {
+      "id": "sahamnewsorg/152704",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>ترامپ:اگر ایران به هر شکل و به هر نحوی به زیرساخت‌های انرژی منطقه حمله کند، زیرساخت‌های انرژی خود ایران و سایر بخش‌های زیرساختی و اقتصادی این کشور نیز به‌طور هم‌زمان به‌طور کامل نابود خواهند شد</b><br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\"><b>@Sahamnewsorg</b></a>",
+      "plain_text": "✅ترامپ:اگر ایران به هر شکل و به هر نحوی به زیرساخت‌های انرژی منطقه حمله کند، زیرساخت‌های انرژی خود ایران و سایر بخش‌های زیرساختی و اقتصادی این کشور نیز به‌طور هم‌زمان به‌طور کامل نابود خواهند شد @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "26.1K",
+      "posted_at": "2027-01-01T23:23:35+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152704"
+    },
+    {
+      "id": "sahamnewsorg/152703",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>ترور هدفمند یکی از ساختمان‌های شهرک زیتون تهران<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅ترور هدفمند یکی از ساختمان‌های شهرک زیتون تهران @Sahamnewsorg",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/sahamnewsorg/152703",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/MneQ39Vfm1ZCjeKbrCCEh6FYXhnzpLNUKVjHcUMCW5437fXWfz38jGp4cPuDhlYyivKoBS9XlCJfihr6_gL_Sfc7enx1gA6kC_njAp-btJPqIsF7IX5oK1JMCcI6PNW91zAhYTy2S_7b766UVTyYl1-_f0e7PnoKaBfIA7OqK49RhOHWVrRQ1WLzC1VSmqHH_IaL7cNpNOXK7WhpenAmwZOdLWEwC8h6W1PQ95KgD_blNi4RiwbOSFpnH9EvDa_uX9GlDz6HSREJ1caQMI4qFumKsDvHtK5uoarVzBl0t5PZknHLSk5cvbq_FOyuh3kX_QVb5QRjXbBrIBX4EjhhPw",
+          "thumbnail_path": "channels/sahamnewsorg/media/1375f392c1d1d05970fbb6ca.jpg",
+          "duration_label": "0:10",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [],
+      "views_label": "30.2K",
+      "posted_at": "2027-01-01T23:21:41+00:00",
+      "edited": true,
+      "permalink": "https://t.me/sahamnewsorg/152703"
+    },
+    {
+      "id": "sahamnewsorg/152702",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>کانال ۱۲ اسرايیل<br><br>شرکت‌های هواپیمایی اسرائیلی تخلیه هواپیماهای اسرائیلی از فرودگاه بن‌گوریون (تل‌آویو) را آغاز کرده‌اند.<br><br>ایران حملات موشکی به سمت اهدافی در منطقه متعلق به آمریکا و اسرائیل انجام داده است.<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅کانال ۱۲ اسرايیل شرکت‌های هواپیمایی اسرائیلی تخلیه هواپیماهای اسرائیلی از فرودگاه بن‌گوریون (تل‌آویو) را آغاز کرده‌اند. ایران حملات موشکی به سمت اهدافی در منطقه متعلق به آمریکا و اسرائیل انجام داده است. @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "32.1K",
+      "posted_at": "2027-01-01T23:18:15+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152702"
+    },
+    {
+      "id": "sahamnewsorg/152701",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>ساختمان شقایق در شهرک محلاتی ترور هدفمند 20 دقیقه پیش<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅ساختمان شقایق در شهرک محلاتی ترور هدفمند 20 دقیقه پیش @Sahamnewsorg",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/sahamnewsorg/152701",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/uTyHkOOJPsS2TBdehr56UujaXa8B6SMTsRzBKbrK1hF9qD35BElP9-FDfOh29G_YkXkcnbR5dhT8x42UThhUR_UatqrYHl8zWPNnx5M3eWl9gv6JgyfCptCr092om8PYAb6K5sfygUaOvh4gBQeFduktKYtl1kbultGYQC6q-prDQ_-XQwk89SO7d4QZyjOOAmxO9DeK8Ik2hbGmAYe0LVj1bQCgY4VKzFxLmG69LmsuxFeBsGfDeBtjDpkY87AxPAjuI52-QeMAqhuE6YXMvA1T3zyJvOYqs10mxbImRJjXUpMVoOMY3pG7JDOBopO6QBE9m7ByTaoZ2W-HL3bF0Q.jpg",
+          "thumbnail_path": "channels/sahamnewsorg/media/661acf8042015c840a231f9f.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [],
+      "views_label": "38.4K",
+      "posted_at": "2027-01-01T23:16:49+00:00",
+      "edited": true,
+      "permalink": "https://t.me/sahamnewsorg/152701"
+    },
+    {
+      "id": "sahamnewsorg/152700",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>شبکه‌های اسراییلی می‌گویند فضای هوایی اسراییل به‌روی هواپیماها بسته شده است. <br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅شبکه‌های اسراییلی می‌گویند فضای هوایی اسراییل به‌روی هواپیماها بسته شده است. @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "34.2K",
+      "posted_at": "2027-01-01T23:15:55+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152700"
+    },
+    {
+      "id": "sahamnewsorg/152699",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>عراق و کویت، مبدأ برخی حملات علیه ایران<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i>منابع عربی نوشته‌اند که موشک‌ هایی از کویت و عراق به سمت ایران شلیک شده است. /تسنیم<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅عراق و کویت، مبدأ برخی حملات علیه ایران 🔹منابع عربی نوشته‌اند که موشک‌ هایی از کویت و عراق به سمت ایران شلیک شده است. /تسنیم @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "36.3K",
+      "posted_at": "2027-01-01T23:14:56+00:00",
+      "edited": true,
+      "permalink": "https://t.me/sahamnewsorg/152699"
+    },
+    {
+      "id": "sahamnewsorg/152698",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>یک حمله هوایی مشترک آمریکا و اسرائیل به برج “رجایی” در شمال شرقی تهران انجام شد که به وضوح نشان‌دهنده یک تلاش برای ترور بود.<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅یک حمله هوایی مشترک آمریکا و اسرائیل به برج “رجایی” در شمال شرقی تهران انجام شد که به وضوح نشان‌دهنده یک تلاش برای ترور بود. @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "39.4K",
+      "posted_at": "2027-01-01T23:11:52+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152698"
+    },
+    {
+      "id": "sahamnewsorg/152697",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>نقطه زنی در شهرک خرازی تهران<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅نقطه زنی در شهرک خرازی تهران @Sahamnewsorg",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/sahamnewsorg/152697",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/HccwqQByXpoSoFf_l2AfzqQl8NoT8IaPNPPiu1aBKqfqARtG063jmCTJlD1PSmkaI69jG3zNNX9k_Nin76FisQGVsfhM9N0GKyqe1vtiJfME1jQrQ7_kNBD4Hwj5cIxEQOD8OE3BA2S7z5rvXAuo_wD0zt7djiniHOvVBZ4t2-mN3fuF23DIvLg7UWyP0AKCfGNYqCZDkwh6f2U9tla3Xw5c2ZqNZ4cLxtbu2LWlB3GdbRoNVuQG0QiDmYSaUO6Fy7LUyFATi6g6w7tbv0WLw1Ex5UoDSDIMt511KearDpOp_GfF1Y7Sxl6uWgZUhLYkcTg4-qtFzG1rqch11pGYdg.jpg",
+          "thumbnail_path": "channels/sahamnewsorg/media/fa8ed8ba65815dd34c6d1c57.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.9825000000000054
+        }
+      ],
+      "reactions": [],
+      "views_label": "45.7K",
+      "posted_at": "2027-01-01T23:10:31+00:00",
+      "edited": true,
+      "permalink": "https://t.me/sahamnewsorg/152697"
+    },
+    {
+      "id": "sahamnewsorg/152696",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>صداوسیما</b>: موشک‌های ایران به سمت اهداف دشمن شلیک شد<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅صداوسیما: موشک‌های ایران به سمت اهداف دشمن شلیک شد @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "39.4K",
+      "posted_at": "2027-01-01T23:09:15+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152696"
+    },
+    {
+      "id": "sahamnewsorg/152695",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>صداوسیما: صدای انفجار در الیگودرز،خمین، مامونیه استان مرکزی ، اهواز، دزفول و اندیمشک شنیده شد.",
+      "plain_text": "✅صداوسیما: صدای انفجار در الیگودرز،خمین، مامونیه استان مرکزی ، اهواز، دزفول و اندیمشک شنیده شد.",
+      "media": [],
+      "reactions": [],
+      "views_label": "44.5K",
+      "posted_at": "2027-01-01T23:02:28+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152695"
+    },
+    {
+      "id": "sahamnewsorg/152694",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>400 جنگنده در حمله شرکت کرده اند<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅400 جنگنده در حمله شرکت کرده اند @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "50.8K",
+      "posted_at": "2027-01-01T23:01:27+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152694"
+    },
+    {
+      "id": "sahamnewsorg/152693",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>تسنیم: انفجار در پتروشیمی سنندج<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅تسنیم: انفجار در پتروشیمی سنندج @Sahamnewsorg",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/sahamnewsorg/152693",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/K1107PgdWNGlkgaSOPS9T50p6HnTpgfKEy6RKjvNgOOC7mSq9v_yigqb6kQv2K1VcVNfYM-GCaz4_4RYUUJwRc33Yog0C4fJQOLbRq8SiQ8Wl1nlQCnCjrrpm3utVLUplbn9QfhznHTlVXhclI9tvZmfOUj82vcjLi6dg7Q1ErbASOuUx5UTQPS4PgqfdG-jeCpAzvtW9p9L4HVi-oz3RvA_7l9eDcIpI93EPnsupxZKryE7ZDIp6N_FQYkIAM99c_szYPGM0ZsMX1b-YcogvrT4z_PY-u5CfH_lptwAY_BeFm8AKo-K3nuEMpBgLOpsYLwaUniSDanQhb83qXVOEA.jpg",
+          "thumbnail_path": "channels/sahamnewsorg/media/05b3b3888f366892eea619dd.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [],
+      "views_label": "45.6K",
+      "posted_at": "2027-01-01T23:00:18+00:00",
+      "edited": true,
+      "permalink": "https://t.me/sahamnewsorg/152693"
+    },
+    {
+      "id": "sahamnewsorg/152692",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>مقام ارشد بریتانیایی:</b><br><b>ساعات آینده اتفاقات بسیار بزرگی رخ خواهد</b><br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅مقام ارشد بریتانیایی: ساعات آینده اتفاقات بسیار بزرگی رخ خواهد @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "49.8K",
+      "posted_at": "2027-01-01T22:59:35+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152692"
+    },
+    {
+      "id": "sahamnewsorg/152691",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "با اعلام شبکه خبر مدارس و دانشگاه‌های سراسر کشور به دلیل حملات خارجی تا اطلاع ثانوی تعطیل اعلام شدند <br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "با اعلام شبکه خبر مدارس و دانشگاه‌های سراسر کشور به دلیل حملات خارجی تا اطلاع ثانوی تعطیل اعلام شدند @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "49.7K",
+      "posted_at": "2027-01-01T22:58:26+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152691"
+    },
+    {
+      "id": "sahamnewsorg/152690",
+      "author_name": "سهام نیوز",
+      "author_photo_url": "https://cdn1.telesco.pe/file/daB8v8O-SPNjsMWViKaqe2gaOtfDrBHBolRo0AxVbKZ1LRIaiLA4zWaGdo939iQA88warVPTZx9Xtpl3DVyX2y6y9kS1LAj9xyWuUf1fnWssd2CSdOF7ErV02B4wxmMCZjYnJlyCYXB-k4x109zlIfKSJBNJZ-NMJj51ePt41SVm_MJO0y0fhNoxWyrxEAewRJxgYBLTy3YXwKnrvwEYJdb6au2z10XACzLFLvbbuGdH3KCRj2MqR5Ih3WYNmuFtYJHrHUfKJb3e6nkw5pU15vL7UjQJDkqRL77BPuo-_uJotsOuLx_RXJkeg6Gh7lLXdee4uoYUmFYZ04xSnCdLCQ.jpg",
+      "author_photo_path": "channels/sahamnewsorg/media/b2cb4af34b46e9c20634c4dd.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>حملات ایالات متحده، اسرائیل یا ایران به موارد زیر هدف گرفته‌اند:<br><br>– مشهد<br>– تهران<br>– اصفهان<br>– قم<br>– کرج<br>– تبریز<br>– کرمانشاه<br>– سنندج<br>– خرمشهر<br>– قزوین<br>– کنگاور<br>– بندرعباس<br>– رشت<br>– ایلام<br>– اهواز<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
+      "plain_text": "✅حملات ایالات متحده، اسرائیل یا ایران به موارد زیر هدف گرفته‌اند: – مشهد – تهران – اصفهان – قم – کرج – تبریز – کرمانشاه – سنندج – خرمشهر – قزوین – کنگاور – بندرعباس – رشت – ایلام – اهواز @Sahamnewsorg",
+      "media": [],
+      "reactions": [],
+      "views_label": "52.9K",
+      "posted_at": "2027-01-01T22:55:48+00:00",
+      "edited": false,
+      "permalink": "https://t.me/sahamnewsorg/152690"
+    },
     {
       "id": "sahamnewsorg/152677",
       "author_name": "سهام نیوز",
@@ -1668,406 +1998,6 @@
       "posted_at": "2026-12-31T10:40:40+00:00",
       "edited": true,
       "permalink": "https://t.me/sahamnewsorg/152596"
-    },
-    {
-      "id": "sahamnewsorg/152595",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/c3qisIDffahcHqquQCxvgH2adPJpF6q5nzpGzNsiU2qfT9rioAbctNMSprNQwWkPNZcYmEcymZGD_FfFSqakPH7jyP4yAacterXw7Y7ay1SUXDOU3uaG5YSgRvg5AQOAMfl_wfs0JPXiLM-p1K7JRdNoh61EPczJsJ01mtxaAuXkAVp2klV50JskmyQCmTFqU7p9TmUHSfy16de_H1GYb2ntffT7_R6rznVNF2c6LSbHtFQZmg0zOkYYjF_NdAQcbThaSNd5yzOYtP8pJT9QXk7EplFPgWLj84JykLmWsBElY6vTbT7OL-sCNn_xZ9LhgZsYflR68d_geW3_Na1qxA.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/fc94648090b8d3b740ff75e1.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>بروجردی؛ نماینده ۴ درصدی بروجرد: تجربه ده ها سال مقاومت جلوی آمریکا رو در اختیار کوبا قرار میدیم تا بتونن مثل ما جلوی آمریکا پیروز شن<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9881.png')\"><b>😁</b></i><br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
-      "plain_text": "✅بروجردی؛ نماینده ۴ درصدی بروجرد: تجربه ده ها سال مقاومت جلوی آمریکا رو در اختیار کوبا قرار میدیم تا بتونن مثل ما جلوی آمریکا پیروز شن😁 @Sahamnewsorg",
-      "media": [],
-      "reactions": [],
-      "views_label": "47.9K",
-      "posted_at": "2026-12-31T10:28:23+00:00",
-      "edited": true,
-      "permalink": "https://t.me/sahamnewsorg/152595"
-    },
-    {
-      "id": "sahamnewsorg/152594",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/c3qisIDffahcHqquQCxvgH2adPJpF6q5nzpGzNsiU2qfT9rioAbctNMSprNQwWkPNZcYmEcymZGD_FfFSqakPH7jyP4yAacterXw7Y7ay1SUXDOU3uaG5YSgRvg5AQOAMfl_wfs0JPXiLM-p1K7JRdNoh61EPczJsJ01mtxaAuXkAVp2klV50JskmyQCmTFqU7p9TmUHSfy16de_H1GYb2ntffT7_R6rznVNF2c6LSbHtFQZmg0zOkYYjF_NdAQcbThaSNd5yzOYtP8pJT9QXk7EplFPgWLj84JykLmWsBElY6vTbT7OL-sCNn_xZ9LhgZsYflR68d_geW3_Na1qxA.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/fc94648090b8d3b740ff75e1.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>فرهنگ‌ مافیایی<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C8D.png')\"><b>✍️</b></i>فاضل میبدی<br>هر جا مافیای سیاسی و اقتصادی وجود داشته باشد،مافیای فرهنگی درباب ترویج‌خشونت و خرافات باز تولید می شودو فرهنگ‌ رواداری و‌بردباری وانتقاد‌از وضع موجود‌ رابه عنوان فرهنگ بیگانه زیرپا می گذارد.پرواضح است که الیگارشها ودست اندازان بر ثروت ملی بدون فرهنگ خاص و دلخواه خود نمی توانند بر ثروتهای کلان جامعه دست یازند.ومافیای اقتصادی را شکل دهند.<br><br>از باب نمونه برخی شعارهای کلیشه ای که اخیرا وارد مدار برخی تجمعات گشته و هیاهو وهتاکی را علیه برخی مقامات گذشته و حال کشور به راه انداخته و صدا وسیما گاهی بازتاب می دهد، نمونه ای از فرهنگ الیگارشی است.چتر و‌چنبره این مافیا به قدری گسترده گشته که حتی کنار ضریح حضرت رضاع هم دست بردار نیستند. بی رحمی این الیگارشیها به جایی رسیده که اخیرا رییس جمهور از مافیای دارو از جانب اینها پرده برداشت، یعنی انسانها بمیرند تا جیب اقایان و آقازاده ها بیشتر وپرتر شود.<br><br>برای این ها آمریکا و اسراییل دشمن اصلی نیستند؛ لذا دشمنی و شماتت وشعار علیه شخصیتها ومقامات داخلی، که گامی در حل بحرانها بردارند، به مراتب بیشتر  ازداد و فریاد وشعار علیه دشمن خارجی است.<br>شعارها وگفته ها وتصویرهای موهن نسبت به آقایان خاتمی، روحانی، ظریف ‌واحیانا پزشکیان نشانه بروز و نفوذ عواملی است که از بحران سازی در کشور سود می برند. <br><br>برخی کسانی که شبها برای سخنرانی می آورند شاه بیت سخنشان حمله به این آقایان و دولت فعلی است. چه جریانی پشت این داستان است؟  که نمی گذارد کشور به سامان رود و هر وقت مسؤلان در مذاکره با  امریکا به جای حساسی رسیده ویا در داخل راه حلی برای عبور از این بحران‌ پیشنهاد گشته، فریاد واسلاما! بلندشده است. نمونه اخیر آن واکنش این جماعت در برابر بیان آقای خاتمی بود‌که‌چه هیاهویی به راه انداختند و کمترین و نجیبانه ترین راه اصلاحی را بر نتافتند. ونا اهلان‌به میدان امدندو بجای برخورد عالمانه ونقد منصفانه از هیچ‌شماتتی فرو‌گذار نکردند. یک نماینده کم درصدی وکم‌سن‌مجلس ( ثابتی) که هیچ تجربه ای در کار اجرایی ندارد‌ ،واحتمالا از جایی هدایت می شود، تعابیر ناهنجاری نسبت به آقای خاتمی به کار بردکه در شان یک انسان نیست، چه رسد به نماینده مجلس. <br>مهر درخشنده چو پنهان شود/ شب پره بازیگر میدان شود/ <br>یا به قول سعدی:<br>همه بلبلان بمردند و نماند جز غرابی/<br>با این اوضاع و احوال کجا می رویم؟ تا کی می توان کشور را با این هیاهوها و جنجال بازیها اداره کرد؟ <br><br>کسانی که شعار انتقام سر می دهند، آیا تاکنون از ملت انتقام گرفته اند یااز دشمن خارجی؟ ملتی که از خرید کمترین نیاز خود، چون تخم مرغ و‌پیاز و‌سیب زمینی عاجز باشد، بیشتر تقاص پس می دهد یا دشمن خارجی که در کاخش مستانه نشسته و همواره تحریمها را اضافه می کند؟ <br> ما از برون در شده مغرور صد فریب/ تا خود درون پرده چه تدبیر می کنند/( حافظ)<br>بیایید به نصیحت ناصحان گوش دهید و کشور را بیشتر به ورطه فلاکت و هلاکت نیاندازید.غیرت از گذشته را چراغ آینده راه خود کنید. وان ذالک لعبرة لمن یخشی<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
-      "plain_text": "✅فرهنگ‌ مافیایی ✍️فاضل میبدی هر جا مافیای سیاسی و اقتصادی وجود داشته باشد،مافیای فرهنگی درباب ترویج‌خشونت و خرافات باز تولید می شودو فرهنگ‌ رواداری و‌بردباری وانتقاد‌از وضع موجود‌ رابه عنوان فرهنگ بیگانه زیرپا می گذارد.پرواضح است که الیگارشها ودست اندازان بر ثروت ملی بدون فرهنگ خاص و دلخواه خود نمی توانند بر ثروتهای کلان جامعه دست یازند.ومافیای اقتصادی را شکل دهند. از باب نمونه برخی شعارهای کلیشه ای که اخیرا وارد مدار برخی تجمعات گشته و هیاهو وهتاکی را علیه برخی مقامات گذشته و حال کشور به راه انداخته و صدا وسیما گاهی بازتاب می دهد، نمونه ای از فرهنگ الیگارشی است.چتر و‌چنبره این مافیا به قدری گسترده گشته که حتی کنار ضریح حضرت رضاع هم دست بردار نیستند. بی رحمی این الیگارشیها به جایی رسیده که اخیرا رییس جمهور از مافیای دارو از جانب اینها پرده برداشت، یعنی انسانها بمیرند تا جیب اقایان و آقازاده ها بیشتر وپرتر شود. برای این ها آمریکا و اسراییل دشمن اصلی نیستند؛ لذا دشمنی و شماتت وشعار علیه شخصیتها ومقامات داخلی، که گامی در حل بحرانها بردارند، به مراتب بیشتر ازداد و فریاد وشعار علیه دشمن خارجی است. شعارها وگفته ها وتصویرهای موهن نسبت به آقایان خاتمی، روحانی، ظریف ‌واحیانا پزشکیان نشانه بروز و نفوذ عواملی است که از بحران سازی در کشور سود می برند. برخی کسانی که شبها برای سخنرانی می آورند شاه بیت سخنشان حمله به این آقایان و دولت فعلی است. چه جریانی پشت این داستان است؟ که نمی گذارد کشور به سامان رود و هر وقت مسؤلان در مذاکره با امریکا به جای حساسی رسیده ویا در داخل راه حلی برای عبور از این بحران‌ پیشنهاد گشته، فریاد واسلاما! بلندشده است. نمونه اخیر آن واکنش این جماعت در برابر بیان آقای خاتمی بود‌که‌چه هیاهویی به راه انداختند و کمترین و نجیبانه ترین راه اصلاحی را بر نتافتند. ونا اهلان‌به میدان امدندو بجای برخورد عالمانه ونقد منصفانه از هیچ‌شماتتی فرو‌گذار نکردند. یک نماینده کم درصدی وکم‌سن‌مجلس ( ثابتی) که هیچ تجربه ای در کار اجرایی ندارد‌ ،واحتمالا از جایی هدایت می شود، تعابیر ناهنجاری نسبت به آقای خاتمی به کار بردکه در شان یک انسان نیست، چه رسد به نماینده مجلس. مهر درخشنده چو پنهان شود/ شب پره بازیگر میدان شود/ یا به قول سعدی: همه بلبلان بمردند و نماند جز غرابی/ با این اوضاع و احوال کجا می رویم؟ تا کی می توان کشور را با این هیاهوها و جنجال بازیها اداره کرد؟ کسانی که شعار انتقام سر می دهند، آیا تاکنون از ملت انتقام گرفته اند یااز دشمن خارجی؟ ملتی که از خرید کمترین نیاز خود، چون تخم مرغ و‌پیاز و‌سیب زمینی عاجز باشد، بیشتر تقاص پس می دهد یا دشمن خارجی که در کاخش مستانه نشسته و همواره تحریمها را اضافه می کند؟ ما از برون در شده مغرور صد فریب/ تا خود درون پرده چه تدبیر می کنند/( حافظ) بیایید به نصیحت ناصحان گوش دهید و کشور را بیشتر به ورطه فلاکت و هلاکت نیاندازید.غیرت از گذشته را چراغ آینده راه خود کنید. وان ذالک لعبرة لمن یخشی @Sahamnewsorg",
-      "media": [],
-      "reactions": [],
-      "views_label": "50K",
-      "posted_at": "2026-12-31T10:07:04+00:00",
-      "edited": true,
-      "permalink": "https://t.me/sahamnewsorg/152594"
-    },
-    {
-      "id": "sahamnewsorg/152593",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/c3qisIDffahcHqquQCxvgH2adPJpF6q5nzpGzNsiU2qfT9rioAbctNMSprNQwWkPNZcYmEcymZGD_FfFSqakPH7jyP4yAacterXw7Y7ay1SUXDOU3uaG5YSgRvg5AQOAMfl_wfs0JPXiLM-p1K7JRdNoh61EPczJsJ01mtxaAuXkAVp2klV50JskmyQCmTFqU7p9TmUHSfy16de_H1GYb2ntffT7_R6rznVNF2c6LSbHtFQZmg0zOkYYjF_NdAQcbThaSNd5yzOYtP8pJT9QXk7EplFPgWLj84JykLmWsBElY6vTbT7OL-sCNn_xZ9LhgZsYflR68d_geW3_Na1qxA.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/fc94648090b8d3b740ff75e1.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i><b>امروز سالگرد اعدام صدام حسین بود. </b><br><b>حضور افسران امنیتی ایران در هنگام اعدام صدام حسین از اتفاقات و ناگفته‌های عجیب تاریخه.</b><br><b> ازاون دست اتفاقاتی که قرار نیست هیچ وقت در تاریخ از رمز و راز اون پرده برداری بشه. </b><br><br><b>اینکه اون ۲ افسر کی بودن، الان کجان و چطوری شد که ۲ نفر از ۵ نفر حاضر در اتاق اعدام صدام ایرانی بودند. اصرار اون ۲ نفر به فارسی حرف زدن با وجود تسلط به عربی پیام روشنی برای تاریخ داشت.</b><br><br><b>وکیل صدام اینجا داره میگه: هنگام بالا رفتن صدام از پله‌ های اعدام، افسران اطلاعات ایرانی حضور داشتند و عمدا فارسی صحبت می‌کردند تا اثبات کنند ما ایرانی‌ها تو را محاکمه می‌کردیم نه آمریکایی‌ها و این مجازات جنگ هشت ساله است.</b><br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\"><b>@Sahamnewsorg</b></a>",
-      "plain_text": "✅امروز سالگرد اعدام صدام حسین بود. حضور افسران امنیتی ایران در هنگام اعدام صدام حسین از اتفاقات و ناگفته‌های عجیب تاریخه. ازاون دست اتفاقاتی که قرار نیست هیچ وقت در تاریخ از رمز و راز اون پرده برداری بشه. اینکه اون ۲ افسر کی بودن، الان کجان و چطوری شد که ۲ نفر از ۵ نفر حاضر در اتاق اعدام صدام ایرانی بودند. اصرار اون ۲ نفر به فارسی حرف زدن با وجود تسلط به عربی پیام روشنی برای تاریخ داشت. وکیل صدام اینجا داره میگه: هنگام بالا رفتن صدام از پله‌ های اعدام، افسران اطلاعات ایرانی حضور داشتند و عمدا فارسی صحبت می‌کردند تا اثبات کنند ما ایرانی‌ها تو را محاکمه می‌کردیم نه آمریکایی‌ها و این مجازات جنگ هشت ساله است. @Sahamnewsorg",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/sahamnewsorg/152593",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/mUX5-l6NXngxzSXmeDv21phl8aN-XrStXIpSonmHi1twb2nqf0sMyxfDlrqzC1_xoFZKOIAch3_2Gm3UoJwziOgSy8HFSa5RZYW6leTxizo0GKg7HtgkWOOW_JQtLCPQfrXYuRQt4YriAyFIEA_EeJ2TeB2kNiwnD5lyL4wtptVTMtTcpAPliU6xYS2YgfPKU29Xh_wwxGuUiiRb494cAA90yfL1CemzLjrlAS6Ai-aAaKPV6nhZ_sTGLhkSvDLEBS3XLkAt3XJH56_x-6qe_IdtLA1q0qPcfgDIiC-8Shl-DPYfI_on8A1oftY1wPJT7BLOfwWdotpXa03z3IVLVA",
-          "thumbnail_path": "channels/sahamnewsorg/media/f94c86498633fdd0fef140f0.jpg",
-          "duration_label": "1:12",
-          "aspect_ratio": 1.8750000000000118
-        }
-      ],
-      "reactions": [],
-      "views_label": "51K",
-      "posted_at": "2026-12-31T09:50:47+00:00",
-      "edited": true,
-      "permalink": "https://t.me/sahamnewsorg/152593"
-    },
-    {
-      "id": "sahamnewsorg/152592",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/c3qisIDffahcHqquQCxvgH2adPJpF6q5nzpGzNsiU2qfT9rioAbctNMSprNQwWkPNZcYmEcymZGD_FfFSqakPH7jyP4yAacterXw7Y7ay1SUXDOU3uaG5YSgRvg5AQOAMfl_wfs0JPXiLM-p1K7JRdNoh61EPczJsJ01mtxaAuXkAVp2klV50JskmyQCmTFqU7p9TmUHSfy16de_H1GYb2ntffT7_R6rznVNF2c6LSbHtFQZmg0zOkYYjF_NdAQcbThaSNd5yzOYtP8pJT9QXk7EplFPgWLj84JykLmWsBElY6vTbT7OL-sCNn_xZ9LhgZsYflR68d_geW3_Na1qxA.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/fc94648090b8d3b740ff75e1.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>آمریکا در سال ۲۰۲۶ در مجموع ۱۳۵ میلیون تن LNG صادر کرد که ۱۷ درصد از سال ۲۰۲۵ بیشتر است<br><br>ایران با بستن تنگه هرمز  بزرگترین خدمت را به شرکت نفتی و گازی امریکا کرد<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
-      "plain_text": "✅آمریکا در سال ۲۰۲۶ در مجموع ۱۳۵ میلیون تن LNG صادر کرد که ۱۷ درصد از سال ۲۰۲۵ بیشتر است ایران با بستن تنگه هرمز بزرگترین خدمت را به شرکت نفتی و گازی امریکا کرد @Sahamnewsorg",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/sahamnewsorg/152592",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/Yh_5U4ty9XUmO147wgfXTTg_9-Ef2hQ-oAOYqXO8ufURZAoajpmOk7CmUPRxnXYWt2Nkoo8-BZF5o_M6eAA7wAKgxQIJTtMDqo6TmHdQAmeXUizwJRtrSKTt3qejtdLLUiBM-UPW_Sa1dAYnAI6rLAZabcOMS0QXZ6NSjpuhil9D0CWT0UZXuHi9UoF12uteb1FpwDr3gjFCCTXMPgUymDMpBJro8jOklQ_MLtOweq83-LsAG0lDnl4pg8LfnZI2f1FjDMLDRu0-aCKcy2d4Ea8lUQO8JNghMp80WCXB_eKnigbrWbTh-E0okfKD53UQLckb7BWjxAz8bUBscsPffg.jpg",
-          "thumbnail_path": "channels/sahamnewsorg/media/ec1b15074d9250821ab99d97.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.4571948998178506
-        }
-      ],
-      "reactions": [],
-      "views_label": "48.8K",
-      "posted_at": "2026-12-31T09:35:11+00:00",
-      "edited": true,
-      "permalink": "https://t.me/sahamnewsorg/152592"
-    },
-    {
-      "id": "sahamnewsorg/152591",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>بالگردهای آمریکایی بر فراز تنگه هرمز پرواز می‌کنند<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
-      "plain_text": "✅بالگردهای آمریکایی بر فراز تنگه هرمز پرواز می‌کنند @Sahamnewsorg",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/sahamnewsorg/152591",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/lop8ysMZc39O4L7DmR0QUnGtcsfnzRtYOovbmOsrXKILO0lLeCTrFnlMkdXa2tiDY85iLpHGWw_NteK9zKFFZWIGHpDspwRHwa8opjCCifqPnxfszviKHCJkMNTuaKAW-F-6uiys_Uh5xQcvKda-4Dz0W5lxW_lbMtKATEfPcn5JWnD1buY96YoPZrctEo7tvX5XAQR4f-mXxU_o-41BMEDBJq_bdBwJqrsxw7yyfz7ylBO3VaBkJlKFcGMVVyhRWxoIusyVy68TPMa13uIodX81AyIURFW4VnQqSTEoFthaowH-aklSY2lqPz-ICu5T0xc118Bvl_lhHE3nr_OK9Q",
-          "thumbnail_path": "channels/sahamnewsorg/media/6972b75a7320793d432b891a.jpg",
-          "duration_label": "0:07",
-          "aspect_ratio": 0.8
-        }
-      ],
-      "reactions": [],
-      "views_label": "25.8K",
-      "posted_at": "2026-12-31T09:31:33+00:00",
-      "edited": true,
-      "permalink": "https://t.me/sahamnewsorg/152591"
-    },
-    {
-      "id": "sahamnewsorg/152590",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>پزشکیان: اگر نتوانیم معیشت مردم را درست کنیم مستقیم به جهنم می‌رویم / مردم حق دارند از من ناراضی باشند</b><br><br><b>محل کار و دفتر من و همچنین محل سکونت من دمای هوا کمتر از ۱۰ درجه است</b><br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\"><b>@Sahamnewsorg</b></a>",
-      "plain_text": "✅پزشکیان: اگر نتوانیم معیشت مردم را درست کنیم مستقیم به جهنم می‌رویم / مردم حق دارند از من ناراضی باشند محل کار و دفتر من و همچنین محل سکونت من دمای هوا کمتر از ۱۰ درجه است @Sahamnewsorg",
-      "media": [],
-      "reactions": [],
-      "views_label": "26.4K",
-      "posted_at": "2026-12-31T09:26:52+00:00",
-      "edited": false,
-      "permalink": "https://t.me/sahamnewsorg/152590"
-    },
-    {
-      "id": "sahamnewsorg/152589",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>تاکر کارلسون: آمریکا در آستانه دور تازه حملات به ایران قرار دارد /هدف: بازگرداندن تهران به میز مذاکره</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i>تاکر کارلسون، مجری و تحلیلگر سرشناس آمریکایی، از احتمال آغاز دور تازه حملات نظامی ایالات متحده علیه ایران در روزهای آینده خبر داد و مدعی شد دونالد ترامپ در حال بررسی ازسرگیری عملیات نظامی گسترده علیه ایران است.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i>او مدعی شد تصمیم‌گیری درباره این حملات در نشست مقام‌های ارشد دولت آمریکا در واشنگتن انجام خواهد شد و دونالد ترامپ به ازسرگیری عملیات نظامی گسترده تمایل دارد؛ عملیاتی که به گفته او ممکن است طی چند روز آینده آغاز شود.<br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')\"><b>🔹</b></i>کارلسون همچنین وزیر دفاع آمریکا، پیت هگست، و فرمانده سنتکام، برد کوپر، را از حامیان اصلی ازسرگیری درگیری نظامی با ایران معرفی کرد و مدعی شد این دو مقام در تلاش‌اند ترامپ را برای آغاز دور جدید حملات متقاعد کنند.<br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
-      "plain_text": "✅تاکر کارلسون: آمریکا در آستانه دور تازه حملات به ایران قرار دارد /هدف: بازگرداندن تهران به میز مذاکره 🔹تاکر کارلسون، مجری و تحلیلگر سرشناس آمریکایی، از احتمال آغاز دور تازه حملات نظامی ایالات متحده علیه ایران در روزهای آینده خبر داد و مدعی شد دونالد ترامپ در حال بررسی ازسرگیری عملیات نظامی گسترده علیه ایران است. 🔹او مدعی شد تصمیم‌گیری درباره این حملات در نشست مقام‌های ارشد دولت آمریکا در واشنگتن انجام خواهد شد و دونالد ترامپ به ازسرگیری عملیات نظامی گسترده تمایل دارد؛ عملیاتی که به گفته او ممکن است طی چند روز آینده آغاز شود. 🔹کارلسون همچنین وزیر دفاع آمریکا، پیت هگست، و فرمانده سنتکام، برد کوپر، را از حامیان اصلی ازسرگیری درگیری نظامی با ایران معرفی کرد و مدعی شد این دو مقام در تلاش‌اند ترامپ را برای آغاز دور جدید حملات متقاعد کنند. @Sahamnewsorg",
-      "media": [],
-      "reactions": [],
-      "views_label": "27.7K",
-      "posted_at": "2026-12-31T09:18:34+00:00",
-      "edited": false,
-      "permalink": "https://t.me/sahamnewsorg/152589"
-    },
-    {
-      "id": "sahamnewsorg/152588",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>پنتاگون هشدار می‌دهد که چین برای حمله به تایوان آماده می‌شود</b>.<br><br><b>چین ممکن است از فوریهٔ ۲۰۲۷ به تایوان حمله کند.</b><br><b>به گزارش منابع، دولت تایوان اطلاعات سازمان امنیت ملی (NSB) خود را با چندین کشور دوست، از جمله آمریکا، ژاپن و هند، به اشتراک گذاشته است.</b><br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\"><b>@Sahamnewsorg</b></a>",
-      "plain_text": "✅پنتاگون هشدار می‌دهد که چین برای حمله به تایوان آماده می‌شود. چین ممکن است از فوریهٔ ۲۰۲۷ به تایوان حمله کند. به گزارش منابع، دولت تایوان اطلاعات سازمان امنیت ملی (NSB) خود را با چندین کشور دوست، از جمله آمریکا، ژاپن و هند، به اشتراک گذاشته است. @Sahamnewsorg",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/sahamnewsorg/152588",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/caakns1BlvhgPawroQD2fVYalyZQA8s9v3VzGyI362acSNJhUAbp038RUN2yG5QK4wDrwvfrt6sDRbcMGs_bvFA9MyeZnM3_ZnsQXH6vcksFMl5WMliL3Smr_UpD4cezsrvbO_brCFqu0ZWb5bjnzCeaMNAeGcmiBy_T03Do_lLYrHnLwxl2ymS9WZWFyWWI19Wnu8QeQifOqDbC6xcUOLvpYvBuehC0KlzCFEtA9ROQHDBlEnyj604D8JXQU3hTB5glc1hsGuNPyDCFIxvnqEPx-ZNG6lafHZTVVpt4NKuI7kkfcGbsQ-uQZxl0jYkN698bX60LszH8S0J36frE-Q.jpg",
-          "thumbnail_path": "channels/sahamnewsorg/media/de3d266796dd5095fad2ac76.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.1738382099827902
-        }
-      ],
-      "reactions": [],
-      "views_label": "29.2K",
-      "posted_at": "2026-12-31T08:59:42+00:00",
-      "edited": true,
-      "permalink": "https://t.me/sahamnewsorg/152588"
-    },
-    {
-      "id": "sahamnewsorg/152587",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>یک مقام سعودی: «خاورمیانه باید آماده باشد. انتظار می‌رود رئیس‌جمهور ترامپ به ارتش ایالات متحده دستور دهد تا از روز جمعه پیشِ رو، حمله‌ای گسترده علیه ایران آغاز کند. آماده باشید.»</b><br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
-      "plain_text": "✅یک مقام سعودی: «خاورمیانه باید آماده باشد. انتظار می‌رود رئیس‌جمهور ترامپ به ارتش ایالات متحده دستور دهد تا از روز جمعه پیشِ رو، حمله‌ای گسترده علیه ایران آغاز کند. آماده باشید.» @Sahamnewsorg",
-      "media": [],
-      "reactions": [],
-      "views_label": "30.1K",
-      "posted_at": "2026-12-31T08:53:35+00:00",
-      "edited": false,
-      "permalink": "https://t.me/sahamnewsorg/152587"
-    },
-    {
-      "id": "sahamnewsorg/152586",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>خیلی جالبه تو اهواز یک حسینیه ساختن </b><br><b>بنام حسینیه شهدای شمخانی <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9984.png')\"><b>🙄</b></i></b><br><b>مداح هم ۲۴ ساعته فقط واسه شمخانی مداحی میکنه </b><br><br><b>۱۰ سال دیگه یهو میسازن «امام زاده شمخانی»<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA4A6E2808DE29982.png')\"><b>🤦‍♂️</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA4A6E2808DE29982.png')\"><b>🤦‍♂️</b></i></b><br><b>منتها احتمالا شرط میزارن از این امام زاده بخواین حاجت بگیرید ، باید یک بشکه نفت بیارین تا حاجت بده/ محمود ایرانی</b><br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\"><b>@Sahamnewsorg</b></a>",
-      "plain_text": "✅خیلی جالبه تو اهواز یک حسینیه ساختن بنام حسینیه شهدای شمخانی 🙄 مداح هم ۲۴ ساعته فقط واسه شمخانی مداحی میکنه ۱۰ سال دیگه یهو میسازن «امام زاده شمخانی»🤦‍♂️🤦‍♂️ منتها احتمالا شرط میزارن از این امام زاده بخواین حاجت بگیرید ، باید یک بشکه نفت بیارین تا حاجت بده/ محمود ایرانی @Sahamnewsorg",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/sahamnewsorg/152586",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/ltUCN0izwCSlLi0lUMQgt7QBGpZXJnMHn4w1l6DcNmO1buOtCIYyqQZS0nGDV_PiEmgXMeag5EAPfSh4BJgXzJvuvPpbwG9KK4YMMod9HlbnGoSTS9Yf1SqHjVhKEuM0dpmzttt2b5rfrrkYEfMk-UgwbmcgDDPPDQKbuPbyFa3jVwdD_IjLpuj-9qsFTAJ5hxrhhE1YDnVSOZXIoKkvS6bSTQQa23VA0EFOT2ll4nukq74DEzbwAThztJJbKGAPS8qMeNn5OYY8ai9Ek2xrFAcVZ1rLoeR8tJg-rMfq4MhGGHRd6kLWIklKVyqtYwjRozqZtp2zDJu9gQKi3it5jA.jpg",
-          "thumbnail_path": "channels/sahamnewsorg/media/836ae420f41ff24920a3e6f3.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [],
-      "views_label": "31.4K",
-      "posted_at": "2026-12-31T08:49:38+00:00",
-      "edited": true,
-      "permalink": "https://t.me/sahamnewsorg/152586"
-    },
-    {
-      "id": "sahamnewsorg/152585",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>پیش بینی هاآرتص از زمان حمله احتمالی آمریکا به ایران</b><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B8.png')\"><b>🔸</b></i>آموس هارئیل، تحلیلگر نظامی روزنامه عبری زبان هاآرتص، اعلام کرد که آمریکا ممکن است پیش از آغاز به کار کنگره جدید در روز یکشنبه، ایران را هدف حمله نظامی قرار دهد.<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
-      "plain_text": "✅پیش بینی هاآرتص از زمان حمله احتمالی آمریکا به ایران 🔸آموس هارئیل، تحلیلگر نظامی روزنامه عبری زبان هاآرتص، اعلام کرد که آمریکا ممکن است پیش از آغاز به کار کنگره جدید در روز یکشنبه، ایران را هدف حمله نظامی قرار دهد. @Sahamnewsorg",
-      "media": [],
-      "reactions": [],
-      "views_label": "31.1K",
-      "posted_at": "2026-12-31T08:36:25+00:00",
-      "edited": false,
-      "permalink": "https://t.me/sahamnewsorg/152585"
-    },
-    {
-      "id": "sahamnewsorg/152584",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>تنگه هرمز برای همه باز است، جز ایران</b><br><br><b>کارشناس صداوسیما در برنامه «به وقت ایران» از صادرات روزانه ۴ میلیون بشکه نفت عراق از تنگه هرمز، بدون محدودیت و دردسر، سخن می‌گوید.</b><br><br>این در حالی است که پیش‌تر اعلام شده بود تنگه هرمز بسته شده و هیچ کشتی‌ای بدون اجازه ایران حق عبور از آن را ندارد.<br><br>حالا اما کشورهای منطقه همچنان از این آبراه نفت صادر می‌کنند، در حالی که خود ایران با محدودیت‌های شدید دریایی و محاصره مواجه است.<br><br>حتی حملات اخیر به کشتی‌ها نیز، بنا بر این روایت، نه موجب کاهش محسوس صادرات نفت منطقه شده و نه افزایش قیمت جهانی نفت را در پی داشته است.<br><br><b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i>پ ن: خاک بر سر حسین تنگه بند و رییس سرداران سپاه</b>،<b> که با بستن تنگه باعث محاصره ایران شدند</b><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\"><b>@Sahamnewsorg</b></a>",
-      "plain_text": "✅تنگه هرمز برای همه باز است، جز ایران کارشناس صداوسیما در برنامه «به وقت ایران» از صادرات روزانه ۴ میلیون بشکه نفت عراق از تنگه هرمز، بدون محدودیت و دردسر، سخن می‌گوید. این در حالی است که پیش‌تر اعلام شده بود تنگه هرمز بسته شده و هیچ کشتی‌ای بدون اجازه ایران حق عبور از آن را ندارد. حالا اما کشورهای منطقه همچنان از این آبراه نفت صادر می‌کنند، در حالی که خود ایران با محدودیت‌های شدید دریایی و محاصره مواجه است. حتی حملات اخیر به کشتی‌ها نیز، بنا بر این روایت، نه موجب کاهش محسوس صادرات نفت منطقه شده و نه افزایش قیمت جهانی نفت را در پی داشته است. 🔻پ ن: خاک بر سر حسین تنگه بند و رییس سرداران سپاه، که با بستن تنگه باعث محاصره ایران شدند @Sahamnewsorg",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/sahamnewsorg/152584",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/jAgblKGnd_aAj7CtRQstLinDSdfTXB-875Oy278za0luzfEj99SkTjce0lIO_LnxJvgUgp9gS762oy5q4DvQ6XTMPUuTpTXmeuEQkJoRWfFcIE7lEPIrGILQr0PyMeODATfOkGNK9cTuzAhf0q96VitX8x6FQl3g8hGOmyGqTO5zte7ISfR5ztr2cCbFGzJgPOwWZLe5ZNTFPFKhQBZPwwMcrl9ta_SOzP50LMYNYHFedzvDRc_DkE4wG6SQOSKKlDxHMk0VgvYFtV4wxLsONQyBL9M14jgCZqm57dvqK__zcvd53oXhTg93LCTe1jVGiY_68lghBFG4ncVUkOs81w",
-          "thumbnail_path": "channels/sahamnewsorg/media/4fb5ba1817bb24c13d11ee09.jpg",
-          "duration_label": "0:39",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [],
-      "views_label": "33.1K",
-      "posted_at": "2026-12-31T08:21:27+00:00",
-      "edited": true,
-      "permalink": "https://t.me/sahamnewsorg/152584"
-    },
-    {
-      "id": "sahamnewsorg/152583",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>بریده ای از گزارش‌ اخیر نیویورک تایمز<br><br>طرح اسرائیل شامل تهاجم زمینی نیروهای کرد و به قدرت رساندن احمدی‌نژاد، به‌عنوان رهبر جدید کشور بود<br><br>حدود پنج روز پیش از آنکه ژنرال فرانک (فرمانده وقت نیروهای زمینی) از پایگاه‌ها در کویت بازدید کند، نتانیاهو در کاخ سفید آخرین استدلال‌های خود را در دفاع از آغاز جنگ مطرح می‌کرد<br>مقامات نظامی اسرائیل، به اصرار نتانیاهو آغاز جنگ را برای تابستان ۲۰۲۶ برنامه‌ریزی کرده بودند. اما با گسترش اعتراضات ضدحکومتی در تهران در ماه ژانویه، زمان آغاز جنگ جلو افتاد. نتانیاهو این شرایط را فرصتی برای کشاندن ترامپ به جنگی گسترده‌تر می‌دید که می‌توانست حکومت دینی ایران را به‌شدت تضعیف کند و حتی به سرنگونی آن بینجامد<br>طرح اسرائیل شامل تهاجم زمینی نیروهای کرد و به قدرت رساندن احمدی‌نژاد، به‌عنوان رهبر جدید کشور بود.<br>مقامات آمریکایی نسبت به این طرح تردید داشتند. با این حال تا اواسط فوریه، مقامات آمریکا و اسرائیل دو تصمیم سرنوشت‌ساز گرفته بودند: نخست اینکه به‌جای انجام حملات محدود در حمایت از معترضان، جنگی گسترده علیه ایران به راه بیندازند؛ و دوم اینکه جنگ را با تلاش برای ترور خامنه‌ای آغاز کنند",
-      "plain_text": "✅بریده ای از گزارش‌ اخیر نیویورک تایمز طرح اسرائیل شامل تهاجم زمینی نیروهای کرد و به قدرت رساندن احمدی‌نژاد، به‌عنوان رهبر جدید کشور بود حدود پنج روز پیش از آنکه ژنرال فرانک (فرمانده وقت نیروهای زمینی) از پایگاه‌ها در کویت بازدید کند، نتانیاهو در کاخ سفید آخرین استدلال‌های خود را در دفاع از آغاز جنگ مطرح می‌کرد مقامات نظامی اسرائیل، به اصرار نتانیاهو آغاز جنگ را برای تابستان ۲۰۲۶ برنامه‌ریزی کرده بودند. اما با گسترش اعتراضات ضدحکومتی در تهران در ماه ژانویه، زمان آغاز جنگ جلو افتاد. نتانیاهو این شرایط را فرصتی برای کشاندن ترامپ به جنگی گسترده‌تر می‌دید که می‌توانست حکومت دینی ایران را به‌شدت تضعیف کند و حتی به سرنگونی آن بینجامد طرح اسرائیل شامل تهاجم زمینی نیروهای کرد و به قدرت رساندن احمدی‌نژاد، به‌عنوان رهبر جدید کشور بود. مقامات آمریکایی نسبت به این طرح تردید داشتند. با این حال تا اواسط فوریه، مقامات آمریکا و اسرائیل دو تصمیم سرنوشت‌ساز گرفته بودند: نخست اینکه به‌جای انجام حملات محدود در حمایت از معترضان، جنگی گسترده علیه ایران به راه بیندازند؛ و دوم اینکه جنگ را با تلاش برای ترور خامنه‌ای آغاز کنند",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/sahamnewsorg/152583",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/P4xosDS7QgrCVALqWPAZ25P_eukggwBvBWadqpNrC1TD-5MtHagGvw3ZuTtf668aIEqX4KQvw7eNaVbvsc1kYHbaD9TBYtrBSqAlVc7FG2U4r60H4Wx45LKgwBFVMHxc7FHOJe9H6aTJcE8Szx4wwNIYSzetuCLFwecseP7VmMq3M5vXRqhkUbJDy9dajkK6UW1x0GSUMT-wLAfzDPTCIZyPBp5BxT5mqGjCCsOKa7dsY0PT-ZuGlPPkYHdcGPk-pqSuzmpw9DBEZ5Qy_RlPDBPRvslLrRCTGxFyFJ9BJ-dVRhKgT7v7_uSHGqASLGwVG5ML_vY654j0goKyz1qNcQ.jpg",
-          "thumbnail_path": "channels/sahamnewsorg/media/f4babed652b313ea1a26e1b9.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.0582010582010581
-        }
-      ],
-      "reactions": [],
-      "views_label": "34.8K",
-      "posted_at": "2026-12-31T08:11:29+00:00",
-      "edited": false,
-      "permalink": "https://t.me/sahamnewsorg/152583"
-    },
-    {
-      "id": "sahamnewsorg/152582",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>خیابانهای تهران کم نخاله داشت، نخاله حزب الله لبنان هم اضافه شد<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA5B9.png')\"><b>🥹</b></i><br><br><b>جمهوری اسلامی در تهران، اعتراضات خیابانی حزب‌الله لبنان علیه دولت این کشور را بازسازی کرده است؛ با ریختن نخاله‌های ساختمانی وسط خیابان‌ها، برای شبیه‌سازی صحنه اعتراضات بیروت!</b><br><br><b>تسنیم خبرگزاری سپاه هم با افتخار از این نمایش گزارش تصویری منتشر کرده است.</b><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\"><b>@Sahamnewsorg</b></a>",
-      "plain_text": "✅خیابانهای تهران کم نخاله داشت، نخاله حزب الله لبنان هم اضافه شد🥹 جمهوری اسلامی در تهران، اعتراضات خیابانی حزب‌الله لبنان علیه دولت این کشور را بازسازی کرده است؛ با ریختن نخاله‌های ساختمانی وسط خیابان‌ها، برای شبیه‌سازی صحنه اعتراضات بیروت! تسنیم خبرگزاری سپاه هم با افتخار از این نمایش گزارش تصویری منتشر کرده است. @Sahamnewsorg",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/sahamnewsorg/152582",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/q9NVUzqS3LGvOxlv-ZmXcXA8IQK9yTltHKhIBLLQ4oGTSJRghjwyotMOKrrgGGhbPyN36hl_nVmuSyzTvkzTUxcHp_w6f8WPRp7otCzs78EGW4zuX9aeh6HWaYCw7wviyH2xWZr5O5myTaDXlHm15XVckDhOXr_npvQN1hxBdGEEXar8LljzTnFBjVwwBQtmxuDkIoHq4Jxc4sftKpk2CaDJRj7Xq-bqgB87bV94yzoR0Cxvpq3mb7Clx2WRMfyOLQvrK6Z6h_kKpR1_aiViemV0xkYV2jSlgfu5POC6e3xI7mWgYjkrnOay2uE4pf44bn0NqQrGrGfOjqLIB4CO6Q",
-          "thumbnail_path": "channels/sahamnewsorg/media/4780f533835ece038a51f9b6.jpg",
-          "duration_label": "0:36",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [],
-      "views_label": "57K",
-      "posted_at": "2026-12-30T23:13:56+00:00",
-      "edited": true,
-      "permalink": "https://t.me/sahamnewsorg/152582"
-    },
-    {
-      "id": "sahamnewsorg/152581",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>عزیز جعفری،فرمانده قرارگاه قرب بقیه‌الله<br><br>حضرت آیت‌الله سیدمجتبی خامنه‌ای حقیقتاً برگزیده مستقیم خداوند برای رهبری نظام جمهوری اسلامی هستند<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09FA4A3.png')\"><b>🤣</b></i><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F9881.png')\"><b>😁</b></i><br><br>این انتخاب از طریق مجلس خبرگان رهبری انجام شد. بسیاری از نمایندگان مجلس خبرگان با درجات اجتهاد، فضل و توانمندی‌های ایشان آشنایی نداشتند، اما ایشان با رأی قاطع انتخاب شدند.<br><br>انتخاب رهبری جدید پس از شهادت جانسوز امام شهیدمان و اتفاقاتی که در موضوع مذاکرات، استقامت، پایداری و تعیین شروط برای دشمن رخ می‌دهد، از نتایج حضور مردم، رهبری داهیانه رهبر معظم انقلاب و عنایات الهی است.<br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
-      "plain_text": "✅عزیز جعفری،فرمانده قرارگاه قرب بقیه‌الله حضرت آیت‌الله سیدمجتبی خامنه‌ای حقیقتاً برگزیده مستقیم خداوند برای رهبری نظام جمهوری اسلامی هستند🤣😁 این انتخاب از طریق مجلس خبرگان رهبری انجام شد. بسیاری از نمایندگان مجلس خبرگان با درجات اجتهاد، فضل و توانمندی‌های ایشان آشنایی نداشتند، اما ایشان با رأی قاطع انتخاب شدند. انتخاب رهبری جدید پس از شهادت جانسوز امام شهیدمان و اتفاقاتی که در موضوع مذاکرات، استقامت، پایداری و تعیین شروط برای دشمن رخ می‌دهد، از نتایج حضور مردم، رهبری داهیانه رهبر معظم انقلاب و عنایات الهی است. @Sahamnewsorg",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/sahamnewsorg/152581",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/vC3ob-8ryA_Y4a3WZpOZ2b3R7EG651lHM7V5l6N6pDu7q1UGHn2qKYZQAOoYvANOPV7yTClbvJnzPPJe_X6At8DjiWSitdAnz5LlZDI2O-1tbf_hJGd5uUtX8MQCZPCfTap7E4y31jSy4I7ARxkrK3E7c7Q3WuIF5bau9NuvqwCira-EeNDPHL1dTzk0v06w5Y6EVa60704TtDEaKzf9f1e9bq1Zr2VOrRBI28gMidcbXIievq_IfpdD_BlyDDB60jia1cRE9_d4siIRWR2hCEyWOzHq1ViDlL27E7U7UASetmF20G3M0x8ogsd_WxZq9ZDMl1UT8H5z004hNmaFmw.jpg",
-          "thumbnail_path": "channels/sahamnewsorg/media/0685c719414fce2492511281.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.8475750577367205
-        }
-      ],
-      "reactions": [],
-      "views_label": "53.5K",
-      "posted_at": "2026-12-30T23:04:52+00:00",
-      "edited": true,
-      "permalink": "https://t.me/sahamnewsorg/152581"
-    },
-    {
-      "id": "sahamnewsorg/152580",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<b><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>افراد مرتبط با داعش دست‌کم ۳۴ مسیحی را در موزامبیک سر بریدند</b><br><br>نیویورک‌پست: شورشیان مرتبط با داعش دست‌کم ۳۴ مرد مسیحی را که از مراسمی در کلیسایی در موزامبیک ربوده شده بودند، سر بریده‌اند. به گزارش این روزنامه، کلیسا بعداً به‌طور کامل در آتش سوخت.<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
-      "plain_text": "✅افراد مرتبط با داعش دست‌کم ۳۴ مسیحی را در موزامبیک سر بریدند نیویورک‌پست: شورشیان مرتبط با داعش دست‌کم ۳۴ مرد مسیحی را که از مراسمی در کلیسایی در موزامبیک ربوده شده بودند، سر بریده‌اند. به گزارش این روزنامه، کلیسا بعداً به‌طور کامل در آتش سوخت. @Sahamnewsorg",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/sahamnewsorg/152580",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/tsDJ-na_Z9YKrepugGRrliTedVND1BEI5NZQWRJkoufP2i69wCgfohhPSNElbjgpFFH-1SeOQwy7nTFxKmYin9mcTsJyNB0gHg3rhQqmBOYplFbPPNghSaTthAliZgnKfqYyDFzSipTnTYC6lc2Br6KqeeZrx_K9UiDSMGaH04l4f3narTomXX8tOK_oyjJr5Gtf-nNYl8PSPcUeRbMYe_sYUoB4XY7YlysZTOZ2Bq982ImF2C9EVM-IWexU8Gz6ayt_PaBHK_jzqcZcllGSXK-kLZJgAwLlVhqrlboj2czqWQdXSQwGiskMoyCBApyiRrcow419wZ6mrc2soeJzuw.jpg",
-          "thumbnail_path": "channels/sahamnewsorg/media/69a473bdf62346d3af892108.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.9237500000000175
-        }
-      ],
-      "reactions": [],
-      "views_label": "51K",
-      "posted_at": "2026-12-30T22:55:42+00:00",
-      "edited": true,
-      "permalink": "https://t.me/sahamnewsorg/152580"
-    },
-    {
-      "id": "sahamnewsorg/152579",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>مدلی از جامعه بی طبقاتی کمونیستها<br><br>درآمد ماهانه به دلار:<br>- کوبا:: ۸ (سالی ۹۱)- ایران: ۸۵ (سالی ۱۰۲۰)<br>- اروپا: ۳۷۰۰ (سالی ۴۴ هزار)<br>- آمریکا: ۵۹۰۰ (سالی ۷۰ هزار)<br><br>کوبایی باید بیش از ۶۰ سال کار کنه تا به حقوق یک ماه آمریکایی برسه.<br><br>کمونیست قول برابری داده بود. راست هم می‌گفت: همه به یک اندازه فقیر شدن<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
-      "plain_text": "✅مدلی از جامعه بی طبقاتی کمونیستها درآمد ماهانه به دلار: - کوبا:: ۸ (سالی ۹۱)- ایران: ۸۵ (سالی ۱۰۲۰) - اروپا: ۳۷۰۰ (سالی ۴۴ هزار) - آمریکا: ۵۹۰۰ (سالی ۷۰ هزار) کوبایی باید بیش از ۶۰ سال کار کنه تا به حقوق یک ماه آمریکایی برسه. کمونیست قول برابری داده بود. راست هم می‌گفت: همه به یک اندازه فقیر شدن @Sahamnewsorg",
-      "media": [],
-      "reactions": [],
-      "views_label": "51.2K",
-      "posted_at": "2026-12-30T22:53:24+00:00",
-      "edited": false,
-      "permalink": "https://t.me/sahamnewsorg/152579"
-    },
-    {
-      "id": "sahamnewsorg/152578",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>جالبه بدونید پیاز درجه‌یک توی سوئد کیلویی ۲۲۰ هزار تومنه؛ یعنی حتی از ایران هم ارزون‌تر! انگار زندگی توی کشور گرونِ سوئد، از ایران ارزون‌تر تموم می‌شه!<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
-      "plain_text": "✅جالبه بدونید پیاز درجه‌یک توی سوئد کیلویی ۲۲۰ هزار تومنه؛ یعنی حتی از ایران هم ارزون‌تر! انگار زندگی توی کشور گرونِ سوئد، از ایران ارزون‌تر تموم می‌شه! @Sahamnewsorg",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/sahamnewsorg/152578",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/AvmFgSKmdMYdrwDCwreNmWyOYDYKeH6eB6wdmyqRTXFVWGSeTYQOg7SvoeHD46CQPnkYtoRA9AUtGqI7xr-OX-K7KZOVCTOMtInGSPxttQA2c2dS2FcaehhqgqnUfRx0VMsG53PxcOzeoVpH0rHb4MeA7ePLdYAUdR-WUppai6V94eAEd_lHVz-86zZhyA5Rc1SU5nrLLGtKY2kf6_OGHeC4fbLjKnxZMWfV9JVMjFLC4wXqIzKEf5-j-NNwY6C8Nc50GYlnTgrV4E957Fjsonfc_xTDanQ35-bExZWpKY3hFj6cTnphisPyCzc_SJsOtx_m9tAtjL0HepZLTEF1Uw.jpg",
-          "thumbnail_path": "channels/sahamnewsorg/media/b4113739fe08d49d0d262945.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [],
-      "views_label": "43.1K",
-      "posted_at": "2026-12-30T22:44:59+00:00",
-      "edited": true,
-      "permalink": "https://t.me/sahamnewsorg/152578"
-    },
-    {
-      "id": "sahamnewsorg/152577",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i><b>بگومگوی مجری صداوسیما با سفیر ایران در کوبا بر سر لفظ «آقای ترامپ»</b><br><br>سفیر: «آقای ترامپ» باید بداند........<br><br>مجری: نگویید «آقای ترامپ»؛ بگویید «ترامپ قمار باز»<br><br>سفیر: ما دیپلمات هستیم؛ ما برای وصل کردن آمدیم/ نی برای فصل کردن آمدیم<br><br>مجری: حتی وزارت‌خارجه‌ای‌ها هم ترامپ را «آقا» خطاب نمی‌کنند<br><br>سفیر: من خودم برادر شهید هستم<br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
-      "plain_text": "✅بگومگوی مجری صداوسیما با سفیر ایران در کوبا بر سر لفظ «آقای ترامپ» سفیر: «آقای ترامپ» باید بداند........ مجری: نگویید «آقای ترامپ»؛ بگویید «ترامپ قمار باز» سفیر: ما دیپلمات هستیم؛ ما برای وصل کردن آمدیم/ نی برای فصل کردن آمدیم مجری: حتی وزارت‌خارجه‌ای‌ها هم ترامپ را «آقا» خطاب نمی‌کنند سفیر: من خودم برادر شهید هستم @Sahamnewsorg",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/sahamnewsorg/152577",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/aRxn3fIiZmiXIIXdaKvPhDJKDDv6zMGmfY_CdmtHXLunYkl5I-1NaUfzO5vB6jlO3xjOWfeQU1x842E2JxeRfEsuiThHuqHq717ovb6AIHkIqNP25_Bw3RFXJICRwGvPZ74S6ZckTWv7xCO6Uta6HS5WDdOpQpkPJNlUiaveIBv_r7TMbFGdlTg-_2GcrT3DjtC0N97SAtgIdHgn0dtM5ibE3FHgcrA0qxDaB9Qe48iLLKXHpZKXTqWWDPHQgsI4la7BT73V_LhHj3T8m_YYZfc5Ew7rrj8mtGyrrOdUknynVsvppxvyUZl8HTd8skbw_nIxgBpQsfEdnIhEmMFzOA.jpg",
-          "thumbnail_path": "channels/sahamnewsorg/media/cced795e1253594ef1575467.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.7738359201773837
-        }
-      ],
-      "reactions": [],
-      "views_label": "42.2K",
-      "posted_at": "2026-12-30T22:32:59+00:00",
-      "edited": true,
-      "permalink": "https://t.me/sahamnewsorg/152577"
-    },
-    {
-      "id": "sahamnewsorg/152576",
-      "author_name": "سهام نیوز",
-      "author_photo_url": "https://cdn1.telesco.pe/file/Aogz9x_bp9nXJBC-H3mtgeo3uMdWyDoYCnBJT2m9iYUAxhwqet59sGFsxUTiDD_U1bAJKsSmaji4soKd1igEz1Q7CoAk8lC-0_90aGXsFnJRIoUkIJP4MinAn9ZLtv4aMDYyczcuczVbgmtxp0VgY_tD6VGVGJ98LR8xcVMvuOj9EzlCUZ4FsFOWOQMg84t8I7fP4lbAk1QjiDKjvYa79YgjkNi3hlRTazQfK71ai-mAgMy9K612Gp2d0yQX3SKtZ3OMjknOE1x5ChlY8XRLhzwAYX6jzxJXyK74CSiQL8zkvuPamdhmpCjqwKfEp5PWorGiRsnufNUTooAQIrxnvw.jpg",
-      "author_photo_path": "channels/sahamnewsorg/media/a5c363f747bdeaac4c0315c6.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29C85.png')\"><b>✅</b></i>ارتش اسرائیل: در آماده‌باش هستیم<br><br>رادیو ارتش اسرائیل اعلام کرد: ارتش در صورت تصمیم ترامپ برای حمله به ایران در حالت آماده‌باش است.<br><br><a href=\"https://t.me/Sahamnewsorg\" target=\"_blank\">@Sahamnewsorg</a>",
-      "plain_text": "✅ارتش اسرائیل: در آماده‌باش هستیم رادیو ارتش اسرائیل اعلام کرد: ارتش در صورت تصمیم ترامپ برای حمله به ایران در حالت آماده‌باش است. @Sahamnewsorg",
-      "media": [],
-      "reactions": [],
-      "views_label": "41.5K",
-      "posted_at": "2026-12-30T22:31:05+00:00",
-      "edited": false,
-      "permalink": "https://t.me/sahamnewsorg/152576"
     }
   ]
 }
