@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "fetched_at": "2027-01-01T18:18:23.243Z",
+  "fetched_at": "2027-01-01T22:31:07.864Z",
   "channel": {
     "username": "manototv",
     "title": "تلویزیون منوتو",
@@ -10,6 +10,330 @@
     "subscriber_count": "365K"
   },
   "posts": [
+    {
+      "id": "ManotoTV/112083",
+      "author_name": "تلویزیون منوتو",
+      "author_photo_url": "https://cdn4.telesco.pe/file/Pdb86Z71reHXvQcbBCvYDJs2DEDl48WhCSsSYsmHNTBElX7DMljvsV3GZzP6vFbrFaw3jfLAXB10-XuUwjkJXG2M4zS96NKAfhd_w-_sf8vkrJA_3Nm-IlhL5hNQchaEl_WIcCG3ZfoOfQGb_PrCu7JjFQqRbId0DMATpXTw1_6iYVugx4NCWOfUSdRlLy0PwmINAEzrerEHSKUcK9r7BgmC3Re2QTcQb64OHMrGTkS1iTvx0IxuZFPgzazxcq0SHCrukivPo7_vS4fn1XhQYuYMVe8rmwedOGgozEjFqh5IS6B_w-nSsz00tZfxruy46UaFwjVSQqzS0j2Ri_6P3g.jpg",
+      "author_photo_path": "channels/manototv/media/fc60919a06a6f117a485a467.jpg",
+      "body_html": "رسانه‌های داخلی ایران از شنیده شدن صدای سه انفجار در مشهد خبر داده‌اند.<br><br>ویدیوی منتشرشده ستونی از دود را نشان می‌دهد؛ منوتو هنوز زمان و محل آن را تأیید نکرده است.<br><br>هنوز جزئیات بیشتری منتشر نشده است.",
+      "plain_text": "رسانه‌های داخلی ایران از شنیده شدن صدای سه انفجار در مشهد خبر داده‌اند. ویدیوی منتشرشده ستونی از دود را نشان می‌دهد؛ منوتو هنوز زمان و محل آن را تأیید نکرده است. هنوز جزئیات بیشتری منتشر نشده است.",
+      "media": [
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/ManotoTV/112083",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/mxHYFzAUdRs-QCbNPaH_ALIaHIteOXcTsn3iaQ4pCeP1-aMu7sCdXtg4kGDLLE5Per5DDlwPmGGncg8csINHjJPrDta1rMhNFBdvo4cLqy6-x6inf_TGThxy_yJ5OwZuZixSsVtBUQ2nv_iNEOmt6R9oxB8kmRJurBYB5AANfcTDIWSJs-nnZzjAG-ZbQ8XDlJK6EB_bMrG-wUvZx5vg3d_CJucq_v9VjOqhU599KCFkusfEMp42CMl-AclK7Yb0CCsrXFjkEv6HPkqqNhLtKtxMVN0VbSjvWig4_djq6T_vlnm7bN69lb-wBKIlb8AUK0qKdZ7D8wjriNuOxlA1hg",
+          "thumbnail_path": "channels/manototv/media/7b5c282776b6b3a3936bd201.jpg",
+          "duration_label": "0:13",
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "21"
+        },
+        {
+          "emoji": "👍",
+          "count": "11"
+        }
+      ],
+      "views_label": "2.12K",
+      "posted_at": "2027-01-01T22:27:22+00:00",
+      "edited": false,
+      "permalink": "https://t.me/ManotoTV/112083"
+    },
+    {
+      "id": "ManotoTV/112082",
+      "author_name": "تلویزیون منوتو",
+      "author_photo_url": "https://cdn4.telesco.pe/file/Pdb86Z71reHXvQcbBCvYDJs2DEDl48WhCSsSYsmHNTBElX7DMljvsV3GZzP6vFbrFaw3jfLAXB10-XuUwjkJXG2M4zS96NKAfhd_w-_sf8vkrJA_3Nm-IlhL5hNQchaEl_WIcCG3ZfoOfQGb_PrCu7JjFQqRbId0DMATpXTw1_6iYVugx4NCWOfUSdRlLy0PwmINAEzrerEHSKUcK9r7BgmC3Re2QTcQb64OHMrGTkS1iTvx0IxuZFPgzazxcq0SHCrukivPo7_vS4fn1XhQYuYMVe8rmwedOGgozEjFqh5IS6B_w-nSsz00tZfxruy46UaFwjVSQqzS0j2Ri_6P3g.jpg",
+      "author_photo_path": "channels/manototv/media/fc60919a06a6f117a485a467.jpg",
+      "body_html": "کانال ۱۲ اسرائیل جمعه شب گزارش داد ترامپ شاید تا چند ساعت دیگر درباره حمله تازه به ایران تصمیم بگیرد. منابع امنیتی اسرائیل به این شبکه گفته‌اند او مذاکرات را در بن‌بست می‌بیند.<br><br>به گزارش این شبکه، دو دسته هدف مطرح است: مراکز مرتبط با برنامه سلاح هسته‌ای، از جمله کوه کلنگ نزدیک نطنز، و زیرساخت‌ها و تأسیسات انرژی. تغییر حکومت ایران هدف این عملیات احتمالی نیست.<br><br>عباس عراقچی گفته ایران برای بازگشت به جنگ تمام‌عیار آماده است. حمله هنوز رسماً اعلام نشده است. ترامپ پنج‌شنبه گفته بود اقدام فوری در کار نیست.<br><br>به گزارش بلومبرگ، اندی برنم، نخست‌وزیر بریتانیا، جمعه نشست پیش‌بینی‌نشده‌ای درباره ایران برگزار کرد. لندن کارکنان خود را موقتاً از تهران خارج کرده است.<br><br>همچنین گزارش‌های تأییدنشده‌ای از پرواز جنگنده‌ها بر فراز عراق منتشر شده است.",
+      "plain_text": "کانال ۱۲ اسرائیل جمعه شب گزارش داد ترامپ شاید تا چند ساعت دیگر درباره حمله تازه به ایران تصمیم بگیرد. منابع امنیتی اسرائیل به این شبکه گفته‌اند او مذاکرات را در بن‌بست می‌بیند. به گزارش این شبکه، دو دسته هدف مطرح است: مراکز مرتبط با برنامه سلاح هسته‌ای، از جمله کوه کلنگ نزدیک نطنز، و زیرساخت‌ها و تأسیسات انرژی. تغییر حکومت ایران هدف این عملیات احتمالی نیست. عباس عراقچی گفته ایران برای بازگشت به جنگ تمام‌عیار آماده است. حمله هنوز رسماً اعلام نشده است. ترامپ پنج‌شنبه گفته بود اقدام فوری در کار نیست. به گزارش بلومبرگ، اندی برنم، نخست‌وزیر بریتانیا، جمعه نشست پیش‌بینی‌نشده‌ای درباره ایران برگزار کرد. لندن کارکنان خود را موقتاً از تهران خارج کرده است. همچنین گزارش‌های تأییدنشده‌ای از پرواز جنگنده‌ها بر فراز عراق منتشر شده است.",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112082",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/V07zyPwzukb-UrDxbBJNDMQKV3cikmuyeBgKncqFBIj0XyUXtH45aEK8QoLQOmPAHHGO1Yfw-8ZvNAVli7kct_LDReJPovBKTE_jUlJiC_joNY_nTJ6ehfbv_9MfeYaw36j7cIx_I6uF6qtatNTemENX97P45dlDo4duYhPtVCARwIoKIChrtck-CJai6EjORSWDE2AI7kZizmHKsCOl_Y27gMig7G-mI8wmRhIQM-HOYsgVdPbCJdAEbMvuTvOoNNGjULAo8Lav1Vqp1LR3nihbmqU2-uPTCBMl4qZ88MwLFssfgdGpLq9mdOxDyh2oQBJsGCszvza_lHxn65k02Q.jpg",
+          "thumbnail_path": "channels/manototv/media/4ff373ade556b254d1f526fc.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "👍",
+          "count": "23"
+        },
+        {
+          "emoji": "👀",
+          "count": "4"
+        }
+      ],
+      "views_label": "5.66K",
+      "posted_at": "2027-01-01T22:17:09+00:00",
+      "edited": false,
+      "permalink": "https://t.me/ManotoTV/112082"
+    },
+    {
+      "id": "ManotoTV/112076",
+      "author_name": "تلویزیون منوتو",
+      "author_photo_url": "https://cdn4.telesco.pe/file/Pdb86Z71reHXvQcbBCvYDJs2DEDl48WhCSsSYsmHNTBElX7DMljvsV3GZzP6vFbrFaw3jfLAXB10-XuUwjkJXG2M4zS96NKAfhd_w-_sf8vkrJA_3Nm-IlhL5hNQchaEl_WIcCG3ZfoOfQGb_PrCu7JjFQqRbId0DMATpXTw1_6iYVugx4NCWOfUSdRlLy0PwmINAEzrerEHSKUcK9r7BgmC3Re2QTcQb64OHMrGTkS1iTvx0IxuZFPgzazxcq0SHCrukivPo7_vS4fn1XhQYuYMVe8rmwedOGgozEjFqh5IS6B_w-nSsz00tZfxruy46UaFwjVSQqzS0j2Ri_6P3g.jpg",
+      "author_photo_path": "channels/manototv/media/fc60919a06a6f117a485a467.jpg",
+      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">باراک راوید، خبرنگار اکسیوس، به نقل از منبعی آگاه نوشته است ترامپ به امیر قطر گفته ایرانیان باید به خاطر رفتارشان تنبیه شوند.<br> محسن رضایی دبیر شورای عالی امنیت ملی نیز نسبت به بحران اقتصادی بی‌سابقه در جهان در صورت حمله به ایران هشدار داده، اما از هزینه جنگ برای مردم ایران چیزی نگفته است.</div>",
+      "plain_text": "باراک راوید، خبرنگار اکسیوس، به نقل از منبعی آگاه نوشته است ترامپ به امیر قطر گفته ایرانیان باید به خاطر رفتارشان تنبیه شوند. محسن رضایی دبیر شورای عالی امنیت ملی نیز نسبت به بحران اقتصادی بی‌سابقه در جهان در صورت حمله به ایران هشدار داده، اما از هزینه جنگ برای مردم ایران چیزی نگفته است.",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112076?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/vlhL6bbFWCTmAieRdTYNyTWd3SxmcJkv6h9LFGoI-ItdaODMgMCyqF3x58K8RBTrP91g1RGUphwZk1fBTP3ZALBrDnk3QAg8p_jvQF9iZrSfIJl1bQrusH3Yj5M4t4BRbXP8eEuLoRASLvwbSf07lR6jBgkjB0px0FajO2x2DoovHp3jjnGOVpYZ0aVE6FaI30NF_FKl7VQ3OnR0jsiLuwUNJ9ZbmJGl5NaH-A4Yi1YoXsGbpm0lVrYHnkcjCHVByfIn7j50TUt7FDsB-2eT8xS6kCTkvMYyEdoLHCh4aStxyrpzNRbxTCn2wOMk9XxBPkb1yhco9I-Y88tq7h5A8Q.jpg",
+          "thumbnail_path": "channels/manototv/media/c7be179374bf2d6eb2b61aed.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112077?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/DzUX-LCiArRxxpruUWuqxHuA2Vhm5eCpues53mVHgCrjtvjO5J1xX0J6dEJEO11qZEvB_2NrSUm7_Z7ThTU3BHN5demW_QuX8Bh0Y0-59JwmQM2JPD1S1YwgrR8WpseJ_xJ4f6KqAGvuftBdTSFBwzRL-eHZGz5GW-DeyJqgPH1_sQyzxzRrBTQ6brxfjYQgvt9qNusotSUlH4RD20Px54g3uG7TcKYjT63XijYLXvRcHVcubSlAHPAc5Amu3Wt3FAFGH79RkxBfP1bYo7JsiSkJzgIkHVYduJSAjpYAR2j92Y1KbmJ1vm8KhmN4kDAJofhXzxUF_ig-DduRAZoZTA.jpg",
+          "thumbnail_path": "channels/manototv/media/633d6a160350eb01bc7d42ef.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112078?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/m8x6VvAHoCLF_pn6TbGTQdaYwI7VQDOn509cu10ScmMN84JvY5x0sfgYHCEF272iCR8QBTR6PNl-KCO2oEorItuxDy6iwC6AprXRvWAkuZLUgQajP4vpwP9G3cEN_MjYCJZ6jiNLobXypO58bpv7wsQ1yHjYN_f8RmPTm7E0OHFvxPGsDI2gtmRjiL-QXNjzqf0P5unDLwsSnrlufgnr0b5_ZH3y_hzXVqUWsndz_3pec0_u6zQ4AcOui38uYwJlcKEyOd7nkz-d0wm_Qb3rLwCRMIez6FHekqZFOHWcG8ffk9VC9qamFm3-xf57dW4rbsmW0n6y5ep3vqMZMOp2hg.jpg",
+          "thumbnail_path": "channels/manototv/media/a41ff2432b77f224e29c7ad9.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112079?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/PdSnjTaVN7ah5MRc0ZHj8JdYcYwfayeyNtELHECt6L1I7rrEwzYUkwARUx8q3aEliFyHwktySRBzgrLWKw-O9f099ITeanpn8w5WSgBylS8Q0-3NqCqBOaeD15L0BsmWD7ZzqoXNwBJ0r9IzyRazlEu0PyDg4fQXbkfX0QPk-chism9AUiPxZamKh_eOvbR8oUlxHcwkmeGeXyOL0oF4hrRBO74hUHNGF1sk0o2Wf2LBF-NAL4WTHGm4U2996IdmoKjEmQq1vaVn7NJMw3-zJzEapxElK1ip4laZk510muinBHvIjJ0sdUdIc_lB4L-8dKXlC-5tbpup_QdqYawr1A.jpg",
+          "thumbnail_path": "channels/manototv/media/4a5711ee9a08b7a7d66c210c.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112080?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/BhYqamDvfnWv1zWr5jQkgvvbvtqAu5YCax1frRlWDeDnQr_4xZLkUqvz4HKqrhRhY_wdn4q1XZOGmr_hR9ZJ7rP45uBKxWV-LTKO4SnnWtf-xS1Cey_iHoXriOVq93uyaXWq5m9VuXfsEciQQOALjWE4dflfv8jHnvi197juhKs47HphfHe_9XDI7c_KDu-P9zGuZ3nxrWMUqrYjRWxUhQWPumzCJIGgLbpfbxXV6ek4gEXakw4OmqZ1lvMMDCUWoSXqr7QaNQECB9EOeOnM0iIB6YAW0ZYZvv-jrm82Fnpr_3duVEqFGat9uyW80Bu2Wmj9R0hDDGaU0--ozxawdw.jpg",
+          "thumbnail_path": "channels/manototv/media/b98d9aee01999a3da9f0b93a.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112081?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/D_lGW6RcEtfX-mAhflHaoyyjLRI9yc7MOiFVE1ZlX2vc_9hizPqQhqNGQRWIikaufScXAnF1DDYlzDR6hYQyPjnOYclBsqgoiKdKSixbocabAI4NdOjpZCS3Sww9YUfP8EqEmvs0sJsPsEpKmcd76ibc-AUD1UI-LKbqdmNB5Q2_IsyEKlRBbaPLgbbOuNflFS8Z4QSVTtK6Onu-BFpFUt60X9xwB6gJBVpWy8c-SN-MDl45G1T1pE4E16jj4_M_qZJC822p_KFMnoOpBKiSvAbs-VY4H8vDB1uAWMZg0M5WGZEMKVW-TR8MPKM-yOyPeTcNI6FZ9z44FSjBcRU8og.jpg",
+          "thumbnail_path": "channels/manototv/media/58580d50fec4a13e2631b6ac.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "😁",
+          "count": "74"
+        },
+        {
+          "emoji": "👎",
+          "count": "6"
+        }
+      ],
+      "views_label": "8.97K",
+      "posted_at": "2027-01-01T21:04:34+00:00",
+      "edited": false,
+      "permalink": "https://t.me/ManotoTV/112076"
+    },
+    {
+      "id": "ManotoTV/112070",
+      "author_name": "تلویزیون منوتو",
+      "author_photo_url": "https://cdn4.telesco.pe/file/Pdb86Z71reHXvQcbBCvYDJs2DEDl48WhCSsSYsmHNTBElX7DMljvsV3GZzP6vFbrFaw3jfLAXB10-XuUwjkJXG2M4zS96NKAfhd_w-_sf8vkrJA_3Nm-IlhL5hNQchaEl_WIcCG3ZfoOfQGb_PrCu7JjFQqRbId0DMATpXTw1_6iYVugx4NCWOfUSdRlLy0PwmINAEzrerEHSKUcK9r7BgmC3Re2QTcQb64OHMrGTkS1iTvx0IxuZFPgzazxcq0SHCrukivPo7_vS4fn1XhQYuYMVe8rmwedOGgozEjFqh5IS6B_w-nSsz00tZfxruy46UaFwjVSQqzS0j2Ri_6P3g.jpg",
+      "author_photo_path": "channels/manototv/media/fc60919a06a6f117a485a467.jpg",
+      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">یک بالگرد فراجا که از خاتم به سوی یزد در حرکت بود، در ارتفاعات مهریز ناپدید شده است. به گفته مقام‌های استان، ارتباط با آن از ساعت ۱۶:۲۰ روز جمعه قطع است و تیم‌های امدادی در حال جست‌وجو هستند. درباره شمار سرنشینان گزارش‌ها متفاوت است.</div>",
+      "plain_text": "یک بالگرد فراجا که از خاتم به سوی یزد در حرکت بود، در ارتفاعات مهریز ناپدید شده است. به گفته مقام‌های استان، ارتباط با آن از ساعت ۱۶:۲۰ روز جمعه قطع است و تیم‌های امدادی در حال جست‌وجو هستند. درباره شمار سرنشینان گزارش‌ها متفاوت است.",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112070?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/f6J_DUTwLodrj_4XoNxC3-JdLBHBHjbB79GfaLwnMkxks6uNSLjC0LSZ4BHwuhaPujk7XAJdxaUpTc4u8AD1utb3FB2ZxdZIXumENFHVebDhGktMeKVdhR2yxNuJV47_EYiIg8PBoyJ2ggxCJNkZjCy5cFcHZLOurviffxmIExGICXsvjGWDuCosptusYg6Vmd7gknizeE9HtqS_rBbiAtFPN7oHwk8L9OdSLRCMwt_KioECAgOSGvGhY-U4_C9F8M4GNIKXq0UNva4QCoBk6_BDejhJA8m6Arynzx8dHgn7ybYnB1qR-wSNhWixaUHvouuUhp3wY4BUzeSIZsgBeg.jpg",
+          "thumbnail_path": "channels/manototv/media/84568d4b3440a853a17e4886.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112071?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/jQlSqCyEozYNIszFe2mzAfXjSx0xiNniZQLlWwzvSpxuWzBD3CQHGZw88pPRJhnnzUYpoGV7FbsUbKUW4ncZMFygwXnDXYynF6ABy4p7r_ZEXLhKBz9KoYjwtVXzleCnmO3eL59dAwIf90OxnNvSgRdDrjx9B0yUMy5OlXqyKEKxqB9CRom4H0ygGTH66lP3LgLEtmA1IFVbZMoh-jHOqvuYukztWKb5wB5XTGtCyVqHtqvWoftM_lS0Bn_NEa-cgLsEChVgXKT5bnNA3dAoTtMGlihZUKyqIG85sJyL_6cEHoRyLZGsvSbXnqHbGmchEly_8eHAhXvfPB7H1tk56g.jpg",
+          "thumbnail_path": "channels/manototv/media/cbd91987ebdbc3aa351411fb.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112072?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/GVrKw77TlvOnLCIYk61UatSwerEsn0Dr93vqKHcsrzvRpJmHzzFNmkyKSWlRsE_NP-v2szcAWUOBFpvwZDn0EDAgx5WZZgRgLcpVJdZXN-ee8zBk6xf9R3L3GK0AJFAcUmw3OOUdt8v7DnWNNGYsWrXRQN5NJLOVdjEAN3SW7giU7cAI1HoXLYKF8DoZG3p0orvqXH_t14J1k14v6R4kf7TlFdbq6tPAJxUGTpklFFHKpt6Xixbp0IvXo5PZIVt3iS0i9KnGrT8j_QjDJoCjPr40TrhqfRH4-FwETr2GP79yKYIscaJawHhBA4evWak6ddhY7outEoKBrnNalg1y1w.jpg",
+          "thumbnail_path": "channels/manototv/media/c70f37f78b3f583b86bdf235.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112073?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/UNcasAsHO8iYRd3kMND3fXE9cGAccjB5ig9XYuFKREp5v637XP8NDmOp3VYxbSD-oDxwFWh2U--HFs5V68kjYBMkEVXhFgI1eblNiPj1uh0wZweFFPgpyMYQhoVhA5aNMj_v9wYhLTIipYJ2mzLTDrsAAtinSVr9r_GO1D342DlYVBOHxeDXZwv56J6DxeQWWVknJMXIvZk-Nf2S7RHvIBSAXDWKNCAnPWGlhVPJI5SiSgvwNy00Uky737nu5_xtgx-kwLMg2ak8sDrLAMEJTJzb4EWx4Q2wB2V2fSE1lablpcwQTY4MXUY7y6aZB0uGcOGiX3PX3UrNk46kYl1RNg.jpg",
+          "thumbnail_path": "channels/manototv/media/14ea632d380958ff7015f921.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/ManotoTV/112074?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/upErpNdYEsc21dp3CnXc7_dNVbLWeq_JKcdw5KuG24EE6pODplJgpbO3ZFQLsSzX4Y92bL-yaSvOgM5xjAl7Ir2MhyJScLD08rSjDMEXI_BIePruILd-9CyUPYr93414GGiza_CAsBSiMFVgHQa45CMiyEkkq1l1lJlT8V74EG_sifnoRDprOyon14J3w5Ikd3Yb7EFRc4IatOsOAOGkpKjdhkxyTKdEVkmv-Px9loNvYf66ECG6WWyenWx9Kw5e0bkPcw9bRvVLqBGlyY24uqAPZHTkGIlzZFr7cEClJSBpencw49H_X8G7g722AWUaLs5D_OfSBCc8m4rR28CL0A",
+          "thumbnail_path": "channels/manototv/media/b7c60139ef4e864ee219e6de.jpg",
+          "duration_label": "0:20",
+          "aspect_ratio": null
+        },
+        {
+          "kind": "video",
+          "asset_url": "https://t.me/ManotoTV/112075?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/tyD5yhRoNXp45hx55FZtjhaXwg0tyQ_IFOEW9QL-dELmiAoxIY8DBhp2ZiQruz7abjXhf5jqGAqSWYCWbWdlyqTzP9jtgcMCRBKl29YVf0cgD-96lpeJ1J94Fp1ZzOiN4m2JSvHI3l2X_dc8G6X1wbWUPnr6K4Vhs0K3cZvz3tMmbujCRnNTbKonCPJcVZUNHK_nUXnk7sZIjsvqBmzw7gpHGYvD8pP1B7RgTzWKJYL58_sQbmlS94IebGoK3vTYndp4nifYLbeVO-wAp6nVxZVW0SFLws2egJInm1ZmFpc0g53v7kNCD3RkQIR6Dq1t7ZKFVZ42yyiAEwjOss6kew",
+          "thumbnail_path": "channels/manototv/media/89b42c40c79d57ccc4676b81.jpg",
+          "duration_label": "0:27",
+          "aspect_ratio": null
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "😁",
+          "count": "113"
+        },
+        {
+          "emoji": "🔥",
+          "count": "18"
+        }
+      ],
+      "views_label": "14.2K",
+      "posted_at": "2027-01-01T19:07:06+00:00",
+      "edited": false,
+      "permalink": "https://t.me/ManotoTV/112070"
+    },
+    {
+      "id": "ManotoTV/112065",
+      "author_name": "تلویزیون منوتو",
+      "author_photo_url": "https://cdn4.telesco.pe/file/Pdb86Z71reHXvQcbBCvYDJs2DEDl48WhCSsSYsmHNTBElX7DMljvsV3GZzP6vFbrFaw3jfLAXB10-XuUwjkJXG2M4zS96NKAfhd_w-_sf8vkrJA_3Nm-IlhL5hNQchaEl_WIcCG3ZfoOfQGb_PrCu7JjFQqRbId0DMATpXTw1_6iYVugx4NCWOfUSdRlLy0PwmINAEzrerEHSKUcK9r7BgmC3Re2QTcQb64OHMrGTkS1iTvx0IxuZFPgzazxcq0SHCrukivPo7_vS4fn1XhQYuYMVe8rmwedOGgozEjFqh5IS6B_w-nSsz00tZfxruy46UaFwjVSQqzS0j2Ri_6P3g.jpg",
+      "author_photo_path": "channels/manototv/media/fc60919a06a6f117a485a467.jpg",
+      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><b>به</b> <b>گزارش</b> <b>اکسیوس </b>ترامپ و آیزنکوت پنجشنبه تلفنی درباره ایران گفت‌وگو کردند. ترامپ هنوز درباره ازسرگیری حملات تصمیم نگرفته و ارتش اسرائیل در آماده‌باش است. وزیران خارجه پنج کشور هم قرار است به تهران بروند.</div>",
+      "plain_text": "به گزارش اکسیوس ترامپ و آیزنکوت پنجشنبه تلفنی درباره ایران گفت‌وگو کردند. ترامپ هنوز درباره ازسرگیری حملات تصمیم نگرفته و ارتش اسرائیل در آماده‌باش است. وزیران خارجه پنج کشور هم قرار است به تهران بروند.",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112065?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/ipmWHemEJvWXFFBUSKB5fTlWGxAhDGa6EdgC_kSjCMQGHuHeQU8E-xUTXU-UpZxjdAxg4UxS67P8gL6wK5khCo8bdXxjHAj0sqSYymEmajjxN0_CaR4ecOuNCNFyDdXAkYPYk577Vn0fm8x6Y23Be1Rquo6DRgJMKVx4OhnNvJJLEGBO8E8j-hYHi5R7S8DV-YWIgp_vYyRMZZ99ashHE4qbRUqaI-Ys8VsEe3PUOsSK5NcqeZik6oj3qYX8fdOyADLq-KIEIIw63vFXFAljOEeOixDTCj7Zmc7K3tu6kn_aruG2dhujI7LYhpI_mkS1XWiAQgtGTi9JweR6lzSHdw.jpg",
+          "thumbnail_path": "channels/manototv/media/e13d3badc7acd6fc1c9cb4e6.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112066?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/TUnldVFkpDyy3DcFTIH7SBTrRG8Jz7bmOdO8IB46_8JegQN2bcW_tn-LZKsPVHc_tCE8biE4RiCfMI6FcTor9GGtjO5ig38uftaVAFaG5N9AqBc2fZX2P4bZEiBnrPZevCkKxBolI8RhpvhsNpZqmEn_fUoFRxoIQa3V_JwcDode3zXjesV9coQLIktRoxaBqzEQmJtUdnzcSPVhK7fB050j3ZFc94TutQnCRC_3tpPRgXCr6Ct9A8Xms_VrQKi_-5zSHJn0DaghutfqHCMIf1cJjZQ4YEI25eP2Cxk1plyFfrGkTKkP-xoWcT4hV5Wzn9Zg7CKguQB6TIS0NTuZwA.jpg",
+          "thumbnail_path": "channels/manototv/media/fc7cf0352cf6447243990a94.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112067?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/iQJ4ZELZRB10Oj_uLaUde0U5WiUsC2ck1813CoXo2AcX6rJ3w5MwjdcSrxH-KEZWIjagBvMU-YO-F_9twoy8Tmyjbhh-001eZMOlCCaANV_30dQkd9s0WblqU80n-XzduKm1pMC-ljXZ0GWAIUlsIgnI4y4YCmytcVnNU8ll1jPLuDphadF4YvOONS227uHfOMpHBv2cpwBvFak14Xs5IEDjAv4j7vwWyNnqlkTgAwNwKPJJN9j1-4og7jEQha-wxPuaz7eJy3SQHIIMax-NgieMIip3pm6UQPhijypwvlobLpw3NxTTQ6Jl-4T4HfMlOyFUrTWksND8deaPhoJwog.jpg",
+          "thumbnail_path": "channels/manototv/media/702d8504e56d3490e8eeedc1.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112068?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/MNuYTH2xIh2CsHwRQQMN9XL6mcfV2QsoKG4zhG3KWy5p8BnSoCfNw7E0ipAu7uKsCfBQrqTPTjX7iJkbDyiK5RM_hgStQXtZfewFzYruf9hO2jPyQkXsso_R4ZqFEzKoYx5SX4xJmRluX548_i6SJgRbpHF07P1gZc0yybagpZa0iPrO8AZs4Ij85xGgWosM_N9d3GBSMjsd-cMXZI8ssMOGDI982i42R6twFIkH_sfbYuFGpzzBr5gp2IzkdswDTaHA3ex9Jpn_xJN0RNCWpXYnwLecQrUUR7B-wshgUIqUY9EVt2hMMZ0j5v_foFWSbqnT0erRJV7B_nVtMYpfNg.jpg",
+          "thumbnail_path": "channels/manototv/media/b0649a33df9ec2ab0a02c137.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112069?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/sYGHU0S4StWrLh9SVR9RpBfYBIk9RgQTxTE3K1W9gGuRNtPKDsVEIe78xx-QjQkNLzZIYv5rAy5nArpiphV1KddIiJgei8RdLS7ZM7vWOgpcFquh5b69UFgnDQMeL7lD1DxaaaloBBgfLoo-1kQtj4sYeF4IeMGFh39nt70zgu1YTfBrsrn3Nim9Gqjrp7rfP5h_5tvQTg0Tlzdqg2eV7O_Jw2chQjfj1x0Hn2BNlfFaeDreeKag1PDTBcSXRILTDJyglArKf_c9R-UJ6P85nw1aR0cqGxuPwBZ9FF07SJ6uZY43jyj1Dnwsf1mgzR3EO3EcShThtmhDVxALHE4nGw.jpg",
+          "thumbnail_path": "channels/manototv/media/b0e08e2363c61437dddb8916.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.8
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "55"
+        },
+        {
+          "emoji": "👎",
+          "count": "10"
+        }
+      ],
+      "views_label": "11.8K",
+      "posted_at": "2027-01-01T19:05:17+00:00",
+      "edited": false,
+      "permalink": "https://t.me/ManotoTV/112065"
+    },
+    {
+      "id": "ManotoTV/112064",
+      "author_name": "تلویزیون منوتو",
+      "author_photo_url": "https://cdn4.telesco.pe/file/Pdb86Z71reHXvQcbBCvYDJs2DEDl48WhCSsSYsmHNTBElX7DMljvsV3GZzP6vFbrFaw3jfLAXB10-XuUwjkJXG2M4zS96NKAfhd_w-_sf8vkrJA_3Nm-IlhL5hNQchaEl_WIcCG3ZfoOfQGb_PrCu7JjFQqRbId0DMATpXTw1_6iYVugx4NCWOfUSdRlLy0PwmINAEzrerEHSKUcK9r7BgmC3Re2QTcQb64OHMrGTkS1iTvx0IxuZFPgzazxcq0SHCrukivPo7_vS4fn1XhQYuYMVe8rmwedOGgozEjFqh5IS6B_w-nSsz00tZfxruy46UaFwjVSQqzS0j2Ri_6P3g.jpg",
+      "author_photo_path": "channels/manototv/media/fc60919a06a6f117a485a467.jpg",
+      "body_html": "وزارت خارجه بریتانیا روز جمعه اعلام کرد که به‌دلیل ادامه وضعیت امنیتی، کارکنان بریتانیایی خود را به‌عنوان اقدامی احتیاطی، موقتاً از ایران خارج کرده است. به گفته این وزارتخانه، سفارت بریتانیا در تهران از راه دور به کار خود ادامه می‌دهد.",
+      "plain_text": "وزارت خارجه بریتانیا روز جمعه اعلام کرد که به‌دلیل ادامه وضعیت امنیتی، کارکنان بریتانیایی خود را به‌عنوان اقدامی احتیاطی، موقتاً از ایران خارج کرده است. به گفته این وزارتخانه، سفارت بریتانیا در تهران از راه دور به کار خود ادامه می‌دهد.",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/ManotoTV/112064",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/dQtwzhXxBhy13FCy_ZktWqZi3P4LhYRKUQ0_ElgVs8geydS1gJnHx8sHpvZvg3_aGobpabh0oFLBy1F3T4OjOSKlF395q_8tNYY-8tcu4s6Yg3DE4V4U0JPvaWnLrx7Y8q9ldKvm42DY3sROAvUwJN7SNoY4eMemQFWqNa30-cwKZO_QpS7HqTSbMK-68o2g7kOlsrP1-FJqVLEuKUJqaBdiwRcxQQF7lcRo2cr5hKd2qhYS39aGY4TEvTol-5L4R2L5hkhn5X3aBXboA-GcunE4jF6szj7sx5AzJ1pzbZL9TOk5WYQAF9LEKTJNHLSuu6k1LDsbn0ng4zYwBvWCtQ.jpg",
+          "thumbnail_path": "channels/manototv/media/2ff0508eb4e6bba1f17b4305.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.7500000000000188
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "62"
+        },
+        {
+          "emoji": "😱",
+          "count": "15"
+        }
+      ],
+      "views_label": "10.5K",
+      "posted_at": "2027-01-01T19:02:01+00:00",
+      "edited": false,
+      "permalink": "https://t.me/ManotoTV/112064"
+    },
     {
       "id": "ManotoTV/112063",
       "author_name": "تلویزیون منوتو",
@@ -4587,348 +4911,6 @@
       "posted_at": "2026-12-24T11:09:11+00:00",
       "edited": false,
       "permalink": "https://t.me/ManotoTV/111786"
-    },
-    {
-      "id": "ManotoTV/111784",
-      "author_name": "تلویزیون منوتو",
-      "author_photo_url": "https://cdn4.telesco.pe/file/j8U2E5JusnBLIJNMs3tfEsEpBD7q8vgT7iNKZKPPF5k-qYVz_dwQP0NQmqySvcTkBOqW5U8KXOo6jlZ3mBes793ZP2Sp8ZZ9ElfFYRqdAxZMbDiqS2-90xz5BfkWOEu7N2an-QPvIHelFUq7h4Axvhd9CYGMj0qtui_t5y09WBpGLts-UVHcCZh4tz4qOef13mZ_ENMconANtMxjo6tniBIY99GXHOZ7Qo0t2krkTV3R_eqejk3OaVuXJfiAo0PIcdnVk1VkSdsCOgFk58wj1oO_7i6NbnT5g9UtXGMd1or4JdgdI1Z_svFcqs-0UXU6mzwmx-dvnDLg1yjSfVX-Xg.jpg",
-      "author_photo_path": "channels/manototv/media/c938f98c6963bec80c56460e.jpg",
-      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">سخنگوی صنعت برق اعلام کرد خاموشی‌های برنامه‌ریزی‌شده بخش خانگی در سراسر کشور از شنبه تا پنجشنبه، روزانه دو ساعت خواهد بود. جمعه‌ها و تعطیلات رسمی از این برنامه مستثنا هستند؛ با این حال، احتمال قطعی‌های پیش‌بینی‌نشده وجود دارد. به گفته او، محدودیت تأمین سوخت نیروگاه‌ها از دلایل اجرای این برنامه است.</div>",
-      "plain_text": "سخنگوی صنعت برق اعلام کرد خاموشی‌های برنامه‌ریزی‌شده بخش خانگی در سراسر کشور از شنبه تا پنجشنبه، روزانه دو ساعت خواهد بود. جمعه‌ها و تعطیلات رسمی از این برنامه مستثنا هستند؛ با این حال، احتمال قطعی‌های پیش‌بینی‌نشده وجود دارد. به گفته او، محدودیت تأمین سوخت نیروگاه‌ها از دلایل اجرای این برنامه است.",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111784?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/WCY58zEDj90hHUjpQxa-Tc0XcixHymyk1rUhO4zfLWzx6znyT7F95SgqCShZlp_JvS7oJNZwtKMvB-M-9oE70DhvOWA0myCmSmzT7crdgUlkUBDIluCu3JawMaPCoM8EIafQWlJEu5-bCGUrcHjFxCeHaiSjYr-c66YJrfhITmLkqbACunX2ZLSqddDxxOPyot94A6qA3Noo_NAi4dJQ0zSu9KiC1ob2zAyresEuW7aLl5L55pJ-w3OPoEZnA_ejF8ZwUv9Op533sZuV5JpTkFz76dIsWTHW9_eqcCOJ49kMNFpJJ0RooValwZvFb2XA5K87dCohNGVopKVROHcV4w.jpg",
-          "thumbnail_path": "channels/manototv/media/3e3e98fd5102778ae5dc2ec8.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111785?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/ipV8qUhNOgiXez7zBBDP7Pr5RJzQr-2n0MvlzEV48qESPQvg3mBS_CjYsH1NdbFZnQQv-wN98W9UQ_RaZ1ltKcssDNTy0VHqnorXfTnx5XEYzVhXh4N9sCWlfF_9MOB5PAVIoznNzzzf3BxZAHLOjwP-Hl_Kc8eE5W0TJ9HPJDlq68v1a4UdJozQFnIe0yFFkEhZUMIpfCqU9vJSk7O0x1AD_r9sVAVpKGyLk0YL9PDDk_ltgisHSE657_9ztJOrcqXgjulODX5sEHGdYvUOT-xdM2YcOZydWbBBWDb8Qa9j9SZlAlo0B9Q0zvskKHUIw0TH_5fSasohNmJkYD9Uaw.jpg",
-          "thumbnail_path": "channels/manototv/media/4e69cb6d40b71c1c193b78e6.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤬",
-          "count": "59"
-        },
-        {
-          "emoji": "❤",
-          "count": "7"
-        }
-      ],
-      "views_label": "3.89K",
-      "posted_at": "2026-12-24T11:09:03+00:00",
-      "edited": false,
-      "permalink": "https://t.me/ManotoTV/111784"
-    },
-    {
-      "id": "ManotoTV/111772",
-      "author_name": "تلویزیون منوتو",
-      "author_photo_url": "https://cdn4.telesco.pe/file/hDwf_zOipTxMJydPSwrUM3NCMYCFVh020Fxf5UPZxNdhsTABkxdgag2TllNjIPmaeUVHg5aPadQDQCl6JUSf5AmmjjanXb2Zk4r5i31pG8bDRD1S3W1IGMLQ5ptFUoPH50rQ7-59xytAvZSBXP3DzqLUjHUbQgFh6SxPgP2ZgXD6bq4f6gbRpmtLOu-NLyJrXAueOjC_rH2CoXFxY_ACO83n9zG4KXLet_9oRnhxY8lU-F06CrAIUXjMov_jk3dqC1ANgXCSgHSyVHrBvS98DmRwHPrB-A0PheJ2CDJqi0wRntw4Butw0xd8u7cii-7-NTJXnc8Qbf_619d-RKukvA.jpg",
-      "author_photo_path": "channels/manototv/media/c3f69be9a791374eddec4440.jpg",
-      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">حسین کرمانپور، رئیس مرکز روابط عمومی وزارت بهداشت، اعلام کرد از ابتدای پاییز تا ۳۰ آذرماه، ۲ هزار و ۳۹۴ نفر در ایران بر اثر استنشاق گاز مونوکسید کربن مسموم شدند و ۱۴۳ نفر جان باختند. به این ترتیب، به‌طور میانگین هر ۱۵ ساعت یک نفر قربانی این گاز شده است.<br><br>کرمانپور با اشاره به مسمومیت ۳۴ نفر در مسجدی در شهرستان زاوه و حوادث مشابه در سلمان و قرچک، درباره خطر مسمومیت در مراسم اعتکاف هشدار داد و از متولیان مساجد خواست ایمنی وسایل گرمایشی و تهویه محیط را جدی بگیرند.</div>",
-      "plain_text": "حسین کرمانپور، رئیس مرکز روابط عمومی وزارت بهداشت، اعلام کرد از ابتدای پاییز تا ۳۰ آذرماه، ۲ هزار و ۳۹۴ نفر در ایران بر اثر استنشاق گاز مونوکسید کربن مسموم شدند و ۱۴۳ نفر جان باختند. به این ترتیب، به‌طور میانگین هر ۱۵ ساعت یک نفر قربانی این گاز شده است. کرمانپور با اشاره به مسمومیت ۳۴ نفر در مسجدی در شهرستان زاوه و حوادث مشابه در سلمان و قرچک، درباره خطر مسمومیت در مراسم اعتکاف هشدار داد و از متولیان مساجد خواست ایمنی وسایل گرمایشی و تهویه محیط را جدی بگیرند.",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111772?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/G0eVVdkAIJhwOuXN_JYPrasQEqXlaGG7T-pZiJacRnJudAMcxCfzt0zcIH0BY4q9prqP56Y7KptCLSrwvOU_rfomBKwOJL8LzDDOHkOuWHli2HffEK0Y5N3-TuswCBR-iEutlUyz1AiLI2d4efDwGurRps6AtDMbFPhXM1WdMSCrpmySvVyCvrhtDb0PhOXHHx8Ot5K9R6V7Y7LTOVwARF-MZE54eMAhAbWoY9sabB6ubI7IyrGIR0OwPDOm1_7L3zagYkyvNTpaGWzUSpNo_F14ryIYR0U2c8nc3KM2g4F2QgSFuuBa-WBYuc6DNBwX1Qhf9D50PZeJ3fFDTEQsrQ.jpg",
-          "thumbnail_path": "channels/manototv/media/125d31008ad4e504c81b2575.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111773?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/JergrkapwdJxjnqmKac_d_uN6xM5bKW_trknXlmXOrzzyCajTSp06U19mVgG0jnYQqgygSoHPP5VAyiHGB0sERnUjgWkrIAF3yPhmya-McopIZZYFEcwxjM7AnM5fbUlbbMrqhIbLA8LAH3ScKpU5CKSPYlzfPN6bsT6XJOJeumZLImYQ4l-xlpZf1fMCy8T7NmD1JUjc9W9oVCM65P9l2LzYrJuya54fsSS50gH2TRChC-KxDBvNwGZ7CHib5aTlgr3mRRoYKjsbdrD978b2fN2vZSAfaVHKuVspt6rCUTfjNRxYKCigCLbK5z5JuW7SD34MIRgrpVmcFccM2cdpw.jpg",
-          "thumbnail_path": "channels/manototv/media/037a5cd38ac1c09620a0e4ca.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111774?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/PUwVHBQm0QbmLYwzmlwMZHXTez0btmEW4AztDUNRO2UMJuPmhJq18MPMtt7zTK2O4FQzyybpecRc4iBpkFwzes5ULIHmXO4QPspro5NpMDeLm6mGmvl43Nhu77ybdUqI71PizmixvgJ1WBW5Vq1dw126X3pRD623FTWrmrcp1U9vNw9LLkF22bXNWTzzJIfL1ZPd2i1hpBlSCZeNGwvhxrS4u1kEXG89ERAZi3IFCbKBbd9x08bw46pjMvNIPH165NllHDhQ20FInP9TJWd7zqlDNsGJoNyBwg8mSNc7-AYghugj8D86Vdt_8Od-VVNseUnwFhvotBSXWUS5UnJy7A.jpg",
-          "thumbnail_path": "channels/manototv/media/35a4163bf3922879c39925de.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111775?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/rMrwhsZ_JeJB-p1vaqoHKDn61eFLUnwr4qy2mpthjZ3hiBLMeYCS0YLLH0oJtxtZdwKlz4Mmmo9uJhOjKR3rziOAif2j5Whvdx6CQeueo672Av_d19a11mDIUIMg2zu7nTdUDNBYhOC_dWkjS_poaMXG0jQF5m1Sw2wTgGLKR4injxo5dBxcDEBRX-dvUdvAA55h08xBttBzsUTOIxMdq5OZpaC8XGAZi0EIG-L_5rrM9ur3XqY_9SJyjGgD--qPhiER1uGD3CIDGqNLfa4VCcvzJKEsS0ge4g5-_GCSQcC9rRIDoFjTWQj1NtAv10oSMjXsODo1GpP60t75OyCyfw.jpg",
-          "thumbnail_path": "channels/manototv/media/cf7287a47c5152a58f11d395.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111776?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/kOJrA0J0Zykq8dXuXJiVg32niuEROJkGAYDmXWElZKC9Ek6n5ZQLJsQq3o8BPi29IZhTrd7Qgg2dQAX8iu1ubrsfAlYRV6-jUJFuj6MEHs44S5jEIzFP-bx6PXReoJJvH8ukh0vvoqKk2UmPHi-XBHpVEo37A7fS6UwoMG7_VypxrYWC3FyvxIwmlM98C7sloYU--wd3yx48vyw95dgWWmUrMmzgUtbY2S9geZ-DOOWYFrlotLdA-wrf8BElWFKw7uOLNU9GqQnyJubryehQiit38Zz6JFLoePU1T7tCjkjCWWj78lksv6T7mPXGiCQIkCb_60zuQk-vwHv2DDbINQ.jpg",
-          "thumbnail_path": "channels/manototv/media/a69a90fd505bffb571909be8.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111777?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/hAZfvcFUVpN9jzeG6q9qHdh9kvdV7SuWN020ytU4mYuQPtPw8-FQ85CPi0mpF2BA6EMDkquBOcO76bQ7QMV9zmgld7BWYJCmluzVqSzjUYQxMEwC-jBpQnYrS3Zw_Eg61wPTx9HPxBGUB6VzCGTngsbIXqc6d5BXcvHuH8QSF0hLMlX6FO5nPMBmaz_gHNSrAY5jVI0rEFoCdnDZmFDhu_Vw0ehBgLYRnSnZzyyw6EK8mdlyOt5K7Y6WVIBDHbkonqPRXHGSSCQwh2CtU4cM9ig2C8J_1J_mm9Pcy1YgydTyZvBZekHAH-m_db7fWQUmSLNN6czg9qJQ8YKVzlfJyQ.jpg",
-          "thumbnail_path": "channels/manototv/media/6525ff574bc77f9377ab0aa0.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "😭",
-          "count": "27"
-        },
-        {
-          "emoji": "😱",
-          "count": "6"
-        }
-      ],
-      "views_label": "2.88K",
-      "posted_at": "2026-12-24T07:58:12+00:00",
-      "edited": false,
-      "permalink": "https://t.me/ManotoTV/111772"
-    },
-    {
-      "id": "ManotoTV/111765",
-      "author_name": "تلویزیون منوتو",
-      "author_photo_url": "https://cdn4.telesco.pe/file/hDwf_zOipTxMJydPSwrUM3NCMYCFVh020Fxf5UPZxNdhsTABkxdgag2TllNjIPmaeUVHg5aPadQDQCl6JUSf5AmmjjanXb2Zk4r5i31pG8bDRD1S3W1IGMLQ5ptFUoPH50rQ7-59xytAvZSBXP3DzqLUjHUbQgFh6SxPgP2ZgXD6bq4f6gbRpmtLOu-NLyJrXAueOjC_rH2CoXFxY_ACO83n9zG4KXLet_9oRnhxY8lU-F06CrAIUXjMov_jk3dqC1ANgXCSgHSyVHrBvS98DmRwHPrB-A0PheJ2CDJqi0wRntw4Butw0xd8u7cii-7-NTJXnc8Qbf_619d-RKukvA.jpg",
-      "author_photo_path": "channels/manototv/media/c3f69be9a791374eddec4440.jpg",
-      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">‌<br>شش سال پس از مرگ دیه‌گو مارادونا، اسطوره فوتبال آرژانتین، دادگاهی در این کشور شش عضو تیم پزشکی او را به دلیل مسئولیت کیفری در مرگش به سه تا ده سال حبس محکوم کرد.<br><br>مارادونا در سال ۲۰۲۰، در ۶۰ سالگی، در دوران نقاهت پس از جراحی مغز بر اثر نارسایی قلبی درگذشت. دادستانی، تیم پزشکی او را به کوتاهی در ارائه مراقبت‌های لازم با وجود وخامت وضعیت جسمانی‌اش متهم کرده بود.<br><br>محکومان هرگونه تخلف را رد کرده‌اند و انتظار می‌رود به احکام صادرشده اعتراض کنند.</div>",
-      "plain_text": "‌ شش سال پس از مرگ دیه‌گو مارادونا، اسطوره فوتبال آرژانتین، دادگاهی در این کشور شش عضو تیم پزشکی او را به دلیل مسئولیت کیفری در مرگش به سه تا ده سال حبس محکوم کرد. مارادونا در سال ۲۰۲۰، در ۶۰ سالگی، در دوران نقاهت پس از جراحی مغز بر اثر نارسایی قلبی درگذشت. دادستانی، تیم پزشکی او را به کوتاهی در ارائه مراقبت‌های لازم با وجود وخامت وضعیت جسمانی‌اش متهم کرده بود. محکومان هرگونه تخلف را رد کرده‌اند و انتظار می‌رود به احکام صادرشده اعتراض کنند.",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111765?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/HHP0-QTcPeksjF7IyJ-YAdSL9n3x0lZQKTiZmfTnoxZgrZoQAXlvpePtM-uNqnTSvu6FM3ndEc99jlb_SS4e3eUMZJ7dfCEjwnacAtO-Z_2DlBwuOTUQGZBOAO2pkfA2owX5Us2pw3SsG5vSBFKAwyN7IkN2NSamnN-oSnCXmhJVf5REOvfiCBfIeCy2cFteKM3qrQ-cGi964QuVj6a2CIEtaqRfbkCdQL0zJz7UaTTr4uop06OZge3wO1CiVH24nrmP5APpepKSHPUjf0LQaIGQAfLyjj_6Ih6BSWEN5GLThF6DuJjedjv55B4lOuoh4a7M6CgrHmD0PT0jdfZk4A.jpg",
-          "thumbnail_path": "channels/manototv/media/7cac6edad2ab672dbffd340b.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111767?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/KUmYjBUn6sXSxLoriKRhBhJb-E-v5na__f4C3fR6YfiqGS0p8G80tu6Gsv5sAr3E9Igvnnj9U6AyNMSLYuBKUj-njtgqg7BQg4QzfyOWukKn_YYinhW1X2H0mezIDOpPVMj149E_kS4MQb0I__1BmeQerV4dBlkOy-IoITrMC-vHerWgf_u46nojg5_NAFb6A0V-tE6COqGBDXF--TuyZJ5U0DvNCHMUw3glxmZ_QT4djQvfzJQPqAT0IS20J7JM2wJ99M1G8c6OZF7jULLBqMUEZSVb3eWDh3WNYKpVcgtfutgyKFTm_myiArpZFVtmF0PlEdJGYYkxfPksCiY0zQ.jpg",
-          "thumbnail_path": "channels/manototv/media/dc4eb88fc30f9b85dd408de2.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111768?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/I4pJI0ZL8Xs7DF9vXV3OOF2EJ7gEPBP6vo-8Q2dnkG3_TbwbYDPnzZ9hpcH_1DozDRfFp6egvUA1MrnsGfqOt471Una2f9fWePqXsoz8CRHvvEX178wE_J9ZrqNex-yYHD6FvNSar4FpEMEh84aENnt3lqO4BXhT3yG8VD7l7lidWLxyWX2_VO0QJi-f-pDXvh5gGLGxgJZj3yUXAysvMCwzsz-zdNwuujzXohmTZDaSnObCMHR5nyWBuw6Lp_aIJzEXHgHxE54f-lAUV9dSkWS5pt0aFDivAYd46y28Qv3VhCQ8gntXJEsxsT73WpYt9YA9SSDe-VlMHVP6aHTZeA.jpg",
-          "thumbnail_path": "channels/manototv/media/aa72d045b8ce90803e3220d0.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111769?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/YBC1roqOwLSGFO5cz-Vt4_yH8RNt4q41wq6MnOAgb96JRrxZA_2dzjo3Q7NWVer2VrlKATngD2XpAl8gU42KnPmGsRGjEGSbmpVozw1Q9gRTYTdaA7s2NGG5wiVxr3wlEgOk6naV8tgMDIwlKvhDdQshLKTZCsHhs8rycy_N6huoXkQa3owhLcA7ikAMgvBlXO-0nMKXjXrc3Y_AeQohULULSlSA_GzpTaETTtNOVRVxflgYLdhl3yb_Wn7OPUMUW-c_Pu5z4YOsyWyYhNA9O6HhFmhvMihVY8X1w5OFYneBrBwlar3joYCXhwzyt-9OoAdunCjv38XUd7IUuhBn-g.jpg",
-          "thumbnail_path": "channels/manototv/media/058877bc0a7f70bbd60e57c6.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111771?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/UzTwccJ3kCHJcBz1h0vytzrd92zcH9VXN5jomPEyaupGIBI79M-z8n6pvOMT8dxoBcw9FtBbYv56ZyO0m5wSl25SH_Y2F4u7rIGvdQ0Ek8yrxGtcc4k_yCPizzpB8l9tsSDqUqc6dPkVKqlLXFfnU1bgFnQeX1Vt6pmv-z33rYU1Fk1g_II3Piu_QP9CZcafYfI9aQdH6ct5kOdKzXXLAoyN2Yps99ZSHAZ3n3vvG-ENRZBWrHQI72Avp_bu7VJZuM64MJC81N6H73xykBWXuwRwxLSsB3jRtq5WcDdgi0fiHN-USFyFV_AXLdnF8PU0BhCl1v7orsSi3SK2Y7rJ9w.jpg",
-          "thumbnail_path": "channels/manototv/media/a03f61357cdd0a04c8663130.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/ManotoTV/111766?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/RB87DTWaRyTEZS5wMY5VSBOkxpDvAvIPqg2NdI1kihnwkXBqcWSGTZJ7hB7I7crhSGKABdPkzcmvLtBX8SGVRwGR_dGm-eLxGGB9KwvcgMI2OpFbmiDqPpiUnaMEiiN5n5F0bm9FsUbM1bqaAH3nYhkty1EZMuynXoHvSjAK2OB3_n3y8WEuph3JCU0TiCcwTFKdXK1xmedyZ2qPmFiM3gj70B7-aV5V0cXCSVdx5RZc6JWbkgyraDpk1w12WKmo7nT8_GprLTmOF5189LFr9tHwXUB0j02ls1c6teqcgOCPrJpOnwM41gNdI2iHm3loWsJe7Rnur6jx9HP-B6WISQ",
-          "thumbnail_path": "channels/manototv/media/d2ba815a0704a6cee3c06582.jpg",
-          "duration_label": "0:53",
-          "aspect_ratio": null
-        },
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/ManotoTV/111770?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/qYxHV9c0Jyytp35TjZoDFKGpNAKIYbwhPckix8zbYgAXk6qLGJm0P-Z2etfZv2TN0DgPrl7JB2rdTMO9OcNzJySMJCNwLRsMUrjgcwrkol-RdYS7l7jfLj-jYZlN7v10K-G7HY-LC50Qvxsb9av36tHJr8kBPy4sXaPq_BZCGXmK9xEhZRjGF-9O4ik3uyXegK62fbvS0vEMk_nbJy45lN9UQNaZ2xGmjBHYksPF9ucM8mxhRb6angDrnLVOfvLTSZFgkkhIQL-64wy10LUgfkghDnhCzSBM5VJ_q-H5Ayddqsk4SMFjhRzZUm9chw-az40xmVG-PEwmtQ_wu-tUqA",
-          "thumbnail_path": "channels/manototv/media/72acb9a9a8a80b410224afa4.jpg",
-          "duration_label": "0:17",
-          "aspect_ratio": null
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "94"
-        },
-        {
-          "emoji": "🤔",
-          "count": "28"
-        }
-      ],
-      "views_label": "10.2K",
-      "posted_at": "2026-12-23T18:16:56+00:00",
-      "edited": false,
-      "permalink": "https://t.me/ManotoTV/111765"
-    },
-    {
-      "id": "ManotoTV/111764",
-      "author_name": "تلویزیون منوتو",
-      "author_photo_url": "https://cdn4.telesco.pe/file/hDwf_zOipTxMJydPSwrUM3NCMYCFVh020Fxf5UPZxNdhsTABkxdgag2TllNjIPmaeUVHg5aPadQDQCl6JUSf5AmmjjanXb2Zk4r5i31pG8bDRD1S3W1IGMLQ5ptFUoPH50rQ7-59xytAvZSBXP3DzqLUjHUbQgFh6SxPgP2ZgXD6bq4f6gbRpmtLOu-NLyJrXAueOjC_rH2CoXFxY_ACO83n9zG4KXLet_9oRnhxY8lU-F06CrAIUXjMov_jk3dqC1ANgXCSgHSyVHrBvS98DmRwHPrB-A0PheJ2CDJqi0wRntw4Butw0xd8u7cii-7-NTJXnc8Qbf_619d-RKukvA.jpg",
-      "author_photo_path": "channels/manototv/media/c3f69be9a791374eddec4440.jpg",
-      "body_html": "این فیلم آرشیوی، تصویری تماشایی از تهران در دوران توسعه و نوسازی پایتخت ارائه می‌دهد؛ روزگاری که با گسترش خیابان‌ها، ساخت بناهای مدرن، توسعه شبکه حمل‌ونقل و رونق تجارت، چهره شهر به‌سرعت در حال تغییر بود.<br><br>از فروشگاه‌های مدرن و سوپرمارکت‌ها تا قطارهای دیزلی، فرودگاه مهرآباد و خیابان‌های نورانی تهران در شب، این گزارش روایتی از تحولات شهری، اقتصادی و اجتماعی پایتخت ایران در دوران پهلوی است.",
-      "plain_text": "این فیلم آرشیوی، تصویری تماشایی از تهران در دوران توسعه و نوسازی پایتخت ارائه می‌دهد؛ روزگاری که با گسترش خیابان‌ها، ساخت بناهای مدرن، توسعه شبکه حمل‌ونقل و رونق تجارت، چهره شهر به‌سرعت در حال تغییر بود. از فروشگاه‌های مدرن و سوپرمارکت‌ها تا قطارهای دیزلی، فرودگاه مهرآباد و خیابان‌های نورانی تهران در شب، این گزارش روایتی از تحولات شهری، اقتصادی و اجتماعی پایتخت ایران در دوران پهلوی است.",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/ManotoTV/111764",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/lK8eTpYzqQ5pt00dAVHbdwNL3XyESzwbfUig0Aksf4aTYw3enILYc9nqwvfe4Ou2TeNsTljbHUFrHBAzJAkkcfE0c03JDDpB4WJaLyWMf6QePqwB9I7vbp24VSSQsKJwThigv4u9QtPoVRd4UA8BNZUHhBqK6SY9JsUjErku-DXxZm1OR4NcUNxbdeKroBJuq-TyvBrOaCbpjX5nswHIzeo-7V0yaHQuT0rmnOHP62-RxrGC6J63XwKtyPR87VBvif-LsIeXp1gv4Lb5luL5O-RwaQJIQjb3_jQNtHkqrnXlMfQDDwKX2zMnfQPkO1Wed9GBHZEeQ_8_PmAxq8SSJA",
-          "thumbnail_path": "channels/manototv/media/9aad34b87533568e9282d4e5.jpg",
-          "duration_label": "4:16",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "👍",
-          "count": "98"
-        },
-        {
-          "emoji": "✍",
-          "count": "3"
-        }
-      ],
-      "views_label": "8.04K",
-      "posted_at": "2026-12-23T18:16:51+00:00",
-      "edited": false,
-      "permalink": "https://t.me/ManotoTV/111764"
-    },
-    {
-      "id": "ManotoTV/111763",
-      "author_name": "تلویزیون منوتو",
-      "author_photo_url": "https://cdn4.telesco.pe/file/hDwf_zOipTxMJydPSwrUM3NCMYCFVh020Fxf5UPZxNdhsTABkxdgag2TllNjIPmaeUVHg5aPadQDQCl6JUSf5AmmjjanXb2Zk4r5i31pG8bDRD1S3W1IGMLQ5ptFUoPH50rQ7-59xytAvZSBXP3DzqLUjHUbQgFh6SxPgP2ZgXD6bq4f6gbRpmtLOu-NLyJrXAueOjC_rH2CoXFxY_ACO83n9zG4KXLet_9oRnhxY8lU-F06CrAIUXjMov_jk3dqC1ANgXCSgHSyVHrBvS98DmRwHPrB-A0PheJ2CDJqi0wRntw4Butw0xd8u7cii-7-NTJXnc8Qbf_619d-RKukvA.jpg",
-      "author_photo_path": "channels/manototv/media/c3f69be9a791374eddec4440.jpg",
-      "body_html": "هزینه خرید تنها شش قلم کالای غذایی در ایران به بیش از ۶ میلیون و ۳۵۴ هزار تومان رسیده است، رقمی معادل ۱۱ روز و نیم حداقل دستمزد پایه یک کارگر.<br><br>بررسی نمونه قیمت‌های آنلاین در دوم دی ۱۴۰۵ نشان می‌دهد هزینه این سبد خرید نسبت به ۲۵ آذر، بیش از ۱۱۵ هزار تومان افزایش یافته است. در این میان، گوشت خورشتی گوساله با افزایش ۱۰۰ هزار تومانی، بیشترین افزایش قیمت را داشته است.<br><br>این سبد تنها شامل مرغ، دو نوع گوشت گوساله، برنج ایرانی، شیر و روغن مایع است و سایر هزینه‌های ضروری خانوار را در بر نمی‌گیرد.<br><br>قیمت‌های درج‌شده بر اساس نمونه‌های فروش آنلاین است و میانگین قیمت در سراسر کشور نیست.",
-      "plain_text": "هزینه خرید تنها شش قلم کالای غذایی در ایران به بیش از ۶ میلیون و ۳۵۴ هزار تومان رسیده است، رقمی معادل ۱۱ روز و نیم حداقل دستمزد پایه یک کارگر. بررسی نمونه قیمت‌های آنلاین در دوم دی ۱۴۰۵ نشان می‌دهد هزینه این سبد خرید نسبت به ۲۵ آذر، بیش از ۱۱۵ هزار تومان افزایش یافته است. در این میان، گوشت خورشتی گوساله با افزایش ۱۰۰ هزار تومانی، بیشترین افزایش قیمت را داشته است. این سبد تنها شامل مرغ، دو نوع گوشت گوساله، برنج ایرانی، شیر و روغن مایع است و سایر هزینه‌های ضروری خانوار را در بر نمی‌گیرد. قیمت‌های درج‌شده بر اساس نمونه‌های فروش آنلاین است و میانگین قیمت در سراسر کشور نیست.",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111763",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/uve7Y10ydNMPMHkRLFis5C_76QUo8iMJzQcP4dqYvLQ6khWM68QoiCZ8E2FjEceN_aUg-azAsj0FG2tilG6doGeYUybEv50UTVWT6wR26-No6kvZye58HiVxleVa5xB83lqOGqs-z838ma1oZAV9wnVJQUKeidlopnJkuH7Ro4ZH4IvYL_SikpdLYRyJHG2pmcyCqpWAvk_YaQGiMCGFyuphqzgbFw3RxpN0t1uL9wr2_H7bclvTE42TKvBvjBenKG9bUQE2QyYOR3QyA83as_13m8BMfVTU71avXEtSJKcV5Dd_GzyQCsl_gkNEDmoQkXPuD_PHT23RXSXrnXM-CA.jpg",
-          "thumbnail_path": "channels/manototv/media/cf49b1731aba5f31b77a8184.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8087499999999749
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "😢",
-          "count": "66"
-        },
-        {
-          "emoji": "💯",
-          "count": "9"
-        }
-      ],
-      "views_label": "6.86K",
-      "posted_at": "2026-12-23T17:11:59+00:00",
-      "edited": false,
-      "permalink": "https://t.me/ManotoTV/111763"
-    },
-    {
-      "id": "ManotoTV/111758",
-      "author_name": "تلویزیون منوتو",
-      "author_photo_url": "https://cdn4.telesco.pe/file/hDwf_zOipTxMJydPSwrUM3NCMYCFVh020Fxf5UPZxNdhsTABkxdgag2TllNjIPmaeUVHg5aPadQDQCl6JUSf5AmmjjanXb2Zk4r5i31pG8bDRD1S3W1IGMLQ5ptFUoPH50rQ7-59xytAvZSBXP3DzqLUjHUbQgFh6SxPgP2ZgXD6bq4f6gbRpmtLOu-NLyJrXAueOjC_rH2CoXFxY_ACO83n9zG4KXLet_9oRnhxY8lU-F06CrAIUXjMov_jk3dqC1ANgXCSgHSyVHrBvS98DmRwHPrB-A0PheJ2CDJqi0wRntw4Butw0xd8u7cii-7-NTJXnc8Qbf_619d-RKukvA.jpg",
-      "author_photo_path": "channels/manototv/media/c3f69be9a791374eddec4440.jpg",
-      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\">افزایش نقش نهادهای امنیتی در مدیریت اقتصاد ایران، پرسش‌هایی درباره جایگاه دولت در تصمیم‌گیری‌های اقتصادی مطرح کرده است.<br><br>کیهان ولدبیگی، پژوهشگر، در تحلیلی برای الجزیره به اظهارات محسن رضایی درباره ابلاغ یک برنامه اقتصادی ۱۱۲ بندی به وزارتخانه‌ها و پیشنهاد تشکیل «شورای امنیت اقتصادی» پرداخته است.<br><br>به باور نویسنده، انتقال اختیارات اقتصادی به نهادهای امنیتی می‌تواند مسئولیت مستقیم رهبران جمهوری اسلامی در قبال مشکلات معیشتی و نارضایتی عمومی را افزایش دهد.<br><br>تشکیل و آغاز به کار شورای امنیت اقتصادی هنوز به‌طور مستقل تایید نشده است.</div>",
-      "plain_text": "افزایش نقش نهادهای امنیتی در مدیریت اقتصاد ایران، پرسش‌هایی درباره جایگاه دولت در تصمیم‌گیری‌های اقتصادی مطرح کرده است. کیهان ولدبیگی، پژوهشگر، در تحلیلی برای الجزیره به اظهارات محسن رضایی درباره ابلاغ یک برنامه اقتصادی ۱۱۲ بندی به وزارتخانه‌ها و پیشنهاد تشکیل «شورای امنیت اقتصادی» پرداخته است. به باور نویسنده، انتقال اختیارات اقتصادی به نهادهای امنیتی می‌تواند مسئولیت مستقیم رهبران جمهوری اسلامی در قبال مشکلات معیشتی و نارضایتی عمومی را افزایش دهد. تشکیل و آغاز به کار شورای امنیت اقتصادی هنوز به‌طور مستقل تایید نشده است.",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111758?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/Ktl2HeLoJKuHttsNPQJZaJ7YtyknekiZDhDn5vCdX2Vt19ea3HlJSNzaa2Kz-FX-_6n5JNdPAlSJ9cNfGf0pRYgDtEmH5ZsHFiL2WMRyQ0bYfCIoKfCrsdnsnpt2SQxjkI8-30NiP3IAwwxo8himtgdLam4hnzwUWmHk3VymH86Zqi-ifbWQHBeMMp9lRhZddv5M4ycOFGHZA2JR7GJS-7C3L4nosMBH_m3GgiA0lGGkVGs8gZ87K1AmiBiYwaIRkO8Sw2cNX6AxZrYuYlasVDvGykO-lEmW_dLJu0AJaD0lfeJfEMDW7TxNpq6WyMeLDhnC3Cz6OczQVGhdFgDnHg.jpg",
-          "thumbnail_path": "channels/manototv/media/2f983b265404f43cdcd02dca.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111759?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/f49vrXYPBu541jYsEoDmbrR-QoMrmhVOtvl2zoAT9O_5kTlKW3muQl__nQkRef6cLrRXC7DFgdXCfjyFbDhxCgLIQoipE6L13X-SJLvffUhhcThzqAymms3c51Q3_xwsFwlNSAj7cp_txSZ-Ps3R6hiXaimrxTeSY7FdNVv2ovxY7-Ux5MasWnnuEwWfjNlGlZvWPctrfWaqVZqWadKeL1kq462cV7kdPCD1Yj8PBAWVIrq4Gp-6C_jLTE7Ghjx0NfFybovBAPzzaluolh3bZc7NMj7OE8l6JfDYqx_Q40x2Kmu1YJCLEpP2gkDuBS1fARZkJta9swZwOSHy3iOpCw.jpg",
-          "thumbnail_path": "channels/manototv/media/2de1b88bf13b74aaea6233ff.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111760?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/l7hfDp-Ge4wmD6Fzfjig74a_6MGqe1wtRxBkfcsCURc9UaXfunWgnHYFL93RL1RFSOrGl9rh0sup5jYdphYRv769oK3-WKIAtJMGOxzfLaELkcESieOlnyGq-77DrmYnjWn9yVzy8LjZtRtECAMzfJztpOx8AAuH30MVA_Pon-XjW78K3Yx-zkYNMeMcHYbw_VEV0X_NJXMMlkWkkoQQ33qKGBiaNhP2JjtMPCV-BluU-Bq7PgY-tkQETySFvm2Xk4AwQP8uFWT4y8J8EX_F9HFmMBK79Upk2MBB0U9E2UOTNzwXci3FhAy5Ylg_-rUIOCOn8jSX-R67cJ_7xFZ4BA.jpg",
-          "thumbnail_path": "channels/manototv/media/f6fb2412fa1cf5965baa8809.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111761?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/ONXmcgU2139GUMrrXmFwMnY8M49LpEJ2gDV0Bf7nE0tIfZXg8Zo99fHJ5VLs6UN7krevXUQwc4bbJDmPMjBHcc-KsasK0xAzybekDa1NgwGBoJQrxKaspDZOtO_28NrePyyuRJ5hKlTqExLugYwMVC-31CMaVDnsgg9xKJ8Ln0zw_LfmdovX6G6A0ODtvNci-pyw-gJ4JkpqykFYpFj801hvlreaufVC-Ujpr-6zb-37N0fvK8fPIkjxUpIUKw1fot-PmuFiU5552fGgsGz6vJaN46UAhPfhmNThq9cPQIQkzkx_rkw9a_GrYTjsLY3oe_v_ZHWvQbnrIKjiikj0Ww.jpg",
-          "thumbnail_path": "channels/manototv/media/725e542ab1429bec2d520eab.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        },
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/ManotoTV/111762?single",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/cjVUTspMSQLzEBGIyvsd5gwE2nfD6NCiuamT6_nBAghKJ210jYiKPNvwfprk36-ugChcbj6lhm9PFy4Kj6h9YaaLFbScv1JZ_czP1k_LnA5vaIUcUYTLcGgF0Svn3cxhP2qPCGNX8e6k4ouUTogA5_ojUxB7FzB0FYK33ZxWzjy2ClHRyFidlbOwi96Now1mfoFolWRhlxYIds8rS4vqYYjE7Hm_XVfYZv0mirOhqeZArkOswdFKsp-JCIGp_dzYEwgN1DNIDVB1BA24eOxWRoZ27-UKID1l2soHjs8j6uunSr1lOpBj1CVVM92y3r_g2eoNa8XLDGdLNqAh51M_IQ.jpg",
-          "thumbnail_path": "channels/manototv/media/edc63e061bae0d91b0021a22.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "35"
-        },
-        {
-          "emoji": "😡",
-          "count": "28"
-        }
-      ],
-      "views_label": "6K",
-      "posted_at": "2026-12-23T17:11:10+00:00",
-      "edited": false,
-      "permalink": "https://t.me/ManotoTV/111758"
     }
   ]
 }

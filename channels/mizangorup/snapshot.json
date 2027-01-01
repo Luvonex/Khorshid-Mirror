@@ -1,70 +1,541 @@
 {
   "schema": 2,
-  "fetched_at": "2027-01-01T18:18:24.725Z",
+  "fetched_at": "2027-01-01T22:31:09.719Z",
   "channel": {
     "username": "mizangorup",
     "title": "💻 MIZAN | میزان 💻",
     "description_html": "‎<br> <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> خبرگزاری مستقل گروه میزان<br><br>‎<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29A96.png')\"><b>⚖️</b></i> میزان ، رأی ملت است <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29A96.png')\"><b>⚖️</b></i> <br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i> کانال دریافت رایگان کانفیگ و پروکسی <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i><br><br><a href=\"https://t.me/MizanProxy\" target=\"_blank\">@MizanProxy</a><br><br><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i> ارتباط با ادمین <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')\"><b>🔻</b></i> <br><br><a href=\"https://t.me/MizanAdmin\" target=\"_blank\">@MizanAdmin</a>",
-    "photo_url": "https://cdn4.telesco.pe/file/LOP0rnLiOWlm5sA1hjsyZnmzDgt-tmJuLvqds4pbLU9SITBgh1yRLCaR62TrpGb6AjuypJUr-j7B0Y5hb6d8V8M2vPbntK_aToPJ-QsjkkNXkoqznByl9MpD5xVklmMasM-_zUpcGZSDmu9oIkFRLikOfUX7oOrQr9GWo_a79wb-EZozqSTIyWlLlmzq1IK0VxvsN7eKzzkhtgZht2lMDebLyVSQGydzTAxrDsp4H0SAfonKXDaOFdbSBm7CG_PFWmc_j9YP8keWTQsFN11hYlxQnvUFfImthzyr3UU9PeSyQqDgZVRfeNvvuqJfHfRq7KO7OH_Eh-xC5FF396R70g.jpg",
-    "photo_path": "channels/mizangorup/media/0e7fa36d1507b71d10456578.jpg",
-    "subscriber_count": "239K"
+    "photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+    "photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
+    "subscriber_count": "240K"
   },
   "posts": [
     {
+      "id": "mizangorup/71099",
+      "author_name": "💻 MIZAN | میزان 💻",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
+      "body_html": "<div class=\"tgme_widget_message_text js-message_text\" dir=\"auto\"><i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> انفجار شدید در شهر مشهد هم اکنون<br><br><br><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a></div>",
+      "plain_text": "🔴 انفجار شدید در شهر مشهد هم اکنون @mizangorup",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/mizangorup/71099?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/G4yQlAw7NtPstHNFNXvnIP2qD0x7799TMqjoWdLMT_tWTC1je7IRu1WJbM2iNHkQOnDYMcSE4-UrsKmuLws9YRKdcInfYfmlLsx911IJW_klooMDUTha2Q2sQpK0Rb2tbXTDLrd7S2ZGCzHDhn7BAOZUUArP1m3w97RywmCfiv37Y_bcK0rfWm6nrVnKgIo_5r4CVfjJ5bViwOIpx78X0_61Bm8U1MzffAxeN5GNzay_-vB7Tp-Hf2ptOPz_jZ_Il7vj7UQcIyJWtzuP0ALdWc7I_fhnyFNjbmRmujf9EO6TTsDR-GiwDOdCQ4prNBJC60ljn4-JbBrwz5pIYEBWLA.jpg",
+          "thumbnail_path": "channels/mizangorup/media/49e47cabd81c4a5e8eab8eb0.jpg",
+          "duration_label": null,
+          "aspect_ratio": 0.7525
+        },
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/mizangorup/71100?single",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/GeiJQCzfIkL4hYb5B5i0XxP_tUlSiT7LtZVqrCZlVViADbls_ZLdGUAQlTNHUSRpmSd8vljIAzQMj9Xiqy3EMcQwo0-QOU1FVyyqgpEc9nXI7UcowuZcOyiip5HWnL9Eox9PSBOlUsNVMbzntbQjgh10bQTGvA4pm3FlAmRaYQJn68D04eo-kwNylqo4EFsd8aQ6JdCazG0yYNaKLiT442LpnibnhNSbMkUf0GxqTS0p-7XGudgUOdmu0lP-f6-XYub7MQ3z31dQaXU9k_NH7lfHJmuUoXP4D9LLl-pAUKWh_eMY-y_G6rGFUJljapEAPU00Z2gVcq1QllN2UXw55Q.jpg",
+          "thumbnail_path": "channels/mizangorup/media/3c5296481033034cc97eee76.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.7777777777778
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "49"
+        },
+        {
+          "emoji": "🔥",
+          "count": "34"
+        },
+        {
+          "emoji": "😍",
+          "count": "2"
+        },
+        {
+          "emoji": "🍾",
+          "count": "2"
+        },
+        {
+          "emoji": "💔",
+          "count": "1"
+        }
+      ],
+      "views_label": "5.1K",
+      "posted_at": "2027-01-01T22:29:13+00:00",
+      "edited": false,
+      "permalink": "https://t.me/mizangorup/71099"
+    },
+    {
+      "id": "mizangorup/71098",
+      "author_name": "💻 MIZAN | میزان 💻",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> <b>فوری، پوریا زراعتی مجری اینترنشنال:<br><br>مجتبی خامنه‌ای در مشهد ترور شد!</b><br><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
+      "plain_text": "🔴 فوری، پوریا زراعتی مجری اینترنشنال: مجتبی خامنه‌ای در مشهد ترور شد! @mizangorup",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/mizangorup/71098",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn1.telesco.pe/file/SUwaSrD6xHzEftWyezBkpx5b94Ea_Ak_LBB9DKppKNYWKO1dN5TaBDVk8Bu_-SN80XloQhpyyybfFCJqflV6LE8qbG1XUd7aa5e_JIHuE56MlWzNG1wYDXY3qwBzNd4NY_jQw29vOtnF1QkQUh4Ew_ArWr8pCITTsVYn6RnBq8Bh3aythU66V9KqcmHK4-xDdZhStRhtQRy0Knpm6SGJfstj9j0fEg273n3nR6CDVIanhGzJHFRb7byftXt18CmF-5oxpwnKP-DookjPWWs__4PGWhTXGHanduyv-ynLiWr8m4EDhkM6FCDuT5zu9HrNzUW1D31R_35WKOMLI9Utgg.jpg",
+          "thumbnail_path": "channels/mizangorup/media/7ac6b7909675de477642b9c7.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.4519056261343013
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "187"
+        },
+        {
+          "emoji": "🔥",
+          "count": "92"
+        },
+        {
+          "emoji": "🍾",
+          "count": "33"
+        },
+        {
+          "emoji": "😍",
+          "count": "11"
+        },
+        {
+          "emoji": "💔",
+          "count": "3"
+        },
+        {
+          "emoji": "👌",
+          "count": "2"
+        }
+      ],
+      "views_label": "12.7K",
+      "posted_at": "2027-01-01T22:24:57+00:00",
+      "edited": false,
+      "permalink": "https://t.me/mizangorup/71098"
+    },
+    {
+      "id": "mizangorup/71097",
+      "author_name": "💻 MIZAN | میزان 💻",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> مشهد ترور هدفمند بود<br><br> کییییی؟ <br><br><br>م خ؟ <br><br>شاید <br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
+      "plain_text": "🔴 مشهد ترور هدفمند بود کییییی؟ م خ؟ شاید @mizangorup",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": "223"
+        },
+        {
+          "emoji": "🔥",
+          "count": "88"
+        },
+        {
+          "emoji": "👍",
+          "count": "34"
+        },
+        {
+          "emoji": "😍",
+          "count": "24"
+        },
+        {
+          "emoji": "🍾",
+          "count": "9"
+        },
+        {
+          "emoji": "🙏",
+          "count": "7"
+        },
+        {
+          "emoji": "👌",
+          "count": "4"
+        },
+        {
+          "emoji": "💔",
+          "count": "4"
+        },
+        {
+          "emoji": "👏",
+          "count": "1"
+        }
+      ],
+      "views_label": "14K",
+      "posted_at": "2027-01-01T22:20:57+00:00",
+      "edited": false,
+      "permalink": "https://t.me/mizangorup/71097"
+    },
+    {
+      "id": "mizangorup/71096",
+      "author_name": "💻 MIZAN | میزان 💻",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>فوری - شنیده‌شدن صدای انفجارهای مهیب و لرزش ساختمان‌ها در مشهد؛ گزارش‌هایی از صداهای غیرعادی در آسمان نیشابور<br><br>بر اساس پیام‌های متعدد شهروندان منتشرشده  بامداد شنبه ۱۲ دی‌ماه ۱۴۰۵، چندین صدای مهیب شبیه انفجار در مناطق مختلف مشهد شنیده شده است. شماری از شهروندان از شدت انفجارها و لرزش ساختمان‌های مسکونی خبر داده‌اند.<br><br>گزارش‌های دریافتی از محدوده راه‌آهن، میدان سعدی، مرکز و شرق مشهد حاکی از شنیده‌شدن چندین صدای متوالی شبیه انفجار است. برخی شهروندان همچنین از شنیده‌شدن صداهایی شبیه عبور جنگنده یا موشک در آسمان مشهد خبر داده‌اند.<br><br>هم‌زمان، گزارشی از نیشابور نیز حاکی از شنیده‌شدن صدایی بسیار بلند، شبیه عبور جنگنده یا موشک، در آسمان این شهر است که موجب بیدار شدن شماری از ساکنان شده است.<br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
+      "plain_text": "🔴فوری - شنیده‌شدن صدای انفجارهای مهیب و لرزش ساختمان‌ها در مشهد؛ گزارش‌هایی از صداهای غیرعادی در آسمان نیشابور بر اساس پیام‌های متعدد شهروندان منتشرشده بامداد شنبه ۱۲ دی‌ماه ۱۴۰۵، چندین صدای مهیب شبیه انفجار در مناطق مختلف مشهد شنیده شده است. شماری از شهروندان از شدت انفجارها و لرزش ساختمان‌های مسکونی خبر داده‌اند. گزارش‌های دریافتی از محدوده راه‌آهن، میدان سعدی، مرکز و شرق مشهد حاکی از شنیده‌شدن چندین صدای متوالی شبیه انفجار است. برخی شهروندان همچنین از شنیده‌شدن صداهایی شبیه عبور جنگنده یا موشک در آسمان مشهد خبر داده‌اند. هم‌زمان، گزارشی از نیشابور نیز حاکی از شنیده‌شدن صدایی بسیار بلند، شبیه عبور جنگنده یا موشک، در آسمان این شهر است که موجب بیدار شدن شماری از ساکنان شده است. @mizangorup",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/mizangorup/71096",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/XSAUriBBgl86YDGV6fxOVplqo5UGTcegwzXkDmRM0kcGyqZC-0PhXkfnOQVFXOOhDjNlO7_LMYcdKD4kRzenj3KWqxBnQkuxlqaP0C2wAOrWfj3htTtumDepTutS875l27x-GkY3ohUhA7qio-izSNGYjHDejWKwGVUDbW2GIdg8WPjN8yLsKiedFzHDimAeiiLAYRbcvQBQF312q8sAmAlXxMh64-FfkrW3oQ6eITMRO7sLm-zPa05524BALYVUIuGplgADwU4uosEBiUnLsSxY3WQwWtZibOSar_WM60cdJx3tbvJbgQEAWFTeWPteJMTV4P14biO_sMpkXEvY1w.jpg",
+          "thumbnail_path": "channels/mizangorup/media/b6ef4015cec10e24fc94e316.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.7777777777777777
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🔥",
+          "count": "128"
+        },
+        {
+          "emoji": "❤",
+          "count": "31"
+        },
+        {
+          "emoji": "👍",
+          "count": "17"
+        },
+        {
+          "emoji": "😍",
+          "count": "1"
+        }
+      ],
+      "views_label": "17.3K",
+      "posted_at": "2027-01-01T22:14:52+00:00",
+      "edited": false,
+      "permalink": "https://t.me/mizangorup/71096"
+    },
+    {
+      "id": "mizangorup/71095",
+      "author_name": "💻 MIZAN | میزان 💻",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i><b>نخست‌وزیر بریتانیا درباره وضعیت ایران نشست اضطراری با وزیران خود برگزار می‌کند</b><br><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
+      "plain_text": "🔴نخست‌وزیر بریتانیا درباره وضعیت ایران نشست اضطراری با وزیران خود برگزار می‌کند @mizangorup",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "👍",
+          "count": "161"
+        },
+        {
+          "emoji": "🔥",
+          "count": "35"
+        },
+        {
+          "emoji": "🙏",
+          "count": "9"
+        },
+        {
+          "emoji": "❤",
+          "count": "7"
+        },
+        {
+          "emoji": "🫡",
+          "count": "2"
+        },
+        {
+          "emoji": "😍",
+          "count": "1"
+        }
+      ],
+      "views_label": "20.8K",
+      "posted_at": "2027-01-01T21:46:33+00:00",
+      "edited": false,
+      "permalink": "https://t.me/mizangorup/71095"
+    },
+    {
+      "id": "mizangorup/71094",
+      "author_name": "💻 MIZAN | میزان 💻",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> جمهوری اسلامی به بلاگر های وابسته به خودش که شامل ۹۰٪ بلاگر های داخل ایران میشه دستور دادن که شرایط برای دی ماه بصورت برنامه ریزی شده عادی سازی بشه <br><br>اگرفردی رو دیدی که سعی بر عادی سازی داره فقط بلاک‌کنید <br><br>شما نباشید اینا از گشنگی میمیرن <br><br><br>نه یادمون میره نه میبخشیم <i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F96A4.png')\"><b>🖤</b></i><br><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
+      "plain_text": "🔴 جمهوری اسلامی به بلاگر های وابسته به خودش که شامل ۹۰٪ بلاگر های داخل ایران میشه دستور دادن که شرایط برای دی ماه بصورت برنامه ریزی شده عادی سازی بشه اگرفردی رو دیدی که سعی بر عادی سازی داره فقط بلاک‌کنید شما نباشید اینا از گشنگی میمیرن نه یادمون میره نه میبخشیم 🖤 @mizangorup",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "👍",
+          "count": "1.01K"
+        },
+        {
+          "emoji": "❤",
+          "count": "85"
+        },
+        {
+          "emoji": "👏",
+          "count": "17"
+        },
+        {
+          "emoji": "🔥",
+          "count": "10"
+        },
+        {
+          "emoji": "💔",
+          "count": "8"
+        },
+        {
+          "emoji": "😢",
+          "count": "2"
+        },
+        {
+          "emoji": "🕊",
+          "count": "1"
+        }
+      ],
+      "views_label": "27K",
+      "posted_at": "2027-01-01T21:27:22+00:00",
+      "edited": false,
+      "permalink": "https://t.me/mizangorup/71094"
+    },
+    {
+      "id": "mizangorup/71093",
+      "author_name": "💻 MIZAN | میزان 💻",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> بریکس نیوز: ممکنه توی همین لحظات، ترامپ دستور حمله به ایران رو تصویب و صادر کنه.<br><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
+      "plain_text": "🔴 بریکس نیوز: ممکنه توی همین لحظات، ترامپ دستور حمله به ایران رو تصویب و صادر کنه. @mizangorup",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/mizangorup/71093",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn1.telesco.pe/file/RvD8Qd9SoMWAY5jFhJvT6-6CO6n9Hbpk-nR63MlIbKgmqD4pwBxjnQ5GB4dCnUrsYtMyETuNVgCrytJmqlPt_pFxHgt1D0vl1YVVuDfMPUPGhI_flnmEimsQ5HHlloKYmsCrju2rIEH0YZ7FhJnffwOCxWPUeWzF22fFM9zLsw_-0NBaha15-AR1LE_3CWwd3m8wdOjwNqJ7rx-kGDoxDxlP_b8fkyyGbUCwOrDXv0UN_zjvxPuWLqwQaWiPIgRihmZL-ksh31Xn6v5h96JCk8qsoeNhBwwU4vwdhJ5JzttLsqzin3g9BlSWIHzVBR9TB6H4Dau1w0HsVGU0eApweQ.jpg",
+          "thumbnail_path": "channels/mizangorup/media/6b43794371f925c3188b6835.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.2987012987012987
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🔥",
+          "count": "324"
+        },
+        {
+          "emoji": "❤",
+          "count": "35"
+        },
+        {
+          "emoji": "🙏",
+          "count": "19"
+        },
+        {
+          "emoji": "👌",
+          "count": "12"
+        },
+        {
+          "emoji": "👍",
+          "count": "9"
+        },
+        {
+          "emoji": "👏",
+          "count": "6"
+        },
+        {
+          "emoji": "😢",
+          "count": "5"
+        },
+        {
+          "emoji": "😍",
+          "count": "3"
+        },
+        {
+          "emoji": "🕊",
+          "count": "2"
+        },
+        {
+          "emoji": "💔",
+          "count": "2"
+        }
+      ],
+      "views_label": "27.5K",
+      "posted_at": "2027-01-01T21:22:45+00:00",
+      "edited": false,
+      "permalink": "https://t.me/mizangorup/71093"
+    },
+    {
+      "id": "mizangorup/71092",
+      "author_name": "💻 MIZAN | میزان 💻",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> <a href=\"?q=%23%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4_%D8%B4%D9%85%D8%A7\">#گزارش_شما</a> <br><br>تهران زیر سایه چتر امنیتی <br><br><br>سرتاسرشهر پر از ایست بازرسی های نوپو و سپاه شده <br><br><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
+      "plain_text": "🔴 #گزارش_شما تهران زیر سایه چتر امنیتی سرتاسرشهر پر از ایست بازرسی های نوپو و سپاه شده @mizangorup",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "💔",
+          "count": "382"
+        },
+        {
+          "emoji": "👍",
+          "count": "40"
+        },
+        {
+          "emoji": "🔥",
+          "count": "22"
+        },
+        {
+          "emoji": "❤",
+          "count": "18"
+        },
+        {
+          "emoji": "🍾",
+          "count": "11"
+        },
+        {
+          "emoji": "😢",
+          "count": "9"
+        },
+        {
+          "emoji": "🕊",
+          "count": "6"
+        },
+        {
+          "emoji": "👌",
+          "count": "1"
+        }
+      ],
+      "views_label": "29.7K",
+      "posted_at": "2027-01-01T21:07:22+00:00",
+      "edited": false,
+      "permalink": "https://t.me/mizangorup/71092"
+    },
+    {
+      "id": "mizangorup/71091",
+      "author_name": "💻 MIZAN | میزان 💻",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i><b>فرودگاه مهرآباد تخلیه شد.</b><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
+      "plain_text": "🔴فرودگاه مهرآباد تخلیه شد. @mizangorup",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "🔥",
+          "count": "380"
+        },
+        {
+          "emoji": "❤",
+          "count": "32"
+        },
+        {
+          "emoji": "😢",
+          "count": "14"
+        },
+        {
+          "emoji": "👍",
+          "count": "13"
+        },
+        {
+          "emoji": "👏",
+          "count": "11"
+        },
+        {
+          "emoji": "💔",
+          "count": "1"
+        }
+      ],
+      "views_label": "32.7K",
+      "posted_at": "2027-01-01T20:56:49+00:00",
+      "edited": false,
+      "permalink": "https://t.me/mizangorup/71091"
+    },
+    {
+      "id": "mizangorup/71090",
+      "author_name": "💻 MIZAN | میزان 💻",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> همه شواهد میگن که امشب جنگ شروع خواهد شد. ولی این ترامپی که من میشناسم شل مغز تر از این حرفاست <br><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
+      "plain_text": "🔴 همه شواهد میگن که امشب جنگ شروع خواهد شد. ولی این ترامپی که من میشناسم شل مغز تر از این حرفاست @mizangorup",
+      "media": [],
+      "reactions": [
+        {
+          "emoji": "👍",
+          "count": "1.1K"
+        },
+        {
+          "emoji": "🔥",
+          "count": "47"
+        },
+        {
+          "emoji": "👌",
+          "count": "34"
+        },
+        {
+          "emoji": "❤",
+          "count": "26"
+        },
+        {
+          "emoji": "💔",
+          "count": "16"
+        },
+        {
+          "emoji": "🍾",
+          "count": "14"
+        },
+        {
+          "emoji": "😍",
+          "count": "2"
+        }
+      ],
+      "views_label": "37.2K",
+      "posted_at": "2027-01-01T20:28:34+00:00",
+      "edited": false,
+      "permalink": "https://t.me/mizangorup/71090"
+    },
+    {
       "id": "mizangorup/71089",
       "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LOP0rnLiOWlm5sA1hjsyZnmzDgt-tmJuLvqds4pbLU9SITBgh1yRLCaR62TrpGb6AjuypJUr-j7B0Y5hb6d8V8M2vPbntK_aToPJ-QsjkkNXkoqznByl9MpD5xVklmMasM-_zUpcGZSDmu9oIkFRLikOfUX7oOrQr9GWo_a79wb-EZozqSTIyWlLlmzq1IK0VxvsN7eKzzkhtgZht2lMDebLyVSQGydzTAxrDsp4H0SAfonKXDaOFdbSBm7CG_PFWmc_j9YP8keWTQsFN11hYlxQnvUFfImthzyr3UU9PeSyQqDgZVRfeNvvuqJfHfRq7KO7OH_Eh-xC5FF396R70g.jpg",
-      "author_photo_path": "channels/mizangorup/media/0e7fa36d1507b71d10456578.jpg",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
       "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> بد بوی جنگ میاد <br><br><br><br><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
       "plain_text": "🔴 بد بوی جنگ میاد @mizangorup",
       "media": [],
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "401"
+          "count": "1.31K"
         },
         {
           "emoji": "👍",
-          "count": "95"
+          "count": "212"
         },
         {
           "emoji": "😍",
-          "count": "26"
-        },
-        {
-          "emoji": "❤",
-          "count": "12"
+          "count": "58"
         },
         {
           "emoji": "😢",
-          "count": "10"
+          "count": "34"
+        },
+        {
+          "emoji": "❤",
+          "count": "33"
         },
         {
           "emoji": "💔",
-          "count": "6"
-        },
-        {
-          "emoji": "🙏",
-          "count": "5"
+          "count": "25"
         },
         {
           "emoji": "🎉",
-          "count": "4"
+          "count": "13"
+        },
+        {
+          "emoji": "🙏",
+          "count": "11"
         },
         {
           "emoji": "👌",
-          "count": "3"
-        },
-        {
-          "emoji": "👏",
-          "count": "1"
+          "count": "10"
         },
         {
           "emoji": "🍾",
-          "count": "1"
+          "count": "9"
+        },
+        {
+          "emoji": "👏",
+          "count": "4"
         }
       ],
-      "views_label": "10.7K",
+      "views_label": "51.2K",
       "posted_at": "2027-01-01T17:58:44+00:00",
       "edited": false,
       "permalink": "https://t.me/mizangorup/71089"
@@ -72,8 +543,8 @@
     {
       "id": "mizangorup/71088",
       "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LOP0rnLiOWlm5sA1hjsyZnmzDgt-tmJuLvqds4pbLU9SITBgh1yRLCaR62TrpGb6AjuypJUr-j7B0Y5hb6d8V8M2vPbntK_aToPJ-QsjkkNXkoqznByl9MpD5xVklmMasM-_zUpcGZSDmu9oIkFRLikOfUX7oOrQr9GWo_a79wb-EZozqSTIyWlLlmzq1IK0VxvsN7eKzzkhtgZht2lMDebLyVSQGydzTAxrDsp4H0SAfonKXDaOFdbSBm7CG_PFWmc_j9YP8keWTQsFN11hYlxQnvUFfImthzyr3UU9PeSyQqDgZVRfeNvvuqJfHfRq7KO7OH_Eh-xC5FF396R70g.jpg",
-      "author_photo_path": "channels/mizangorup/media/0e7fa36d1507b71d10456578.jpg",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
       "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> <b>سیلاب گسترده در شرق هرمزگان؛ روستای زهوکی میناب زیر آب رفت و نگرانی‌ها از تداوم بارندگی و گسترش خسارات تشدید شد</b><br><br>بارش‌های شدید و رگباری در شرق استان هرمزگان، به‌ویژه شهرستان میناب، موجب جاری شدن سیلاب گسترده و وارد آمدن خسارات سنگین به منازل، خودروها و اموال شهروندان شده است. در روستای زهوکی، جریان شدید سیلاب خودروهای شهروندان را با خود برده و مناطق مسکونی را زیر آب فرو برده است. در همین حال، ادامه فعالیت سامانه بارشی و احتمال تداوم بارندگی‌های شدید در ساعات آینده، نگرانی‌ها از گسترش سیلاب و افزایش خسارات در مناطق شرقی هرمزگان را تشدید کرده است.<br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
       "plain_text": "🔴 سیلاب گسترده در شرق هرمزگان؛ روستای زهوکی میناب زیر آب رفت و نگرانی‌ها از تداوم بارندگی و گسترش خسارات تشدید شد بارش‌های شدید و رگباری در شرق استان هرمزگان، به‌ویژه شهرستان میناب، موجب جاری شدن سیلاب گسترده و وارد آمدن خسارات سنگین به منازل، خودروها و اموال شهروندان شده است. در روستای زهوکی، جریان شدید سیلاب خودروهای شهروندان را با خود برده و مناطق مسکونی را زیر آب فرو برده است. در همین حال، ادامه فعالیت سامانه بارشی و احتمال تداوم بارندگی‌های شدید در ساعات آینده، نگرانی‌ها از گسترش سیلاب و افزایش خسارات در مناطق شرقی هرمزگان را تشدید کرده است. @mizangorup",
       "media": [
@@ -90,34 +561,34 @@
       "reactions": [
         {
           "emoji": "💔",
-          "count": "253"
-        },
-        {
-          "emoji": "😢",
-          "count": "35"
+          "count": "345"
         },
         {
           "emoji": "❤",
-          "count": "31"
+          "count": "47"
+        },
+        {
+          "emoji": "😢",
+          "count": "42"
         },
         {
           "emoji": "👍",
+          "count": "6"
+        },
+        {
+          "emoji": "👌",
           "count": "4"
+        },
+        {
+          "emoji": "😍",
+          "count": "3"
         },
         {
           "emoji": "🔥",
           "count": "2"
-        },
-        {
-          "emoji": "👌",
-          "count": "1"
-        },
-        {
-          "emoji": "😍",
-          "count": "1"
         }
       ],
-      "views_label": "31.6K",
+      "views_label": "56.7K",
       "posted_at": "2027-01-01T12:25:58+00:00",
       "edited": false,
       "permalink": "https://t.me/mizangorup/71088"
@@ -125,8 +596,8 @@
     {
       "id": "mizangorup/71087",
       "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LOP0rnLiOWlm5sA1hjsyZnmzDgt-tmJuLvqds4pbLU9SITBgh1yRLCaR62TrpGb6AjuypJUr-j7B0Y5hb6d8V8M2vPbntK_aToPJ-QsjkkNXkoqznByl9MpD5xVklmMasM-_zUpcGZSDmu9oIkFRLikOfUX7oOrQr9GWo_a79wb-EZozqSTIyWlLlmzq1IK0VxvsN7eKzzkhtgZht2lMDebLyVSQGydzTAxrDsp4H0SAfonKXDaOFdbSBm7CG_PFWmc_j9YP8keWTQsFN11hYlxQnvUFfImthzyr3UU9PeSyQqDgZVRfeNvvuqJfHfRq7KO7OH_Eh-xC5FF396R70g.jpg",
-      "author_photo_path": "channels/mizangorup/media/0e7fa36d1507b71d10456578.jpg",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
       "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i><b> بوشهر - تداوم بحران سوخت؛ کمبود گازوئیل و گرفتاری رانندگان پس از روزها کار و دوری از خانواده در صف‌های طولانی</b><br><br>بر اساس گزارش‌ها؛ بحران کمبود گازوئیل در کشور هر روز ابعاد گسترده‌تری پیدا می‌کند و شرایط بدتر از روز قبل می‌شود و رانندگان همچنان گرفتار صف‌های طولانی و بلاتکلیفی هستند.<br><br>امروز جمعه است؛ روزی که رانندگان باید پس از روزها کار و دوری از خانواده، ساعاتی را در کنار عزیزانشان سپری کنند، اما مجبورند تعطیلی خود را در صف‌های طولانی گازوئیل بگذرانند تا شاید بتوانند سوخت موردنیازشان را برای روز کاری بعد تأمین کنند.<br><br>اینجا بوشهر است؛ رانندگانی که از ساعت ۷ صبح در انتظار تأمین سوخت هستند و ساعت‌ها در صف ایستاده‌اند. حتی خودروهایی که متعلق به شرکت‌های فعال در حوزه نفت و سوخت هستند نیز با مشکل تأمین گازوئیل مواجه‌اند!<br><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
       "plain_text": "🔴 بوشهر - تداوم بحران سوخت؛ کمبود گازوئیل و گرفتاری رانندگان پس از روزها کار و دوری از خانواده در صف‌های طولانی بر اساس گزارش‌ها؛ بحران کمبود گازوئیل در کشور هر روز ابعاد گسترده‌تری پیدا می‌کند و شرایط بدتر از روز قبل می‌شود و رانندگان همچنان گرفتار صف‌های طولانی و بلاتکلیفی هستند. امروز جمعه است؛ روزی که رانندگان باید پس از روزها کار و دوری از خانواده، ساعاتی را در کنار عزیزانشان سپری کنند، اما مجبورند تعطیلی خود را در صف‌های طولانی گازوئیل بگذرانند تا شاید بتوانند سوخت موردنیازشان را برای روز کاری بعد تأمین کنند. اینجا بوشهر است؛ رانندگانی که از ساعت ۷ صبح در انتظار تأمین سوخت هستند و ساعت‌ها در صف ایستاده‌اند. حتی خودروهایی که متعلق به شرکت‌های فعال در حوزه نفت و سوخت هستند نیز با مشکل تأمین گازوئیل مواجه‌اند! @mizangorup",
       "media": [
@@ -143,26 +614,26 @@
       "reactions": [
         {
           "emoji": "❤",
-          "count": "126"
+          "count": "169"
         },
         {
           "emoji": "💔",
-          "count": "56"
+          "count": "77"
         },
         {
           "emoji": "🔥",
-          "count": "9"
+          "count": "11"
         },
         {
           "emoji": "👍",
-          "count": "5"
+          "count": "8"
         },
         {
           "emoji": "😍",
-          "count": "5"
+          "count": "6"
         }
       ],
-      "views_label": "31.5K",
+      "views_label": "51.8K",
       "posted_at": "2027-01-01T12:21:42+00:00",
       "edited": false,
       "permalink": "https://t.me/mizangorup/71087"
@@ -170,8 +641,8 @@
     {
       "id": "mizangorup/71086",
       "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LOP0rnLiOWlm5sA1hjsyZnmzDgt-tmJuLvqds4pbLU9SITBgh1yRLCaR62TrpGb6AjuypJUr-j7B0Y5hb6d8V8M2vPbntK_aToPJ-QsjkkNXkoqznByl9MpD5xVklmMasM-_zUpcGZSDmu9oIkFRLikOfUX7oOrQr9GWo_a79wb-EZozqSTIyWlLlmzq1IK0VxvsN7eKzzkhtgZht2lMDebLyVSQGydzTAxrDsp4H0SAfonKXDaOFdbSBm7CG_PFWmc_j9YP8keWTQsFN11hYlxQnvUFfImthzyr3UU9PeSyQqDgZVRfeNvvuqJfHfRq7KO7OH_Eh-xC5FF396R70g.jpg",
-      "author_photo_path": "channels/mizangorup/media/0e7fa36d1507b71d10456578.jpg",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
       "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> <b>از رؤیای صدور انقلاب تا التماس برای واردات گاز! </b><br><br>پزشکیان در چند جمله، تصویری از وضعیت روابط منطقه‌ای رژیم جمهوری اسلامی ارائه می‌دهد: نه راهی در آسمان، نه مسیری در دریا و نه حتی گازی برای خرید؛ خلاصه اینکه همه‌چیز بسته است، جز تریبون سخنرانی!<br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
       "plain_text": "🔴 از رؤیای صدور انقلاب تا التماس برای واردات گاز! پزشکیان در چند جمله، تصویری از وضعیت روابط منطقه‌ای رژیم جمهوری اسلامی ارائه می‌دهد: نه راهی در آسمان، نه مسیری در دریا و نه حتی گازی برای خرید؛ خلاصه اینکه همه‌چیز بسته است، جز تریبون سخنرانی! @mizangorup",
       "media": [
@@ -188,18 +659,22 @@
       "reactions": [
         {
           "emoji": "👍",
-          "count": "283"
+          "count": "370"
         },
         {
           "emoji": "👌",
-          "count": "29"
+          "count": "37"
         },
         {
           "emoji": "❤",
-          "count": "12"
+          "count": "14"
         },
         {
           "emoji": "💔",
+          "count": "8"
+        },
+        {
+          "emoji": "😍",
           "count": "7"
         },
         {
@@ -207,15 +682,11 @@
           "count": "3"
         },
         {
-          "emoji": "😍",
-          "count": "3"
-        },
-        {
           "emoji": "🫡",
-          "count": "1"
+          "count": "2"
         }
       ],
-      "views_label": "29.5K",
+      "views_label": "47.5K",
       "posted_at": "2027-01-01T12:20:59+00:00",
       "edited": false,
       "permalink": "https://t.me/mizangorup/71086"
@@ -223,38 +694,46 @@
     {
       "id": "mizangorup/71085",
       "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LOP0rnLiOWlm5sA1hjsyZnmzDgt-tmJuLvqds4pbLU9SITBgh1yRLCaR62TrpGb6AjuypJUr-j7B0Y5hb6d8V8M2vPbntK_aToPJ-QsjkkNXkoqznByl9MpD5xVklmMasM-_zUpcGZSDmu9oIkFRLikOfUX7oOrQr9GWo_a79wb-EZozqSTIyWlLlmzq1IK0VxvsN7eKzzkhtgZht2lMDebLyVSQGydzTAxrDsp4H0SAfonKXDaOFdbSBm7CG_PFWmc_j9YP8keWTQsFN11hYlxQnvUFfImthzyr3UU9PeSyQqDgZVRfeNvvuqJfHfRq7KO7OH_Eh-xC5FF396R70g.jpg",
-      "author_photo_path": "channels/mizangorup/media/0e7fa36d1507b71d10456578.jpg",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
       "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>سران کشورهای عربستان، ترکیه، پاکستان،قطر و مصر هفته دیگه دارن میان ایران<br><br>آخرین باری که اومدن ایران رو راضی به توافق کنن، نتیجه‌ای نداشت، این سری هم بعیده نتیجه‌ای داشته باشه <br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
       "plain_text": "🔴سران کشورهای عربستان، ترکیه، پاکستان،قطر و مصر هفته دیگه دارن میان ایران آخرین باری که اومدن ایران رو راضی به توافق کنن، نتیجه‌ای نداشت، این سری هم بعیده نتیجه‌ای داشته باشه @mizangorup",
       "media": [],
       "reactions": [
         {
           "emoji": "👍",
-          "count": "301"
-        },
-        {
-          "emoji": "👌",
-          "count": "15"
+          "count": "392"
         },
         {
           "emoji": "🔥",
-          "count": "14"
+          "count": "20"
+        },
+        {
+          "emoji": "👌",
+          "count": "18"
         },
         {
           "emoji": "❤",
-          "count": "12"
+          "count": "17"
+        },
+        {
+          "emoji": "🙏",
+          "count": "3"
+        },
+        {
+          "emoji": "🍾",
+          "count": "3"
         },
         {
           "emoji": "🫡",
           "count": "3"
         },
         {
-          "emoji": "🙏",
-          "count": "2"
+          "emoji": "😍",
+          "count": "1"
         }
       ],
-      "views_label": "30.5K",
+      "views_label": "46.9K",
       "posted_at": "2027-01-01T12:12:44+00:00",
       "edited": false,
       "permalink": "https://t.me/mizangorup/71085"
@@ -262,34 +741,34 @@
     {
       "id": "mizangorup/71084",
       "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LOP0rnLiOWlm5sA1hjsyZnmzDgt-tmJuLvqds4pbLU9SITBgh1yRLCaR62TrpGb6AjuypJUr-j7B0Y5hb6d8V8M2vPbntK_aToPJ-QsjkkNXkoqznByl9MpD5xVklmMasM-_zUpcGZSDmu9oIkFRLikOfUX7oOrQr9GWo_a79wb-EZozqSTIyWlLlmzq1IK0VxvsN7eKzzkhtgZht2lMDebLyVSQGydzTAxrDsp4H0SAfonKXDaOFdbSBm7CG_PFWmc_j9YP8keWTQsFN11hYlxQnvUFfImthzyr3UU9PeSyQqDgZVRfeNvvuqJfHfRq7KO7OH_Eh-xC5FF396R70g.jpg",
-      "author_photo_path": "channels/mizangorup/media/0e7fa36d1507b71d10456578.jpg",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
       "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> بندرعباس حوالی ساعت ۱۲:۳۰ صدای انفجار شدید اطراف پایگاه هوایی<br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
       "plain_text": "🔴 بندرعباس حوالی ساعت ۱۲:۳۰ صدای انفجار شدید اطراف پایگاه هوایی @mizangorup",
       "media": [],
       "reactions": [
         {
           "emoji": "👍",
-          "count": "295"
+          "count": "338"
         },
         {
           "emoji": "🔥",
-          "count": "52"
+          "count": "57"
         },
         {
           "emoji": "❤",
-          "count": "11"
+          "count": "16"
         },
         {
           "emoji": "😍",
-          "count": "6"
-        },
-        {
-          "emoji": "😢",
-          "count": "2"
+          "count": "7"
         },
         {
           "emoji": "💔",
+          "count": "3"
+        },
+        {
+          "emoji": "😢",
           "count": "2"
         },
         {
@@ -301,7 +780,7 @@
           "count": "1"
         }
       ],
-      "views_label": "36.2K",
+      "views_label": "50K",
       "posted_at": "2027-01-01T10:26:31+00:00",
       "edited": false,
       "permalink": "https://t.me/mizangorup/71084"
@@ -309,23 +788,23 @@
     {
       "id": "mizangorup/71083",
       "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LOP0rnLiOWlm5sA1hjsyZnmzDgt-tmJuLvqds4pbLU9SITBgh1yRLCaR62TrpGb6AjuypJUr-j7B0Y5hb6d8V8M2vPbntK_aToPJ-QsjkkNXkoqznByl9MpD5xVklmMasM-_zUpcGZSDmu9oIkFRLikOfUX7oOrQr9GWo_a79wb-EZozqSTIyWlLlmzq1IK0VxvsN7eKzzkhtgZht2lMDebLyVSQGydzTAxrDsp4H0SAfonKXDaOFdbSBm7CG_PFWmc_j9YP8keWTQsFN11hYlxQnvUFfImthzyr3UU9PeSyQqDgZVRfeNvvuqJfHfRq7KO7OH_Eh-xC5FF396R70g.jpg",
-      "author_photo_path": "channels/mizangorup/media/0e7fa36d1507b71d10456578.jpg",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
       "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> <a href=\"?q=%23%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4_%D8%B4%D9%85%D8%A7\">#گزارش_شما</a> <br><br><br>از دیشب تقریبا تمام VPN ها قطع شده <br><br>اینترنت در حال قطع شدن هست صدامون باشید <br><br><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
       "plain_text": "🔴 #گزارش_شما از دیشب تقریبا تمام VPN ها قطع شده اینترنت در حال قطع شدن هست صدامون باشید @mizangorup",
       "media": [],
       "reactions": [
         {
           "emoji": "👍",
-          "count": "641"
+          "count": "725"
         },
         {
           "emoji": "😢",
-          "count": "79"
+          "count": "89"
         },
         {
           "emoji": "❤",
-          "count": "27"
+          "count": "33"
         },
         {
           "emoji": "🔥",
@@ -333,7 +812,7 @@
         },
         {
           "emoji": "🕊",
-          "count": "4"
+          "count": "6"
         },
         {
           "emoji": "😍",
@@ -345,10 +824,10 @@
         },
         {
           "emoji": "🫡",
-          "count": "2"
+          "count": "3"
         }
       ],
-      "views_label": "38.1K",
+      "views_label": "52.3K",
       "posted_at": "2027-01-01T10:12:03+00:00",
       "edited": false,
       "permalink": "https://t.me/mizangorup/71083"
@@ -356,8 +835,8 @@
     {
       "id": "mizangorup/71082",
       "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LOP0rnLiOWlm5sA1hjsyZnmzDgt-tmJuLvqds4pbLU9SITBgh1yRLCaR62TrpGb6AjuypJUr-j7B0Y5hb6d8V8M2vPbntK_aToPJ-QsjkkNXkoqznByl9MpD5xVklmMasM-_zUpcGZSDmu9oIkFRLikOfUX7oOrQr9GWo_a79wb-EZozqSTIyWlLlmzq1IK0VxvsN7eKzzkhtgZht2lMDebLyVSQGydzTAxrDsp4H0SAfonKXDaOFdbSBm7CG_PFWmc_j9YP8keWTQsFN11hYlxQnvUFfImthzyr3UU9PeSyQqDgZVRfeNvvuqJfHfRq7KO7OH_Eh-xC5FF396R70g.jpg",
-      "author_photo_path": "channels/mizangorup/media/0e7fa36d1507b71d10456578.jpg",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
       "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>تحرکات نظامی <a href=\"?q=%23%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7\">#آمریکا</a> در دیه‌گو گارسیا افزایش یافت/ رفت‌وآمد گسترده هواپیماهای ترابری سنگین<br><br>دیه‌گو گارسیا، جزیره‌ای کوچک در اقیانوس هند، یکی از مراکز اصلی پشتیبانی لجستیکی و تأمین تدارکات مورد نیاز عملیات دریایی و نظامی آمریکا در منطقه به‌شمار می‌رود.<br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
       "plain_text": "🔴تحرکات نظامی #آمریکا در دیه‌گو گارسیا افزایش یافت/ رفت‌وآمد گسترده هواپیماهای ترابری سنگین دیه‌گو گارسیا، جزیره‌ای کوچک در اقیانوس هند، یکی از مراکز اصلی پشتیبانی لجستیکی و تأمین تدارکات مورد نیاز عملیات دریایی و نظامی آمریکا در منطقه به‌شمار می‌رود. @mizangorup",
       "media": [
@@ -374,26 +853,26 @@
       "reactions": [
         {
           "emoji": "🔥",
-          "count": "342"
+          "count": "384"
         },
         {
           "emoji": "❤",
-          "count": "41"
+          "count": "49"
         },
         {
           "emoji": "👏",
-          "count": "23"
+          "count": "24"
         },
         {
           "emoji": "👍",
-          "count": "14"
+          "count": "16"
         },
         {
           "emoji": "👌",
-          "count": "4"
+          "count": "5"
         }
       ],
-      "views_label": "42.8K",
+      "views_label": "54.4K",
       "posted_at": "2027-01-01T07:37:09+00:00",
       "edited": false,
       "permalink": "https://t.me/mizangorup/71082"
@@ -401,27 +880,27 @@
     {
       "id": "mizangorup/71081",
       "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LOP0rnLiOWlm5sA1hjsyZnmzDgt-tmJuLvqds4pbLU9SITBgh1yRLCaR62TrpGb6AjuypJUr-j7B0Y5hb6d8V8M2vPbntK_aToPJ-QsjkkNXkoqznByl9MpD5xVklmMasM-_zUpcGZSDmu9oIkFRLikOfUX7oOrQr9GWo_a79wb-EZozqSTIyWlLlmzq1IK0VxvsN7eKzzkhtgZht2lMDebLyVSQGydzTAxrDsp4H0SAfonKXDaOFdbSBm7CG_PFWmc_j9YP8keWTQsFN11hYlxQnvUFfImthzyr3UU9PeSyQqDgZVRfeNvvuqJfHfRq7KO7OH_Eh-xC5FF396R70g.jpg",
-      "author_photo_path": "channels/mizangorup/media/0e7fa36d1507b71d10456578.jpg",
+      "author_photo_url": "https://cdn4.telesco.pe/file/JOvppEzkCMkDIw6-cxmj1zZN6uoFUfEPfnBK5z0J9Bl78QOxbCMYLkW_K-9lOjn2STf3W_45rhWICIfNqpxl5bgKKG5sd8rqprHaDtmiEMHcVWcQ26KKSMfPqiR04Bbao_i22FED6fjo-ewPvQW9rGh9moa7V1Q93JQOw3pkmsSo7ZI98h6aJ--rifYFWpuo6cIv8jg8E7peqic-xI7yMO1-Ju3kbULhLQ-i5MjHpiWvmYHVUOKb23a9Nl9rZnYVVeicdAPCpE-WsmJsS8rJ7K91VcbeG83vGsCd_wuvI5iUSTCG8-ziJx4efbR1BZzn9kYwYAk8bNk1m5pP8Ti6sQ.jpg",
+      "author_photo_path": "channels/mizangorup/media/c9e8bfe842818014cde4d32b.jpg",
       "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> <b>فوری: طبق گزارشات شما اینترنت در بسیاری از شهر ها ضعیف و حتی قطع شده!</b><br><br><blockquote>تقریبا تمام پروکسیا از کار افتادن و مردم در حال حاضر به سختی متصل میشن!</blockquote><br><br><br> نکات امنیتی که باید بشون توجه کنید :<br>به هیچ عنوان هر فیلترشکنی رو نصب نکنید بدافزار های زیادی در قالب فیلتر شکن ارائه شده ،امکان هک گوشی ،سرقت اطلاعات،و لو رفتن موقعیت مکانیتون و IPگوشیتون وجود داره.<br>فیلترشکن های رایگان باگ امنیتی زیاد دارند،مراقب باشید.<br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
       "plain_text": "🔴 فوری: طبق گزارشات شما اینترنت در بسیاری از شهر ها ضعیف و حتی قطع شده! تقریبا تمام پروکسیا از کار افتادن و مردم در حال حاضر به سختی متصل میشن! نکات امنیتی که باید بشون توجه کنید : به هیچ عنوان هر فیلترشکنی رو نصب نکنید بدافزار های زیادی در قالب فیلتر شکن ارائه شده ،امکان هک گوشی ،سرقت اطلاعات،و لو رفتن موقعیت مکانیتون و IPگوشیتون وجود داره. فیلترشکن های رایگان باگ امنیتی زیاد دارند،مراقب باشید. @mizangorup",
       "media": [],
       "reactions": [
         {
           "emoji": "👍",
-          "count": "847"
+          "count": "874"
         },
         {
           "emoji": "❤",
-          "count": "53"
+          "count": "56"
         },
         {
           "emoji": "💔",
-          "count": "34"
+          "count": "35"
         },
         {
           "emoji": "👌",
-          "count": "15"
+          "count": "17"
         },
         {
           "emoji": "🎉",
@@ -432,7 +911,7 @@
           "count": "1"
         }
       ],
-      "views_label": "55.7K",
+      "views_label": "61.9K",
       "posted_at": "2026-12-31T18:00:32+00:00",
       "edited": false,
       "permalink": "https://t.me/mizangorup/71081"
@@ -4753,536 +5232,6 @@
       "posted_at": "2026-12-19T15:26:35+00:00",
       "edited": false,
       "permalink": "https://t.me/mizangorup/70996"
-    },
-    {
-      "id": "mizangorup/70995",
-      "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/N5rQFG1A734SuTnaBrzDW4nzCpGCkfYcT4UJMn0_Vfc8Q0r_8lMJkg00n9MIMYtuOgpccFyNbtBWrJnDELgPevvFk0pan6MBr-ZLVusOYpnnwgJh40TrHTKuq2Zl9rkwQWFiUAih5zR6WC13vvXsJ_nuIWsXgMGyPgHC_B-TJbpveiaZbNQxLhctzQf5Ul1CQn2Z5kpH7i_aJ7wdLxNEdHV361s-h7P31I8ads_lKBH-OYoCej1onjW6nhzPjCvMCXVUv5kxlD0WjGLmZX7g-asBif9bCRd3XQWZLI_3QO-BTFU3OUXC3pv4OfkLCTp9KzrvLzMOuoEBby8uRPfzcQ.jpg",
-      "author_photo_path": "channels/mizangorup/media/f0c2cbe15f1eb4ce0948362b.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i><b> قضاوت با شما - شکاف اقلیت رانت‌خوارو اکثریت محروم<br></b><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
-      "plain_text": "🔴 قضاوت با شما - شکاف اقلیت رانت‌خوارو اکثریت محروم @mizangorup",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/mizangorup/70995",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/UF9RilwZqgV60VHou_M0palytrWc7-Bf6PdmDMEx7Kpod4UWC2AUdJr0ZacgXb8hvABKq7L8vLcypqoO0r7cZbctwfcO17pFHlQzz4zapElVeI25-w1sxsgCeCwiYnNmloC6fwmjGkxEWp6UXkB9otNE3I1tmSoanL2MSSZIYz--wip-Zib6o8H4G-sX7ESE-Y8kxKLgoJhu_MQoOgkpNJdDj3hmJibEm85x2nO5J9TxbToTkhIh-aboxpXeXDvh5Hry169xQOEGj6w7-6N6cLX4huHR12_HYFb9MG7ibQQEmtmEB4WquG3NYvwIHQs1sUtCg4zk_3vJLzKn-wrtKw",
-          "thumbnail_path": "channels/mizangorup/media/5d86798efb76270e05f0eb84.jpg",
-          "duration_label": "0:58",
-          "aspect_ratio": 1
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "👍",
-          "count": "457"
-        },
-        {
-          "emoji": "💔",
-          "count": "55"
-        },
-        {
-          "emoji": "❤",
-          "count": "15"
-        },
-        {
-          "emoji": "🔥",
-          "count": "9"
-        },
-        {
-          "emoji": "👌",
-          "count": "4"
-        },
-        {
-          "emoji": "😢",
-          "count": "2"
-        },
-        {
-          "emoji": "😍",
-          "count": "1"
-        }
-      ],
-      "views_label": "44K",
-      "posted_at": "2026-12-19T15:26:09+00:00",
-      "edited": false,
-      "permalink": "https://t.me/mizangorup/70995"
-    },
-    {
-      "id": "mizangorup/70994",
-      "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LBcuNQXKBePmVRv1rsn6QbNUp89bZmzCSyyV7jPFvJW45GtjzIb6bx_7ku7yOaRF2_WdnEKxkk7o39pxrHC4g7hsnwPrddxz7lKe10A4yYuZodpdfzT0kbuM1qx24VoHkyINWqvKjoxaXH26g0TSl9UKb7dizizW_e-gFbIsjLCnQ6CMouwJQME4ymurPSMhZqGFAXRLneWyhce5tdfqr58Z79_kzPhJTViQRFCj5VoI87wK7ovmPcLPvv2Wt6e_ZGcTa-bdM8lyJAZ-tKkadhCmsnIuhjMLGoyLAS2fC5XbKFWZzD1h7RW5Zxtz0R8nR9MevGcvIWEU9kX_mkHSvQ.jpg",
-      "author_photo_path": "channels/mizangorup/media/a0bc7fd1c438463e2c163a7d.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>خبر دادند که شرکت ژاپنی تجهیزات پزشکی الیمپوس بعد از ۳۵ سال فعالیت در ایران با بازار ایران خداحافظی کرد<br><br>یه سری اومدن کامنت گذاشتن به جهنم برن خودمون بهترشو میسازیم<br>به خدا ای‌کاش میتونستیم مثل شما احمق باشیم سرمونو مثل کبک کنیم زیر برف دور و برمونو نبینیم حداقل راحت زندگی می‌کردیم<br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
-      "plain_text": "🔴خبر دادند که شرکت ژاپنی تجهیزات پزشکی الیمپوس بعد از ۳۵ سال فعالیت در ایران با بازار ایران خداحافظی کرد یه سری اومدن کامنت گذاشتن به جهنم برن خودمون بهترشو میسازیم به خدا ای‌کاش میتونستیم مثل شما احمق باشیم سرمونو مثل کبک کنیم زیر برف دور و برمونو نبینیم حداقل راحت زندگی می‌کردیم @mizangorup",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/mizangorup/70994",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/K4CJR0ZTsSsv5iLbbxjCkqGhMtsMxTqGw6Yqe6UfYsClgPxv01rpNeCuVaVrplQ6fojWN8f7Nk5C-tZwkFKCJCKlD_OLuwIJm4YfvFtysaFjprHoAW0EWktc8XGDcTv62EmNXLYDnge3RmmDs7boRGWoV_0oNIbrErvcwolun0i_UX7zrfjvt0DpR8RGtJ_u3d7WlYuaLAedLPu017gm4hQuO9OVY1bQFr9WIHkdsIo-CkvU7W0fnlIfPAS_NNTtWNMktyEDEFrIPYL8YNiBf1QmhA6BkQ1gONlInEXvW5CcmVC5gAa5cwuZWIAd1EvvPEeto2MjrtvEVOO1vSsSpg.jpg",
-          "thumbnail_path": "channels/mizangorup/media/e25944d6afd78013c92e7306.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.7612499999999979
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "💔",
-          "count": "852"
-        },
-        {
-          "emoji": "👌",
-          "count": "106"
-        },
-        {
-          "emoji": "❤",
-          "count": "38"
-        },
-        {
-          "emoji": "😢",
-          "count": "25"
-        },
-        {
-          "emoji": "👍",
-          "count": "6"
-        },
-        {
-          "emoji": "🔥",
-          "count": "2"
-        }
-      ],
-      "views_label": "41.4K",
-      "posted_at": "2026-12-19T15:23:52+00:00",
-      "edited": false,
-      "permalink": "https://t.me/mizangorup/70994"
-    },
-    {
-      "id": "mizangorup/70993",
-      "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LBcuNQXKBePmVRv1rsn6QbNUp89bZmzCSyyV7jPFvJW45GtjzIb6bx_7ku7yOaRF2_WdnEKxkk7o39pxrHC4g7hsnwPrddxz7lKe10A4yYuZodpdfzT0kbuM1qx24VoHkyINWqvKjoxaXH26g0TSl9UKb7dizizW_e-gFbIsjLCnQ6CMouwJQME4ymurPSMhZqGFAXRLneWyhce5tdfqr58Z79_kzPhJTViQRFCj5VoI87wK7ovmPcLPvv2Wt6e_ZGcTa-bdM8lyJAZ-tKkadhCmsnIuhjMLGoyLAS2fC5XbKFWZzD1h7RW5Zxtz0R8nR9MevGcvIWEU9kX_mkHSvQ.jpg",
-      "author_photo_path": "channels/mizangorup/media/a0bc7fd1c438463e2c163a7d.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>ظرف فقط دو شب، انقدر کشته بودن که هیچکس باورش نمیشد عکس و فیلما واقعی باشه...<br><br><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
-      "plain_text": "🔴ظرف فقط دو شب، انقدر کشته بودن که هیچکس باورش نمیشد عکس و فیلما واقعی باشه... @mizangorup",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/mizangorup/70993",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/BWSDmbUqG9I6zqiOOZvyUvTrWCIfcSX2w4Hc-nss2yWgn2m-AC8U964t1iKBMF7IcBBnn5KhJo17agbUfas4pa48-Uu3D-qo8vkuHflyq7ONPz83YQ96zzOUIw5OPfZ2xy3xbKO1Gxal0PnLPB1RO38TuELJkPp8rM4oL5skEZAJegR6DyCd2mDqlctBiDXoQhzLYgxTRnVIOnx-qiLSxPpcjJYHS-lD2BggRxXXDBopl0-VdHl-GBgLPz7o5x_CGbsGHHXJ17_K1e--txohjRWrzANPUVpEO-2GrjjXxNy25PqvQd4jRjdCVE9PKHMeruXtmUrZmRgKvr-DPLmJgA.jpg",
-          "thumbnail_path": "channels/mizangorup/media/af4162df2115c5d7b6bf1be2.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.3769363166953528
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "💔",
-          "count": "1.66K"
-        },
-        {
-          "emoji": "😢",
-          "count": "191"
-        },
-        {
-          "emoji": "❤",
-          "count": "16"
-        },
-        {
-          "emoji": "🔥",
-          "count": "7"
-        },
-        {
-          "emoji": "🕊",
-          "count": "5"
-        },
-        {
-          "emoji": "👌",
-          "count": "3"
-        },
-        {
-          "emoji": "🍾",
-          "count": "3"
-        },
-        {
-          "emoji": "🙏",
-          "count": "1"
-        },
-        {
-          "emoji": "😍",
-          "count": "1"
-        }
-      ],
-      "views_label": "37.5K",
-      "posted_at": "2026-12-19T15:22:38+00:00",
-      "edited": false,
-      "permalink": "https://t.me/mizangorup/70993"
-    },
-    {
-      "id": "mizangorup/70992",
-      "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LBcuNQXKBePmVRv1rsn6QbNUp89bZmzCSyyV7jPFvJW45GtjzIb6bx_7ku7yOaRF2_WdnEKxkk7o39pxrHC4g7hsnwPrddxz7lKe10A4yYuZodpdfzT0kbuM1qx24VoHkyINWqvKjoxaXH26g0TSl9UKb7dizizW_e-gFbIsjLCnQ6CMouwJQME4ymurPSMhZqGFAXRLneWyhce5tdfqr58Z79_kzPhJTViQRFCj5VoI87wK7ovmPcLPvv2Wt6e_ZGcTa-bdM8lyJAZ-tKkadhCmsnIuhjMLGoyLAS2fC5XbKFWZzD1h7RW5Zxtz0R8nR9MevGcvIWEU9kX_mkHSvQ.jpg",
-      "author_photo_path": "channels/mizangorup/media/a0bc7fd1c438463e2c163a7d.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>نیویورک تایمز:<br>بزرگ‌ترین فروش بمب سنگر شکن در تاریخ آمریکا به اسرائیل،<br>آمریکا به کنگره اعلام کرد که قصد فروش 40 هزار بمب که هر کدام دو هزار پوند وزن دارند به اسرائیل را دارد،<br>این بسته همچنین شامل 20 هزار کلاهک سنگرشکن است.<br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
-      "plain_text": "🔴نیویورک تایمز: بزرگ‌ترین فروش بمب سنگر شکن در تاریخ آمریکا به اسرائیل، آمریکا به کنگره اعلام کرد که قصد فروش 40 هزار بمب که هر کدام دو هزار پوند وزن دارند به اسرائیل را دارد، این بسته همچنین شامل 20 هزار کلاهک سنگرشکن است. @mizangorup",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🔥",
-          "count": "694"
-        },
-        {
-          "emoji": "👏",
-          "count": "144"
-        },
-        {
-          "emoji": "❤",
-          "count": "28"
-        },
-        {
-          "emoji": "😢",
-          "count": "24"
-        },
-        {
-          "emoji": "👍",
-          "count": "13"
-        },
-        {
-          "emoji": "😍",
-          "count": "10"
-        },
-        {
-          "emoji": "🎉",
-          "count": "6"
-        },
-        {
-          "emoji": "🕊",
-          "count": "3"
-        },
-        {
-          "emoji": "👌",
-          "count": "2"
-        },
-        {
-          "emoji": "🫡",
-          "count": "1"
-        }
-      ],
-      "views_label": "40.8K",
-      "posted_at": "2026-12-19T08:24:01+00:00",
-      "edited": false,
-      "permalink": "https://t.me/mizangorup/70992"
-    },
-    {
-      "id": "mizangorup/70991",
-      "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LBcuNQXKBePmVRv1rsn6QbNUp89bZmzCSyyV7jPFvJW45GtjzIb6bx_7ku7yOaRF2_WdnEKxkk7o39pxrHC4g7hsnwPrddxz7lKe10A4yYuZodpdfzT0kbuM1qx24VoHkyINWqvKjoxaXH26g0TSl9UKb7dizizW_e-gFbIsjLCnQ6CMouwJQME4ymurPSMhZqGFAXRLneWyhce5tdfqr58Z79_kzPhJTViQRFCj5VoI87wK7ovmPcLPvv2Wt6e_ZGcTa-bdM8lyJAZ-tKkadhCmsnIuhjMLGoyLAS2fC5XbKFWZzD1h7RW5Zxtz0R8nR9MevGcvIWEU9kX_mkHSvQ.jpg",
-      "author_photo_path": "channels/mizangorup/media/a0bc7fd1c438463e2c163a7d.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i> وزارت خارجه آمریکا به زبان فارسی:<br>عارف، معاون اول رئیس‌جمهور، مدعی است که رژیم ایران را به یک قدرت جهانی در حوزه «ابر هوش مصنوعی» (SI) تبدیل خواهد کرد و بودجه‌های کلانی را به بخش دفاعی سرازیر می‌کند. <br><br>در همین حال، مردم عادی ایران با کمبود نان و گاز و تورم لجام‌گسیخته دست‌وپنجه نرم می‌کنند. <br><br>اولویت‌های رژیم کاملاً روشن است و مردم ایران در میان آن‌ها جایی ندارند.<br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
-      "plain_text": "🔴 وزارت خارجه آمریکا به زبان فارسی: عارف، معاون اول رئیس‌جمهور، مدعی است که رژیم ایران را به یک قدرت جهانی در حوزه «ابر هوش مصنوعی» (SI) تبدیل خواهد کرد و بودجه‌های کلانی را به بخش دفاعی سرازیر می‌کند. در همین حال، مردم عادی ایران با کمبود نان و گاز و تورم لجام‌گسیخته دست‌وپنجه نرم می‌کنند. اولویت‌های رژیم کاملاً روشن است و مردم ایران در میان آن‌ها جایی ندارند. @mizangorup",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "👍",
-          "count": "762"
-        },
-        {
-          "emoji": "🔥",
-          "count": "30"
-        },
-        {
-          "emoji": "💔",
-          "count": "23"
-        },
-        {
-          "emoji": "❤",
-          "count": "22"
-        },
-        {
-          "emoji": "👏",
-          "count": "6"
-        },
-        {
-          "emoji": "👌",
-          "count": "4"
-        }
-      ],
-      "views_label": "40.7K",
-      "posted_at": "2026-12-19T08:15:16+00:00",
-      "edited": false,
-      "permalink": "https://t.me/mizangorup/70991"
-    },
-    {
-      "id": "mizangorup/70990",
-      "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LBcuNQXKBePmVRv1rsn6QbNUp89bZmzCSyyV7jPFvJW45GtjzIb6bx_7ku7yOaRF2_WdnEKxkk7o39pxrHC4g7hsnwPrddxz7lKe10A4yYuZodpdfzT0kbuM1qx24VoHkyINWqvKjoxaXH26g0TSl9UKb7dizizW_e-gFbIsjLCnQ6CMouwJQME4ymurPSMhZqGFAXRLneWyhce5tdfqr58Z79_kzPhJTViQRFCj5VoI87wK7ovmPcLPvv2Wt6e_ZGcTa-bdM8lyJAZ-tKkadhCmsnIuhjMLGoyLAS2fC5XbKFWZzD1h7RW5Zxtz0R8nR9MevGcvIWEU9kX_mkHSvQ.jpg",
-      "author_photo_path": "channels/mizangorup/media/a0bc7fd1c438463e2c163a7d.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>صدای هموطنان عزیز مون باشیم.<br>اینکه یک حکومت ،بخواهد شهروند ایرانی بودن را از شهروندان ایرانی بگیره، اصلا قابل هضم نیست. <br>صدای پرستو صالحی باشیم.<br><br><a href=\"https://www.instagram.com/reel/DhGNshBhtAM/?gwpx=MW1obzdtZTJ4Y240Zw==\" target=\"_blank\" rel=\"noopener\">https://www.instagram.com/reel/DhGNshBhtAM/?gwpx=MW1obzdtZTJ4Y240Zw==</a><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
-      "plain_text": "🔴صدای هموطنان عزیز مون باشیم. اینکه یک حکومت ،بخواهد شهروند ایرانی بودن را از شهروندان ایرانی بگیره، اصلا قابل هضم نیست. صدای پرستو صالحی باشیم. https://www.instagram.com/reel/DhGNshBhtAM/?gwpx=MW1obzdtZTJ4Y240Zw== @mizangorup",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/mizangorup/70990",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/oYwWJZRUDQaj-odFRGNbGduTGZLJNy0qooOtlvlhE4GlHpqUMKnbFrogCbZQK_kDR9OXY71vZyV0VmhR-XiKAojrDfuZNOB0jzVptq0U1gfo-FIIjbIv2wGqME3EQn984r1NkqsRuzmSZ5MZR2n2Sd_lhL2-ty4aQeeptSTN0V91K9VvDakuKyVVGq0LEPmFIHaERPgzuPiEdMZTj8gRrrvhaOfHhw4G8ZeX5MOS5J0pnQpsFvxdZ-uftHyrXWtV2XnC_4geZbaCjI5QDb_zcBSbhCa-lhXKBHPcXG1RDtP6Tc_6C2BnCUw4XbYXtKK_W-PE1_-0uJHz4FdMWJfyrw.jpg",
-          "thumbnail_path": "channels/mizangorup/media/7daa90c4bfb8af168c781d23.jpg",
-          "duration_label": null,
-          "aspect_ratio": 0.8087499999999749
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "495"
-        },
-        {
-          "emoji": "💔",
-          "count": "47"
-        },
-        {
-          "emoji": "👍",
-          "count": "27"
-        },
-        {
-          "emoji": "🔥",
-          "count": "14"
-        },
-        {
-          "emoji": "😍",
-          "count": "3"
-        },
-        {
-          "emoji": "🙏",
-          "count": "2"
-        },
-        {
-          "emoji": "🕊",
-          "count": "1"
-        },
-        {
-          "emoji": "🍾",
-          "count": "1"
-        }
-      ],
-      "views_label": "40.3K",
-      "posted_at": "2026-12-19T08:05:08+00:00",
-      "edited": false,
-      "permalink": "https://t.me/mizangorup/70990"
-    },
-    {
-      "id": "mizangorup/70989",
-      "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LBcuNQXKBePmVRv1rsn6QbNUp89bZmzCSyyV7jPFvJW45GtjzIb6bx_7ku7yOaRF2_WdnEKxkk7o39pxrHC4g7hsnwPrddxz7lKe10A4yYuZodpdfzT0kbuM1qx24VoHkyINWqvKjoxaXH26g0TSl9UKb7dizizW_e-gFbIsjLCnQ6CMouwJQME4ymurPSMhZqGFAXRLneWyhce5tdfqr58Z79_kzPhJTViQRFCj5VoI87wK7ovmPcLPvv2Wt6e_ZGcTa-bdM8lyJAZ-tKkadhCmsnIuhjMLGoyLAS2fC5XbKFWZzD1h7RW5Zxtz0R8nR9MevGcvIWEU9kX_mkHSvQ.jpg",
-      "author_photo_path": "channels/mizangorup/media/a0bc7fd1c438463e2c163a7d.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>دی ماه <br><br><blockquote>محمدرضا شاه توی دی ماه ایرانو ترک کرد.</blockquote><br><blockquote>زلزله بم توی دی ماه بود.</blockquote><br><blockquote>کشتی سانجی توی دی ماه سوخت.</blockquote><br><blockquote>هواپیمای اوکراینی رو توی دی ماه زدن.</blockquote><br><blockquote>ساختمان پلاسکو توی دی ماه آتیش گرفت.</blockquote><br><blockquote>و در آخر توی دی ماه، خون هزاران انسان بی‌گناه رو روی زمین ریختن.</blockquote><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
-      "plain_text": "🔴دی ماه محمدرضا شاه توی دی ماه ایرانو ترک کرد. زلزله بم توی دی ماه بود. کشتی سانجی توی دی ماه سوخت. هواپیمای اوکراینی رو توی دی ماه زدن. ساختمان پلاسکو توی دی ماه آتیش گرفت. و در آخر توی دی ماه، خون هزاران انسان بی‌گناه رو روی زمین ریختن. @mizangorup",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "💔",
-          "count": "1.94K"
-        },
-        {
-          "emoji": "😢",
-          "count": "73"
-        },
-        {
-          "emoji": "❤",
-          "count": "34"
-        },
-        {
-          "emoji": "👍",
-          "count": "29"
-        },
-        {
-          "emoji": "🕊",
-          "count": "8"
-        },
-        {
-          "emoji": "🔥",
-          "count": "6"
-        },
-        {
-          "emoji": "🎉",
-          "count": "4"
-        },
-        {
-          "emoji": "😍",
-          "count": "1"
-        }
-      ],
-      "views_label": "40K",
-      "posted_at": "2026-12-19T08:02:03+00:00",
-      "edited": false,
-      "permalink": "https://t.me/mizangorup/70989"
-    },
-    {
-      "id": "mizangorup/70988",
-      "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LBcuNQXKBePmVRv1rsn6QbNUp89bZmzCSyyV7jPFvJW45GtjzIb6bx_7ku7yOaRF2_WdnEKxkk7o39pxrHC4g7hsnwPrddxz7lKe10A4yYuZodpdfzT0kbuM1qx24VoHkyINWqvKjoxaXH26g0TSl9UKb7dizizW_e-gFbIsjLCnQ6CMouwJQME4ymurPSMhZqGFAXRLneWyhce5tdfqr58Z79_kzPhJTViQRFCj5VoI87wK7ovmPcLPvv2Wt6e_ZGcTa-bdM8lyJAZ-tKkadhCmsnIuhjMLGoyLAS2fC5XbKFWZzD1h7RW5Zxtz0R8nR9MevGcvIWEU9kX_mkHSvQ.jpg",
-      "author_photo_path": "channels/mizangorup/media/a0bc7fd1c438463e2c163a7d.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>تو تیراندازی دیروز نماز جمعه زیرکوه خراسان جنوبی، «حسین مالدار» رئیس اداره فرهنگ و ارشاد اسلامی این شهر کشته شده..<br><br><br><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
-      "plain_text": "🔴تو تیراندازی دیروز نماز جمعه زیرکوه خراسان جنوبی، «حسین مالدار» رئیس اداره فرهنگ و ارشاد اسلامی این شهر کشته شده.. @mizangorup",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/mizangorup/70988",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/DJavQ9tm8EVDTvySCMOAKgi4ISwTKfGxIPVJFcb9qxyvU-3GRgpnaAmAIlfE6QvmC1gu56ozNvOcaZuXhaVATu3zzl13YUtXDPC_d3sUtv_C73YHO1VQDKIxV1h9F_hnNNKKMWZN_7VNKmxTdc1-7bJtu0ZdTDOQASFU2bKyRt0DWAJTX8TPj8nT44KwF_fe5WNqxwjNZg-O7t1oUUGU6-RRgVa2MHTVDt-cT_Me87dRljXqpzHkCzIVMUlHu22wPxXyU_3Uwj-esfXkonEZ78hFPrp4uno0BmQsI7Tg3aq9PXkoA0ljXkNaI_gAvP0OBBAs-SP__fqT9FwItphlEQ.jpg",
-          "thumbnail_path": "channels/mizangorup/media/5a260f4e7e2e77fab91cd67a.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.0272873194221508
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🔥",
-          "count": "951"
-        },
-        {
-          "emoji": "👍",
-          "count": "186"
-        },
-        {
-          "emoji": "👏",
-          "count": "83"
-        },
-        {
-          "emoji": "🎉",
-          "count": "44"
-        },
-        {
-          "emoji": "😍",
-          "count": "27"
-        },
-        {
-          "emoji": "❤",
-          "count": "24"
-        },
-        {
-          "emoji": "🍾",
-          "count": "12"
-        },
-        {
-          "emoji": "💔",
-          "count": "6"
-        }
-      ],
-      "views_label": "38.8K",
-      "posted_at": "2026-12-19T08:00:15+00:00",
-      "edited": false,
-      "permalink": "https://t.me/mizangorup/70988"
-    },
-    {
-      "id": "mizangorup/70987",
-      "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LBcuNQXKBePmVRv1rsn6QbNUp89bZmzCSyyV7jPFvJW45GtjzIb6bx_7ku7yOaRF2_WdnEKxkk7o39pxrHC4g7hsnwPrddxz7lKe10A4yYuZodpdfzT0kbuM1qx24VoHkyINWqvKjoxaXH26g0TSl9UKb7dizizW_e-gFbIsjLCnQ6CMouwJQME4ymurPSMhZqGFAXRLneWyhce5tdfqr58Z79_kzPhJTViQRFCj5VoI87wK7ovmPcLPvv2Wt6e_ZGcTa-bdM8lyJAZ-tKkadhCmsnIuhjMLGoyLAS2fC5XbKFWZzD1h7RW5Zxtz0R8nR9MevGcvIWEU9kX_mkHSvQ.jpg",
-      "author_photo_path": "channels/mizangorup/media/a0bc7fd1c438463e2c163a7d.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>  ترامپ:<br><br><b>ما به یک لایحه دفاعی نیاز داریم که به ما اجازه دهد کارمان را با ایران به پایان برسانیم.<br>می‌خواهیم این کار را یکسره کنیم و در انجام آن هیچ مشکلی نخواهیم داشت.<br><br></b><br><br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
-      "plain_text": "🔴 ترامپ: ما به یک لایحه دفاعی نیاز داریم که به ما اجازه دهد کارمان را با ایران به پایان برسانیم. می‌خواهیم این کار را یکسره کنیم و در انجام آن هیچ مشکلی نخواهیم داشت. @mizangorup",
-      "media": [
-        {
-          "kind": "video",
-          "asset_url": "https://t.me/mizangorup/70987",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn1.telesco.pe/file/rH3xSA7guzf1OmBYMsMP5_CoKijM-Rbq8JjF8PgYNWmb93T-JB4drPpK2sm1zrurx1Z_o4j1kNfQLWkZzaytcgExM_Ku-2qmHRJgl1DzULLjInzXCqCBMhLFBpd2JtEY25cQ0arLRyBRLYYYj9v1sB8KReBXAfU1zECKLGnnsVBnXIzFHIYI1n0Gn-7Aixv8d1y75EDxzehu-OOUwQs8YSHEXO92zkhuBP5cnd6fdB2gSJyGBIMBUlqCJQrTtmDo2BQt2VEBSnJC61jYFIb7TnzUBFLXD8t-v3bpSPtNiXabNeaCog1zIF4g8AUirlEvo_VVSED-yG3CPVx6rQN84g",
-          "thumbnail_path": "channels/mizangorup/media/980a5f1836a810c3276054d9.jpg",
-          "duration_label": "0:44",
-          "aspect_ratio": 0.7500000000000188
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "❤",
-          "count": "456"
-        },
-        {
-          "emoji": "🔥",
-          "count": "42"
-        },
-        {
-          "emoji": "👌",
-          "count": "27"
-        },
-        {
-          "emoji": "👍",
-          "count": "13"
-        },
-        {
-          "emoji": "🕊",
-          "count": "7"
-        },
-        {
-          "emoji": "🎉",
-          "count": "2"
-        },
-        {
-          "emoji": "💔",
-          "count": "2"
-        }
-      ],
-      "views_label": "40.9K",
-      "posted_at": "2026-12-19T07:59:41+00:00",
-      "edited": false,
-      "permalink": "https://t.me/mizangorup/70987"
-    },
-    {
-      "id": "mizangorup/70986",
-      "author_name": "💻 MIZAN | میزان 💻",
-      "author_photo_url": "https://cdn4.telesco.pe/file/LBcuNQXKBePmVRv1rsn6QbNUp89bZmzCSyyV7jPFvJW45GtjzIb6bx_7ku7yOaRF2_WdnEKxkk7o39pxrHC4g7hsnwPrddxz7lKe10A4yYuZodpdfzT0kbuM1qx24VoHkyINWqvKjoxaXH26g0TSl9UKb7dizizW_e-gFbIsjLCnQ6CMouwJQME4ymurPSMhZqGFAXRLneWyhce5tdfqr58Z79_kzPhJTViQRFCj5VoI87wK7ovmPcLPvv2Wt6e_ZGcTa-bdM8lyJAZ-tKkadhCmsnIuhjMLGoyLAS2fC5XbKFWZzD1h7RW5Zxtz0R8nR9MevGcvIWEU9kX_mkHSvQ.jpg",
-      "author_photo_path": "channels/mizangorup/media/a0bc7fd1c438463e2c163a7d.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/F09F94B4.png')\"><b>🔴</b></i>پوتین:<br><br>احتمال وقوع یک درگیری جهانی در حال افزایش است<br><br> <br><a href=\"https://t.me/mizangorup\" target=\"_blank\">@mizangorup</a>",
-      "plain_text": "🔴پوتین: احتمال وقوع یک درگیری جهانی در حال افزایش است @mizangorup",
-      "media": [],
-      "reactions": [
-        {
-          "emoji": "🔥",
-          "count": "733"
-        },
-        {
-          "emoji": "💔",
-          "count": "80"
-        },
-        {
-          "emoji": "👏",
-          "count": "42"
-        },
-        {
-          "emoji": "🍾",
-          "count": "30"
-        },
-        {
-          "emoji": "❤",
-          "count": "27"
-        },
-        {
-          "emoji": "😍",
-          "count": "18"
-        },
-        {
-          "emoji": "😢",
-          "count": "16"
-        },
-        {
-          "emoji": "👍",
-          "count": "10"
-        },
-        {
-          "emoji": "🕊",
-          "count": "10"
-        },
-        {
-          "emoji": "🙏",
-          "count": "8"
-        },
-        {
-          "emoji": "🎉",
-          "count": "3"
-        }
-      ],
-      "views_label": "51.6K",
-      "posted_at": "2026-12-17T18:22:29+00:00",
-      "edited": false,
-      "permalink": "https://t.me/mizangorup/70986"
     }
   ]
 }
