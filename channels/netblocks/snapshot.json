@@ -1,15 +1,84 @@
 {
   "schema": 2,
-  "fetched_at": "2027-01-01T23:37:08.730Z",
+  "fetched_at": "2027-01-02T02:57:54.104Z",
   "channel": {
     "username": "netblocks",
     "title": "NetBlocks",
     "description_html": "The Internet's Observatory: Tracking network disruptions and shutdowns • tools and policy for change • bridging the digital divide • <a href=\"https://netblocks.org/\" target=\"_blank\" rel=\"noopener\">https://netblocks.org</a>",
     "photo_url": "https://cdn4.telesco.pe/file/quKMmzXunnxEjlYMn71kz1nx0UFiF2JTuc0PQcmPpp4DJx9fppnZfnlM_OwIbSw4z4MJ6qqT7h_Y_ZbnLsQExZYDl3vAiacpPlNsrpio5tcOKA8dh6u4gL9IRUvG_jzeZa7ZpICbFSoCamQ2iD_lNL8i00xgzSj8klXbr4Vp87I7WaV85Q59HymZOQ1KNisTiKnyl4OPz8Vi2CHIAFX35YyVQf2IRoZfLtfQWxvay52vEjl-A_vIsX-iatCSm7QCAGpQXqWBkk3g_cA1CVfLxjGy_Q-H5bUFxjO07-aFHgdavnsoPgkEm-s5M9plTJdH8l0eNL5voN-ALyhWi1VLpQ.jpg",
     "photo_path": "channels/netblocks/media/bd90f04c4dcf1fe7f14a2c26.jpg",
-    "subscriber_count": "46.2K"
+    "subscriber_count": "47.7K"
   },
   "posts": [
+    {
+      "id": "netblocks/1596",
+      "author_name": "NetBlocks",
+      "author_photo_url": "https://cdn4.telesco.pe/file/quKMmzXunnxEjlYMn71kz1nx0UFiF2JTuc0PQcmPpp4DJx9fppnZfnlM_OwIbSw4z4MJ6qqT7h_Y_ZbnLsQExZYDl3vAiacpPlNsrpio5tcOKA8dh6u4gL9IRUvG_jzeZa7ZpICbFSoCamQ2iD_lNL8i00xgzSj8klXbr4Vp87I7WaV85Q59HymZOQ1KNisTiKnyl4OPz8Vi2CHIAFX35YyVQf2IRoZfLtfQWxvay52vEjl-A_vIsX-iatCSm7QCAGpQXqWBkk3g_cA1CVfLxjGy_Q-H5bUFxjO07-aFHgdavnsoPgkEm-s5M9plTJdH8l0eNL5voN-ALyhWi1VLpQ.jpg",
+      "author_photo_path": "channels/netblocks/media/bd90f04c4dcf1fe7f14a2c26.jpg",
+      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Live metrics show <a href=\"?q=%23Iran\">#Iran</a> is in the midst of a near-total internet blackout as the U.S. and Israel target Iran in a new joint military campaign; the measure is likely to leave the population largely cut off from the outside world",
+      "plain_text": "⚠️ Confirmed: Live metrics show #Iran is in the midst of a near-total internet blackout as the U.S. and Israel target Iran in a new joint military campaign; the measure is likely to leave the population largely cut off from the outside world",
+      "media": [
+        {
+          "kind": "photo",
+          "asset_url": "https://t.me/netblocks/1596",
+          "asset_path": null,
+          "thumbnail_url": "https://cdn4.telesco.pe/file/gKiF--81PMJJvfXrU7sG-dShx1NmIZzG0u9CRZnOzEbfLCm98oJUTqhzCtToPE7bkbFARCAhANiUgffa2dRRF3QPsBrRxigAtwY2TpedCD99lWr-ywPsWKMVkbAwRQS_ODp32TG4VDE93w-C09nL2OniMOSqUBUeh4YN9rkREkkuFtMI-M997rhTCa4_iDhWnK2USYx8ni7SZ4X4jeg0YW7rweVJ8JmS2nUslNdkBwESLxDN4Nxa7RAi-URUev7w1gVJmXs1Mjm8cKs3xNbsf0bRhcJGCS_4pKqcBKd8NjXHpBntBB5HD-7ZOVeRMlMlSeKFDqTLGM9DpYn1iZ89EQ.jpg",
+          "thumbnail_path": "channels/netblocks/media/39ca76d0c42a345ecabd2efd.jpg",
+          "duration_label": null,
+          "aspect_ratio": 1.7777777777777777
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "😢",
+          "count": "1.39K"
+        },
+        {
+          "emoji": "🤬",
+          "count": "554"
+        },
+        {
+          "emoji": "👍",
+          "count": "31"
+        },
+        {
+          "emoji": "🔥",
+          "count": "17"
+        },
+        {
+          "emoji": "👎",
+          "count": "12"
+        },
+        {
+          "emoji": "🎉",
+          "count": "9"
+        },
+        {
+          "emoji": "❤",
+          "count": "8"
+        },
+        {
+          "emoji": "😁",
+          "count": "8"
+        },
+        {
+          "emoji": "😱",
+          "count": "6"
+        },
+        {
+          "emoji": "🤔",
+          "count": "1"
+        },
+        {
+          "emoji": "🤩",
+          "count": "1"
+        }
+      ],
+      "views_label": "265K",
+      "posted_at": "2027-01-01T23:53:25+00:00",
+      "edited": false,
+      "permalink": "https://t.me/netblocks/1596"
+    },
     {
       "id": "netblocks/1595",
       "author_name": "NetBlocks",
@@ -22,8 +91,8 @@
           "kind": "photo",
           "asset_url": "https://t.me/netblocks/1595",
           "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/K9b-1Rar0QAAnUfMgsxUGdG-wJXuEWLkxJ-See-8RglPsceeLgRzvdDXFM2VlTSljA8-MhpsZ-4HmagIjWllJP21LiIxNYRNM1wOQ6LYhfG1K7qlOV9-2JLxYTJxLvSdN45ljnG1Ns-7X8rxPUZKSSnNSLkvsYtn2aaw29RBk-j2gsFUj2GMuk-dcrCxHH0RXfVV-fHOPysSe4swKJFsX4XD3Oxr3OZmsOtBAxbnrSsBbmbfrqV94QM0nIajECaq2bs9_DrKYqRqR-MPk_xxNe9w69Vaa0mdy33iuJfG2XnnKrJTO0flA_nqoPuav-WvvHo-dN-x7zcR0u4jQxb-8Q.jpg",
-          "thumbnail_path": "channels/netblocks/media/60fad9c9501f422f612ef4ef.jpg",
+          "thumbnail_url": "https://cdn4.telesco.pe/file/Vpg-80Rx8EVjqW2UFp0Ok4qC5-0ukGgV77UBwecxEbcjlAj4yuJAlP7mbVLWv84YVoKSjv2C_i5Vua3lGLD6Wc2ycfDmOJp1uX8qQ_CZ6KJ-A4KgufpSqymakIa0ZJc3kWTN-d9cHsnsqe_refU14SfyuvNXQn1a_ol2lyCKsNhxSLUj71H1MSa5ANPuTJ_fVozBD_kJEObXEcnSNCbO_eVa9IoplR5zVeQWjKj4RQsgDqVUrW3EaJPj2XIOYmMAZQPLg5H7x4zIN9-iA88iHkvtIFWQlVGcalHd3hdf_fTm5KAyXSl1MQdGjRbK0G0U5_0cYgMK2Kr1eHn0Ea0CjA.jpg",
+          "thumbnail_path": "channels/netblocks/media/4aad413024b46fc96a7bafcb.jpg",
           "duration_label": null,
           "aspect_ratio": 1.7777777777777777
         }
@@ -31,7 +100,7 @@
       "reactions": [
         {
           "emoji": "🤬",
-          "count": "90"
+          "count": "107"
         },
         {
           "emoji": "❤",
@@ -39,22 +108,22 @@
         },
         {
           "emoji": "🔥",
-          "count": "5"
+          "count": "6"
         },
         {
           "emoji": "😢",
+          "count": "6"
+        },
+        {
+          "emoji": "😁",
           "count": "5"
         },
         {
           "emoji": "😱",
           "count": "4"
-        },
-        {
-          "emoji": "😁",
-          "count": "3"
         }
       ],
-      "views_label": "8.95K",
+      "views_label": "20K",
       "posted_at": "2026-12-30T02:16:04+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1595"
@@ -80,7 +149,11 @@
       "reactions": [
         {
           "emoji": "🤯",
-          "count": "40"
+          "count": "42"
+        },
+        {
+          "emoji": "🤬",
+          "count": "4"
         },
         {
           "emoji": "😢",
@@ -88,10 +161,6 @@
         },
         {
           "emoji": "🥰",
-          "count": "3"
-        },
-        {
-          "emoji": "🤬",
           "count": "3"
         },
         {
@@ -103,11 +172,11 @@
           "count": "2"
         },
         {
-          "emoji": "👏",
-          "count": "1"
+          "emoji": "😁",
+          "count": "2"
         },
         {
-          "emoji": "😁",
+          "emoji": "👏",
           "count": "1"
         },
         {
@@ -119,7 +188,7 @@
           "count": "1"
         }
       ],
-      "views_label": "11.1K",
+      "views_label": "20.5K",
       "posted_at": "2026-12-28T17:25:41+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1594"
@@ -145,11 +214,11 @@
       "reactions": [
         {
           "emoji": "😢",
-          "count": "40"
+          "count": "43"
         },
         {
           "emoji": "😁",
-          "count": "15"
+          "count": "16"
         },
         {
           "emoji": "🤬",
@@ -176,7 +245,7 @@
           "count": "1"
         }
       ],
-      "views_label": "15.3K",
+      "views_label": "23.5K",
       "posted_at": "2026-12-21T16:28:14+00:00",
       "edited": true,
       "permalink": "https://t.me/netblocks/1593"
@@ -202,7 +271,7 @@
       "reactions": [
         {
           "emoji": "🤔",
-          "count": "38"
+          "count": "39"
         },
         {
           "emoji": "🤬",
@@ -210,7 +279,7 @@
         },
         {
           "emoji": "😁",
-          "count": "6"
+          "count": "7"
         },
         {
           "emoji": "😢",
@@ -233,7 +302,7 @@
           "count": "1"
         }
       ],
-      "views_label": "18.7K",
+      "views_label": "23.7K",
       "posted_at": "2026-12-15T21:39:57+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1592"
@@ -259,7 +328,7 @@
       "reactions": [
         {
           "emoji": "😁",
-          "count": "49"
+          "count": "50"
         },
         {
           "emoji": "🤔",
@@ -290,7 +359,7 @@
           "count": "1"
         }
       ],
-      "views_label": "18.5K",
+      "views_label": "21.1K",
       "posted_at": "2026-12-12T22:54:53+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1591"
@@ -316,7 +385,7 @@
       "reactions": [
         {
           "emoji": "😱",
-          "count": "54"
+          "count": "55"
         },
         {
           "emoji": "😢",
@@ -347,7 +416,7 @@
           "count": "1"
         }
       ],
-      "views_label": "19.7K",
+      "views_label": "21.3K",
       "posted_at": "2026-12-09T12:43:16+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1590"
@@ -373,7 +442,7 @@
       "reactions": [
         {
           "emoji": "😢",
-          "count": "55"
+          "count": "56"
         },
         {
           "emoji": "😁",
@@ -408,7 +477,7 @@
           "count": "1"
         }
       ],
-      "views_label": "22.2K",
+      "views_label": "24.8K",
       "posted_at": "2026-11-23T18:32:25+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1589"
@@ -465,7 +534,7 @@
           "count": "1"
         }
       ],
-      "views_label": "22.3K",
+      "views_label": "24.3K",
       "posted_at": "2026-11-21T18:16:56+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1588"
@@ -522,7 +591,7 @@
           "count": "1"
         }
       ],
-      "views_label": "19.2K",
+      "views_label": "20K",
       "posted_at": "2026-11-20T11:37:43+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1587"
@@ -583,7 +652,7 @@
           "count": "1"
         }
       ],
-      "views_label": "18.6K",
+      "views_label": "21.7K",
       "posted_at": "2026-11-18T17:14:39+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1586"
@@ -652,7 +721,7 @@
           "count": "1"
         }
       ],
-      "views_label": "19.4K",
+      "views_label": "20.9K",
       "posted_at": "2026-11-17T18:27:48+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1585"
@@ -713,7 +782,7 @@
           "count": "2"
         }
       ],
-      "views_label": "16.7K",
+      "views_label": "18.2K",
       "posted_at": "2026-11-16T17:26:01+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1584"
@@ -766,7 +835,7 @@
           "count": "1"
         }
       ],
-      "views_label": "21.3K",
+      "views_label": "22.3K",
       "posted_at": "2026-11-11T21:41:59+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1583"
@@ -831,7 +900,7 @@
           "count": "1"
         }
       ],
-      "views_label": "27.3K",
+      "views_label": "28.2K",
       "posted_at": "2026-11-03T15:19:44+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1582"
@@ -857,7 +926,7 @@
       "reactions": [
         {
           "emoji": "😢",
-          "count": "57"
+          "count": "58"
         },
         {
           "emoji": "🔥",
@@ -888,7 +957,7 @@
           "count": "2"
         }
       ],
-      "views_label": "22.7K",
+      "views_label": "23.7K",
       "posted_at": "2026-11-03T14:51:50+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1581"
@@ -941,7 +1010,7 @@
           "count": "2"
         }
       ],
-      "views_label": "31.1K",
+      "views_label": "32K",
       "posted_at": "2026-11-02T23:33:14+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1580"
@@ -990,7 +1059,7 @@
           "count": "1"
         }
       ],
-      "views_label": "20.4K",
+      "views_label": "20.9K",
       "posted_at": "2026-11-02T12:15:17+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1579"
@@ -1055,7 +1124,7 @@
           "count": "1"
         }
       ],
-      "views_label": "30.3K",
+      "views_label": "30.7K",
       "posted_at": "2026-10-24T14:55:57+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1578"
@@ -1112,7 +1181,7 @@
           "count": "2"
         }
       ],
-      "views_label": "23.9K",
+      "views_label": "24.3K",
       "posted_at": "2026-10-24T00:36:17+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1577"
@@ -6064,75 +6133,6 @@
       "posted_at": "2026-05-22T07:39:48+00:00",
       "edited": false,
       "permalink": "https://t.me/netblocks/1496"
-    },
-    {
-      "id": "netblocks/1495",
-      "author_name": "NetBlocks",
-      "author_photo_url": "https://cdn4.telesco.pe/file/N3d6qReaRtpeDGfOSsx_MdXXSsLKIOcWiUfxKIFh782YgCj2O6DIxQwkZT6Xzy2V5xpjsjRR5_Lj8ZjNmRzdVFhRBpc3uhLaDxgsn9bd2gxXVs5cnQNxYb6RzudY6LJ_7t4HS3D6giAfLmOQfvCSlYYKVogqSB1-FJIFti9D0JGbGUSBIUSLk7qRgl6-ScMp1Dp_svawEX4B490DT0O27YxY4qjwfB-gc2k8itXlQrItY3P9jsLMQbIquh78dgvhJqZH9DaDGwEmLG0hTQWtOpnsy_-Syk_FD_kISJXUAq608-fDPYsEZviCiREXkSiU9Xmcf0O3l_Qomt_1Caio4g.jpg",
-      "author_photo_path": "channels/netblocks/media/496eb6cd3c581c355f7949db.jpg",
-      "body_html": "<i class=\"emoji\" style=\"background-image:url('//telegram.org/img/emoji/40/E29AA0.png')\"><b>⚠️</b></i> Confirmed: Live metrics show a disruption to internet access in parts of #Iran including Tehran with connectivity at 54% of ordinary levels. The incident comes as the US and Israel target the regime with military strikes and will limit visibility into events…",
-      "plain_text": "⚠️ Confirmed: Live metrics show a disruption to internet access in parts of #Iran including Tehran with connectivity at 54% of ordinary levels. The incident comes as the US and Israel target the regime with military strikes and will limit visibility into events…",
-      "media": [
-        {
-          "kind": "photo",
-          "asset_url": "https://t.me/netblocks/1495",
-          "asset_path": null,
-          "thumbnail_url": "https://cdn4.telesco.pe/file/OGMOiP_3OX8i6fJTE6tPnpXd0v3VJWI2znGwzhoBv9QdGwgeHA2egNL3tXNt2rjBOUZFxYupNd_s7rq7uduAnlbfbQPfDyLOqshA-wtDd9RRxlGdVqgQ6WgBLMVKI75H5RmslMla-8a7f7LWj8wNPzbqIC_C7Gzw0YVwT_OQoUSWnVLONa_PBcKnHD1_xuQ-KsHLn4xGTLEDwzjxQ-z2LQrpXcFoIOMjDgDvQqdRq6fizflRxnuiYDCpgMCb-eQR_ag5WZsz0XgS_ZZS9QbdFuTo3VbajVc3Q6ZR1jnmeBEwP7N5B0LCxvFyC8HEw9Lo6AgBdseHmL-6JTyUZNH-FA.jpg",
-          "thumbnail_path": "channels/netblocks/media/f7c5aebd1b8f441f99d90902.jpg",
-          "duration_label": null,
-          "aspect_ratio": 1.7777777777777777
-        }
-      ],
-      "reactions": [
-        {
-          "emoji": "🤬",
-          "count": "929"
-        },
-        {
-          "emoji": "😢",
-          "count": "75"
-        },
-        {
-          "emoji": "🤯",
-          "count": "14"
-        },
-        {
-          "emoji": "❤",
-          "count": "8"
-        },
-        {
-          "emoji": "😱",
-          "count": "7"
-        },
-        {
-          "emoji": "🤩",
-          "count": "7"
-        },
-        {
-          "emoji": "👍",
-          "count": "3"
-        },
-        {
-          "emoji": "😁",
-          "count": "3"
-        },
-        {
-          "emoji": "🎉",
-          "count": "2"
-        },
-        {
-          "emoji": "🥰",
-          "count": "1"
-        },
-        {
-          "emoji": "👏",
-          "count": "1"
-        }
-      ],
-      "views_label": "56.4K",
-      "posted_at": "2026-05-21T07:53:46+00:00",
-      "edited": false,
-      "permalink": "https://t.me/netblocks/1495"
     }
   ]
 }
